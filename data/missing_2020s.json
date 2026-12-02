@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T16:23:44.509256+00:00",
+  "generated_at": "2026-12-02T01:44:39.010396+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7939,
+  "count": 7951,
   "cases": [
     {
       "id": 64325,
@@ -2003366,6 +2003366,2610 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164617/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164617/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 164766,
+      "idFormatted": "MP164766",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-18T18:28:56.07",
+      "modifiedDateTime": "2026-12-01T20:40:07.023",
+      "subjectIdentification": {
+        "id": 273434,
+        "firstName": "Micah",
+        "middleName": "Titus",
+        "lastName": "Moore",
+        "currentMinAge": 14,
+        "currentMaxAge": 14,
+        "computedMissingMinAge": 14,
+        "computedMissingMaxAge": 14
+      },
+      "subjectDescription": {
+        "id": 242548,
+        "heightFrom": 65,
+        "weightFrom": 130,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288560,
+        "circumstancesOfDisappearance": "Last seen on 11/16/2026 at 1730 hours wearing all black long sleeve and pants."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143148,
+          "identityId": 129520,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Wearing all black long sleeve and pants."
+        }
+      ],
+      "sighting": {
+        "id": 340911,
+        "date": "2026-11-16",
+        "address": {
+          "city": "Pensacola",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 396,
+            "name": "Escambia County",
+            "displayName": "Escambia"
+          },
+          "countyId": 0,
+          "zipCode": "32502"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 30.4092776,
+            "lon": -87.22450800000001
+          },
+          "formattedAddress": "Pensacola, FL 32502, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205065,
+          "isCaseOwner": false,
+          "name": "Pensacola Police Department",
+          "city": "Pensacola",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 396,
+            "name": "Escambia County",
+            "localizedName": "Escambia"
+          },
+          "countyDisplayName": "Escambia",
+          "selection": {
+            "id": 238814,
+            "agency": {
+              "id": 45411,
+              "name": "Pensacola Police Department",
+              "street1": "711 North Hayne Street",
+              "city": "Pensacola",
+              "county": {
+                "id": 396,
+                "name": "Escambia County",
+                "localizedName": "Escambia"
+              },
+              "zipCode": "32534",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "8504351900",
+              "email": "nheintzelman@cityofpensacola.com",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.cityofpensacola.com/733/Pensacola-Police-Department"
+            }
+          },
+          "caseNumber": "26-008813"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 45411,
+        "isCaseOwner": false,
+        "name": "Pensacola Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 136897,
+        "investigatingAgencyIdentityId": 205065
+      },
+      "physicalDescription": {
+        "id": 237026,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164766/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164766/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164766/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 164810,
+      "idFormatted": "MP164810",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-20T12:07:54.793",
+      "modifiedDateTime": "2026-12-01T22:36:26.06",
+      "subjectIdentification": {
+        "id": 273469,
+        "firstName": "Christopher",
+        "middleName": "Michael",
+        "lastName": "Dail",
+        "currentMinAge": 24,
+        "currentMaxAge": 24,
+        "computedMissingMinAge": 24,
+        "computedMissingMaxAge": 24
+      },
+      "subjectDescription": {
+        "id": 242592,
+        "heightFrom": 72,
+        "weightFrom": 190,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288588,
+        "circumstancesOfDisappearance": "Christopher was seen leaving his apartment building on August 9, 2026, around 2330 hours. Christopher recently quit his job before going missing. Christopher had left a note to a former co-worker who lives in the same building that read everything from my apartment is free reign. Christopher's cell phone was left at the apartment. Christopher was last seen on video walking south bound on Romig Rd. towards Barberton, Ohio."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143170,
+          "identityId": 129448,
+          "article": {
+            "id": 1,
+            "name": "Accessories",
+            "localizedName": "Accessories",
+            "ordinal": 1
+          },
+          "description": "Black/gray backpack and black shoulder bag"
+        },
+        {
+          "id": 143171,
+          "identityId": 129447,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Black hooded sweatshirt with white lettering and black pants"
+        }
+      ],
+      "sighting": {
+        "id": 340501,
+        "date": "2026-08-09",
+        "address": {
+          "city": "Akron",
+          "state": {
+            "id": 42,
+            "name": "Ohio",
+            "displayName": "OH"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2185,
+            "name": "Summit County",
+            "displayName": "Summit"
+          },
+          "countyId": 0,
+          "zipCode": "44320"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 41.081199,
+            "lon": -81.51883769999999
+          },
+          "formattedAddress": "Akron, OH, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205095,
+          "isCaseOwner": false,
+          "name": "Akron Police Department",
+          "city": "Akron",
+          "state": {
+            "id": 42,
+            "name": "Ohio",
+            "localizedName": "OH"
+          },
+          "stateDisplayName": "OH",
+          "county": {
+            "id": 2185,
+            "name": "Summit County",
+            "localizedName": "Summit"
+          },
+          "countyDisplayName": "Summit",
+          "selection": {
+            "id": 238851,
+            "agency": {
+              "id": 46112,
+              "name": "Akron Police Department",
+              "street1": "217 South High Street",
+              "city": "Akron",
+              "county": {
+                "id": 2185,
+                "name": "Summit County",
+                "localizedName": "Summit"
+              },
+              "zipCode": "44308",
+              "state": {
+                "id": 42,
+                "name": "Ohio",
+                "localizedName": "OH"
+              },
+              "phone": "3303752552",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-00096293"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 46112,
+        "isCaseOwner": false,
+        "name": "Akron Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 136927,
+        "investigatingAgencyIdentityId": 205095
+      },
+      "physicalDescription": {
+        "id": 237065,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "headHairDescription": "medium, straight",
+        "facialHairDescription": "beard and mustache",
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "eyeDescription": "glasses"
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 267059,
+          "identityId": 249739,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "caption": "Photograph",
+          "isPublic": true,
+          "createdDateTime": "2026-11-20T12:23:19.923",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 650,
+              "width": 488,
+              "storageKey": "2cceda1d4bae4b3ea79482537bf6ddf5",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/164810/Images/249739/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "65cfc3a0f1f04450841e68813e45ed6f",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/164810/Images/249739/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/164810/Images/249739/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140684,
+        "defaultImageIdentityId": 249739
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164810/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164810/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164810/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Ohio"
+    },
+    {
+      "id": 164863,
+      "idFormatted": "MP164863",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-22T05:33:51.117",
+      "modifiedDateTime": "2026-12-01T20:21:38.743",
+      "subjectIdentification": {
+        "id": 273504,
+        "firstName": "Dominick",
+        "middleName": "Xaviar",
+        "lastName": "Joshua",
+        "currentMinAge": 17,
+        "currentMaxAge": 17,
+        "computedMissingMinAge": 17,
+        "computedMissingMaxAge": 17
+      },
+      "subjectDescription": {
+        "id": 242629,
+        "heightFrom": 66,
+        "weightFrom": 120,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288349,
+        "circumstancesOfDisappearance": "Left home and has not been seen in a number of days and has not gone to school."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340903,
+        "date": "2026-11-17",
+        "address": {
+          "city": "Gainesville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 381,
+            "name": "Alachua County",
+            "displayName": "Alachua"
+          },
+          "countyId": 0,
+          "zipCode": "32609"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 29.7935588,
+            "lon": -82.25832969999999
+          },
+          "formattedAddress": "Gainesville, FL 32609, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205127,
+          "isCaseOwner": false,
+          "name": "Gainesville Police Department",
+          "city": "Gainesville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 381,
+            "name": "Alachua County",
+            "localizedName": "Alachua"
+          },
+          "countyDisplayName": "Alachua",
+          "selection": {
+            "id": 238881,
+            "agency": {
+              "id": 47795,
+              "name": "Gainesville Police Department",
+              "street1": "545 North West 8th Avenue",
+              "city": "Gainesville",
+              "county": {
+                "id": 381,
+                "name": "Alachua County",
+                "localizedName": "Alachua"
+              },
+              "zipCode": "32601",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3523937710",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://police.gainesvillefl.gov/Home"
+            }
+          },
+          "caseNumber": "02-26-018834"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47795,
+        "isCaseOwner": false,
+        "name": "Gainesville Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 136959,
+        "investigatingAgencyIdentityId": 205127
+      },
+      "physicalDescription": {
+        "id": 237102,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164863/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164863/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164863/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 164865,
+      "idFormatted": "MP164865",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-22T13:34:14.887",
+      "modifiedDateTime": "2026-12-01T21:47:49.057",
+      "subjectIdentification": {
+        "id": 273506,
+        "firstName": "DEVONDRE",
+        "lastName": "WILSON",
+        "currentMinAge": 17,
+        "currentMaxAge": 17,
+        "computedMissingMinAge": 17,
+        "computedMissingMaxAge": 17
+      },
+      "subjectDescription": {
+        "id": 242631,
+        "heightFrom": 63,
+        "weightFrom": 150,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288569,
+        "circumstancesOfDisappearance": "LAST SEEN IN A PARKING LOT NEAR THE 1500 BLOCK OF DR MARTIN LUTHER KING JR BLVD, RIVIERA BEACH, FLORIDA AT 0400 HOURS"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340924,
+        "date": "2026-11-22",
+        "address": {
+          "city": "Riviera Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 430,
+            "name": "Palm Beach County",
+            "displayName": "Palm Beach"
+          },
+          "countyId": 0,
+          "zipCode": "33404"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.7835302,
+            "lon": -80.0638882
+          },
+          "formattedAddress": "Riviera Beach, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205129,
+          "isCaseOwner": false,
+          "name": "Riviera Beach Police Department",
+          "city": "Riviera Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 430,
+            "name": "Palm Beach County",
+            "localizedName": "Palm Beach"
+          },
+          "countyDisplayName": "Palm Beach",
+          "selection": {
+            "id": 238883,
+            "agency": {
+              "id": 47955,
+              "name": "Riviera Beach Police Department",
+              "street1": "600 West Blue Heron Blvd",
+              "city": "Riviera Beach",
+              "county": {
+                "id": 430,
+                "name": "Palm Beach County",
+                "localizedName": "Palm Beach"
+              },
+              "zipCode": "33404",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "5618454123",
+              "email": "police@rivierabch.com",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.rivierabch.com/police"
+            }
+          },
+          "caseNumber": "26-07006"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47955,
+        "isCaseOwner": false,
+        "name": "Riviera Beach Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 136961,
+        "investigatingAgencyIdentityId": 205129
+      },
+      "physicalDescription": {
+        "id": 237104,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164865/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164865/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164865/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 164970,
+      "idFormatted": "MP164970",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-25T19:21:11.74",
+      "modifiedDateTime": "2026-12-01T21:40:23.45",
+      "subjectIdentification": {
+        "id": 273585,
+        "firstName": "DENNIS",
+        "middleName": "JOHN",
+        "lastName": "FROTHINGHAM",
+        "currentMinAge": 68,
+        "currentMaxAge": 68,
+        "computedMissingMinAge": 68,
+        "computedMissingMaxAge": 68
+      },
+      "subjectDescription": {
+        "id": 242705,
+        "heightFrom": 66,
+        "weightFrom": 166,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288568,
+        "circumstancesOfDisappearance": "Frothingham was last seen being transported to a facility."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340733,
+        "date": "2026-11-24",
+        "address": {
+          "city": "Riviera Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 430,
+            "name": "Palm Beach County",
+            "displayName": "Palm Beach"
+          },
+          "countyId": 0,
+          "zipCode": "33404"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.7835302,
+            "lon": -80.0638882
+          },
+          "formattedAddress": "Riviera Beach, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205187,
+          "isCaseOwner": false,
+          "name": "Riviera Beach Police Department",
+          "city": "Riviera Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 430,
+            "name": "Palm Beach County",
+            "localizedName": "Palm Beach"
+          },
+          "countyDisplayName": "Palm Beach",
+          "selection": {
+            "id": 238992,
+            "agency": {
+              "id": 47955,
+              "name": "Riviera Beach Police Department",
+              "street1": "600 West Blue Heron Blvd",
+              "city": "Riviera Beach",
+              "county": {
+                "id": 430,
+                "name": "Palm Beach County",
+                "localizedName": "Palm Beach"
+              },
+              "zipCode": "33404",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "5618454123",
+              "email": "police@rivierabch.com",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.rivierabch.com/police"
+            }
+          },
+          "caseNumber": "26-07071"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47955,
+        "isCaseOwner": false,
+        "name": "Riviera Beach Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137021,
+        "investigatingAgencyIdentityId": 205187
+      },
+      "physicalDescription": {
+        "id": 237168,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164970/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164970/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164970/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 164978,
+      "idFormatted": "MP164978",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-25T20:28:15.087",
+      "modifiedDateTime": "2026-12-01T20:20:29.497",
+      "subjectIdentification": {
+        "id": 273591,
+        "firstName": "Donald",
+        "middleName": "Eugene",
+        "lastName": "McGregor",
+        "currentMinAge": 61,
+        "currentMaxAge": 61,
+        "computedMissingMinAge": 61,
+        "computedMissingMaxAge": 61
+      },
+      "subjectDescription": {
+        "id": 242711,
+        "heightFrom": 71,
+        "weightFrom": 200,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288553,
+        "circumstancesOfDisappearance": "LAST SEEN WEARING A BACKPACK. UNKNOWN CLOTHING DESCRIPTION. GREY HAIR, BLUE EYES, MEDIUM BUILD. POSSIBLE BEARD."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143145,
+          "identityId": 129518,
+          "article": {
+            "id": 1,
+            "name": "Accessories",
+            "localizedName": "Accessories",
+            "ordinal": 1
+          },
+          "description": "LAST SEEN WEARING A BACKPACK"
+        },
+        {
+          "id": 143144,
+          "identityId": 129517,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "UNKNOWN CLOTHING DESCRIPTION"
+        }
+      ],
+      "sighting": {
+        "id": 340746,
+        "date": "2026-09-15",
+        "address": {
+          "city": "Gainesville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 381,
+            "name": "Alachua County",
+            "displayName": "Alachua"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 29.6519563,
+            "lon": -82.324998
+          },
+          "formattedAddress": "Gainesville, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205193,
+          "isCaseOwner": false,
+          "name": "Gainesville Police Department",
+          "city": "Gainesville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 381,
+            "name": "Alachua County",
+            "localizedName": "Alachua"
+          },
+          "countyDisplayName": "Alachua",
+          "selection": {
+            "id": 239006,
+            "agency": {
+              "id": 47795,
+              "name": "Gainesville Police Department",
+              "street1": "545 North West 8th Avenue",
+              "city": "Gainesville",
+              "county": {
+                "id": 381,
+                "name": "Alachua County",
+                "localizedName": "Alachua"
+              },
+              "zipCode": "32601",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3523937710",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://police.gainesvillefl.gov/Home"
+            }
+          },
+          "caseNumber": "HSPD26-631"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47795,
+        "isCaseOwner": false,
+        "name": "Gainesville Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137027,
+        "investigatingAgencyIdentityId": 205193
+      },
+      "physicalDescription": {
+        "id": 237238,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "facialHairDescription": "POSSIBLE BEARD",
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164978/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164978/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164978/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 164993,
+      "idFormatted": "MP164993",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-26T18:01:34.447",
+      "modifiedDateTime": "2026-12-01T22:33:45.723",
+      "subjectIdentification": {
+        "id": 273602,
+        "firstName": "Maurice",
+        "middleName": "Valintino",
+        "lastName": "Goff",
+        "currentMinAge": 44,
+        "currentMaxAge": 44,
+        "computedMissingMinAge": 43,
+        "computedMissingMaxAge": 43
+      },
+      "subjectDescription": {
+        "id": 242726,
+        "heightFrom": 73,
+        "weightFrom": 180,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288587,
+        "circumstancesOfDisappearance": "Maurice left a friend's house in an unknown vehicle. Maurice's family had not heard from him in a week since his friend last saw him and reported him missing."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340776,
+        "date": "2025-09-30",
+        "address": {
+          "city": "Akron",
+          "state": {
+            "id": 42,
+            "name": "Ohio",
+            "displayName": "OH"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2185,
+            "name": "Summit County",
+            "displayName": "Summit"
+          },
+          "countyId": 0,
+          "zipCode": "44306"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 41.03619,
+            "lon": -81.4828198
+          },
+          "formattedAddress": "Akron, OH 44306, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205204,
+          "isCaseOwner": false,
+          "name": "Akron Police Department",
+          "city": "Akron",
+          "state": {
+            "id": 42,
+            "name": "Ohio",
+            "localizedName": "OH"
+          },
+          "stateDisplayName": "OH",
+          "county": {
+            "id": 2185,
+            "name": "Summit County",
+            "localizedName": "Summit"
+          },
+          "countyDisplayName": "Summit",
+          "selection": {
+            "id": 239023,
+            "contact": {
+              "id": 362696,
+              "firstName": "Robert",
+              "lastName": "Jackson",
+              "jobTitle": "Missing Persons Detective",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 46112,
+              "name": "Akron Police Department",
+              "street1": "217 South High Street",
+              "city": "Akron",
+              "county": {
+                "id": 2185,
+                "name": "Summit County",
+                "localizedName": "Summit"
+              },
+              "zipCode": "44308",
+              "state": {
+                "id": 42,
+                "name": "Ohio",
+                "localizedName": "OH"
+              },
+              "phone": "3303752552",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2025-00119433",
+          "dateReported": "2025-10-06"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 46112,
+        "isCaseOwner": false,
+        "name": "Akron Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137037,
+        "investigatingAgencyIdentityId": 205204
+      },
+      "physicalDescription": {
+        "id": 237183,
+        "hairColor": {
+          "id": 14,
+          "name": "Bald",
+          "localizedName": "Bald"
+        },
+        "facialHairDescription": "beard and mustache",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 267331,
+          "identityId": 249863,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "caption": "picture of Maurice Goff",
+          "isPublic": true,
+          "createdDateTime": "2026-11-26T18:05:48.773",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 711,
+              "width": 538,
+              "storageKey": "25e45825ff384cd29da09a9e8fda1b9b",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/164993/Images/249863/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 91,
+              "storageKey": "534e16e9e14c44ad8fa86a6d41445911",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/164993/Images/249863/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/164993/Images/249863/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140741,
+        "defaultImageIdentityId": 249863
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/164993/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/164993/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/164993/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Ohio"
+    },
+    {
+      "id": 165092,
+      "idFormatted": "MP165092",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-30T18:33:53.247",
+      "modifiedDateTime": "2026-12-01T21:37:46.767",
+      "subjectIdentification": {
+        "id": 273644,
+        "firstName": "Zahmaya",
+        "middleName": "Renee",
+        "lastName": "Davis",
+        "currentMinAge": 13,
+        "currentMaxAge": 13,
+        "computedMissingMinAge": 13,
+        "computedMissingMaxAge": 13
+      },
+      "subjectDescription": {
+        "id": 242757,
+        "heightFrom": 64,
+        "weightFrom": 105,
+        "weightTo": 110,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288567,
+        "circumstancesOfDisappearance": "Unknown location."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143158,
+          "identityId": 129510,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Zahmaya Renee Davis was last seen wearing a black t-shirt with white Supreme writing, and black biker."
+        },
+        {
+          "id": 143157,
+          "identityId": 129523,
+          "article": {
+            "id": 4,
+            "name": "Footwear",
+            "localizedName": "Footwear",
+            "ordinal": 4
+          },
+          "description": "Zahmaya Renee Davis was last seen wearing black crocs and black socks."
+        }
+      ],
+      "sighting": {
+        "id": 340923,
+        "date": "2026-11-29",
+        "address": {
+          "city": "Riviera Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 430,
+            "name": "Palm Beach County",
+            "displayName": "Palm Beach"
+          },
+          "countyId": 0,
+          "zipCode": "33404"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.7835302,
+            "lon": -80.0638882
+          },
+          "formattedAddress": "Riviera Beach, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205233,
+          "isCaseOwner": false,
+          "name": "Riviera Beach Police Department",
+          "city": "Riviera Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 430,
+            "name": "Palm Beach County",
+            "localizedName": "Palm Beach"
+          },
+          "countyDisplayName": "Palm Beach",
+          "selection": {
+            "id": 239069,
+            "agency": {
+              "id": 47955,
+              "name": "Riviera Beach Police Department",
+              "street1": "600 West Blue Heron Blvd",
+              "city": "Riviera Beach",
+              "county": {
+                "id": 430,
+                "name": "Palm Beach County",
+                "localizedName": "Palm Beach"
+              },
+              "zipCode": "33404",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "5618454123",
+              "email": "police@rivierabch.com",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.rivierabch.com/police"
+            }
+          },
+          "caseNumber": "26-07188"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47955,
+        "isCaseOwner": false,
+        "name": "Riviera Beach Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137070,
+        "investigatingAgencyIdentityId": 205233
+      },
+      "physicalDescription": {
+        "id": 237216,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Afro/Ponytail",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165092/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165092/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165092/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165093,
+      "idFormatted": "MP165093",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-30T18:37:40.35",
+      "modifiedDateTime": "2026-11-30T23:18:31.553",
+      "subjectIdentification": {
+        "id": 273645,
+        "firstName": "Kayla",
+        "middleName": "Marie",
+        "lastName": "Coleman",
+        "currentMinAge": 30,
+        "currentMaxAge": 30,
+        "computedMissingMinAge": 30,
+        "computedMissingMaxAge": 30
+      },
+      "subjectDescription": {
+        "id": 242758,
+        "heightFrom": 69,
+        "weightFrom": 135,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288501,
+        "circumstancesOfDisappearance": "Kayla was seen at a medical appointment in Oakland, CA on May 29, 2026 but has not been in recent contact with her family which is abnormal."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340852,
+        "date": "2026-05-29",
+        "address": {
+          "city": "Oakland",
+          "state": {
+            "id": 3,
+            "name": "California",
+            "displayName": "CA"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 247,
+            "name": "Alameda County",
+            "displayName": "Alameda"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 37.8043514,
+            "lon": -122.2711639
+          },
+          "formattedAddress": "Oakland, CA, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205234,
+          "isCaseOwner": false,
+          "name": "Eureka  Police Department",
+          "city": "Eureka",
+          "state": {
+            "id": 3,
+            "name": "California",
+            "localizedName": "CA"
+          },
+          "stateDisplayName": "CA",
+          "county": {
+            "id": 258,
+            "name": "Humboldt County",
+            "localizedName": "Humboldt"
+          },
+          "countyDisplayName": "Humboldt",
+          "selection": {
+            "id": 239070,
+            "agency": {
+              "id": 55144,
+              "name": "Eureka  Police Department",
+              "street1": "604 C Street",
+              "city": "Eureka",
+              "county": {
+                "id": 258,
+                "name": "Humboldt County",
+                "localizedName": "Humboldt"
+              },
+              "zipCode": "95501",
+              "state": {
+                "id": 3,
+                "name": "California",
+                "localizedName": "CA"
+              },
+              "phone": "7074414044",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.ci.eureka.ca.gov/depts/police/default.asp"
+            }
+          },
+          "caseNumber": "26-002099"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 55144,
+        "isCaseOwner": false,
+        "name": "Eureka  Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137071,
+        "investigatingAgencyIdentityId": 205234
+      },
+      "physicalDescription": {
+        "id": 237215,
+        "hairColor": {
+          "id": 7,
+          "name": "Blond/Strawberry",
+          "localizedName": "Blond/Strawberry"
+        },
+        "headHairDescription": "Shoulder length or longer hair possibly died a reddish brown.",
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 115197,
+          "identityId": 103496,
+          "physicalFeature": {
+            "id": 5,
+            "name": "Piercing",
+            "localizedName": "Piercing",
+            "ordinal": 5
+          },
+          "description": "Pierced ears"
+        },
+        {
+          "id": 115198,
+          "identityId": 103495,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "Right Arm (elbow area) - Compass\nSeveral tattoos on shoulder area"
+        }
+      ],
+      "images": [
+        {
+          "id": 267267,
+          "identityId": 249896,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-11-30T18:44:07.74",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 492,
+              "width": 390,
+              "storageKey": "60cbadcb94f14277b8a5fbf4e51d54f0",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165093/Images/249896/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 95,
+              "storageKey": "24297ec845844a838fcb3d486d13b17d",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165093/Images/249896/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165093/Images/249896/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140762,
+        "defaultImageIdentityId": 249896
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165093/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165093/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165093/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/California"
+    },
+    {
+      "id": 165084,
+      "idFormatted": "MP165084",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-30T16:46:45.327",
+      "modifiedDateTime": "2026-12-01T22:27:25.027",
+      "subjectIdentification": {
+        "id": 273639,
+        "firstName": "Marissa",
+        "middleName": "Jade",
+        "lastName": "Hedrick",
+        "currentMinAge": 17,
+        "currentMaxAge": 17,
+        "computedMissingMinAge": 17,
+        "computedMissingMaxAge": 17
+      },
+      "subjectDescription": {
+        "id": 242753,
+        "heightFrom": 60,
+        "weightFrom": 250,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 120995
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288584,
+        "circumstancesOfDisappearance": "Juvenile walked out of a facility in Lancaster, PA. It is suspected that her leaving was voluntary, and she is believed to be residing in York City, PA."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340843,
+        "date": "2026-11-19",
+        "address": {
+          "city": "Lancaster",
+          "state": {
+            "id": 24,
+            "name": "Pennsylvania",
+            "displayName": "PA"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2345,
+            "name": "Lancaster County",
+            "displayName": "Lancaster"
+          },
+          "countyId": 0,
+          "zipCode": "17603"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.0144597,
+            "lon": -76.3289941
+          },
+          "formattedAddress": "Rohrerstown, PA 17603, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205229,
+          "isCaseOwner": false,
+          "name": "Lancaster Township Police",
+          "city": "Lancaster",
+          "state": {
+            "id": 24,
+            "name": "Pennsylvania",
+            "localizedName": "PA"
+          },
+          "stateDisplayName": "PA",
+          "county": {
+            "id": 2345,
+            "name": "Lancaster County",
+            "localizedName": "Lancaster"
+          },
+          "countyDisplayName": "Lancaster",
+          "selection": {
+            "id": 239064,
+            "contact": {
+              "id": 325960,
+              "firstName": "Josh",
+              "lastName": "Whiteside",
+              "jobTitle": "Detective",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 80605,
+              "name": "Lancaster Township Police",
+              "street1": "1250 Maple Avenue",
+              "city": "Lancaster",
+              "county": {
+                "id": 2345,
+                "name": "Lancaster County",
+                "localizedName": "Lancaster"
+              },
+              "zipCode": "17603",
+              "state": {
+                "id": 24,
+                "name": "Pennsylvania",
+                "localizedName": "PA"
+              },
+              "phone": "7178925873",
+              "email": "ltpd@lancastertownshippolice.org",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://lancaster.crimewatchpa.com/lancastertwppd"
+            }
+          },
+          "caseNumber": "LT-26-06940",
+          "dateReported": "2026-11-19"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 80605,
+        "isCaseOwner": false,
+        "name": "Lancaster Township Police"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137065,
+        "investigatingAgencyIdentityId": 205229
+      },
+      "physicalDescription": {
+        "id": 237209,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "headHairDescription": "Often pulled back in a ponytail, wavy, part in the middle.",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "eyeDescription": "Wears corrective lenses (glasses)"
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 115195,
+          "identityId": 103494,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "Has a tattoo of a flower on her left forearm."
+        }
+      ],
+      "images": [
+        {
+          "id": 267329,
+          "identityId": 249941,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-01T22:25:07.307",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 178,
+              "width": 178,
+              "storageKey": "f540aa81fdc145158108065d1592086c",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249941/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 120,
+              "storageKey": "7e014f0760f24beca476ad152b2cadc6",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249941/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249941/Download"
+        },
+        {
+          "id": 267328,
+          "identityId": 249940,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 9,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 90
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-01T22:25:06.233",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 163,
+              "width": 122,
+              "storageKey": "9c10a3e48bb14dd1bc6fa7bc8dbff6b9",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249940/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "0aca1302c0ef4f8ea8cf7606ae4b90a9",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249940/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249940/Download"
+        },
+        {
+          "id": 267330,
+          "identityId": 249889,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-11-30T16:55:20.69",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 447,
+              "width": 335,
+              "storageKey": "6370022c7c514d928c2e425cbe9fe6d6",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249889/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "26d413ab2e414653b7e3eba0a6dd2c0b",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249889/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/249889/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140790,
+        "defaultImageIdentityId": 249941
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165084/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Pennsylvania"
+    },
+    {
+      "id": 165103,
+      "idFormatted": "MP165103",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-11-30T20:51:18.287",
+      "modifiedDateTime": "2026-12-01T20:57:01.61",
+      "subjectIdentification": {
+        "id": 273650,
+        "firstName": "Fabin",
+        "middleName": "Efrain",
+        "lastName": "Santana",
+        "nicknames": "Fabin Francisco/ Fabin Torres",
+        "currentMinAge": 14,
+        "currentMaxAge": 14,
+        "computedMissingMinAge": 14,
+        "computedMissingMaxAge": 14
+      },
+      "subjectDescription": {
+        "id": 242765,
+        "heightFrom": 69,
+        "weightFrom": 150,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121000,
+        "ncmecNumber": "2110811"
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288564,
+        "circumstancesOfDisappearance": "Last seen at his residence in St. Augustine, FL on October 9, 2026, at 1900 hours. Juvenile is believed to be staying in Duval County and is said to be actively communicating with a family member daily via text, Facetime, and social media platforms."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143152,
+          "identityId": 129522,
+          "article": {
+            "id": 1,
+            "name": "Accessories",
+            "localizedName": "Accessories",
+            "ordinal": 1
+          },
+          "description": "Last seen carrying a black backpack."
+        },
+        {
+          "id": 143153,
+          "identityId": 129512,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Last seen wearing black pants and black hoodie."
+        }
+      ],
+      "sighting": {
+        "id": 340860,
+        "date": "2026-10-09",
+        "address": {
+          "city": "St. Augustine",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 438,
+            "name": "St. Johns County",
+            "displayName": "St. Johns"
+          },
+          "countyId": 0,
+          "zipCode": "32086"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 29.8921835,
+            "lon": -81.3139313
+          },
+          "formattedAddress": "St. Augustine, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205237,
+          "isCaseOwner": false,
+          "name": "St. Johns County Sheriffs Office",
+          "city": "St. Augustine",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 438,
+            "name": "St. Johns County",
+            "localizedName": "St. Johns"
+          },
+          "countyDisplayName": "St. Johns",
+          "selection": {
+            "id": 239074,
+            "agency": {
+              "id": 43992,
+              "name": "St. Johns County Sheriffs Office",
+              "street1": "4015 Lewis Speedway",
+              "city": "St. Augustine",
+              "county": {
+                "id": 438,
+                "name": "St. Johns County",
+                "localizedName": "St. Johns"
+              },
+              "zipCode": "32084",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "9048248304",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "www.sjso.org"
+            }
+          },
+          "caseNumber": "SJSO26OFF010491"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43992,
+        "isCaseOwner": false,
+        "name": "St. Johns County Sheriffs Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137074,
+        "investigatingAgencyIdentityId": 205237
+      },
+      "physicalDescription": {
+        "id": 237221,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Thick, medium length hair.",
+        "bodyHairDescription": "Unknown",
+        "facialHairDescription": "Unknown",
+        "leftEyeColor": {
+          "id": 1,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "rightEyeColor": {
+          "id": 1,
+          "name": "Black",
+          "localizedName": "Black"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 115199,
+          "identityId": 103497,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "Visible scar around his right thumb."
+        }
+      ],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165103/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165103/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165103/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165114,
+      "idFormatted": "MP165114",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-01T03:09:14.703",
+      "modifiedDateTime": "2026-12-01T20:38:18.623",
+      "subjectIdentification": {
+        "id": 273652,
+        "firstName": "KATHARINE",
+        "middleName": "LAFAYE",
+        "lastName": "RUTLEDGE",
+        "currentMinAge": 60,
+        "currentMaxAge": 60,
+        "computedMissingMinAge": 59,
+        "computedMissingMaxAge": 59
+      },
+      "subjectDescription": {
+        "id": 242767,
+        "heightFrom": 68,
+        "weightFrom": 122,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121002
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288559,
+        "circumstancesOfDisappearance": "LAST SEEN BEFORE HURRICANE ISAIAS AND FAMILY CANNOT LOCATE KATHARINE, DOES NOT DRIVE OR HAVE A VEHICLE"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340910,
+        "date": "2026-10-09",
+        "address": {
+          "city": "Pensacola",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 396,
+            "name": "Escambia County",
+            "displayName": "Escambia"
+          },
+          "countyId": 0,
+          "zipCode": "32503"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 30.4580512,
+            "lon": -87.21703950000001
+          },
+          "formattedAddress": "Pensacola, FL 32503, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205239,
+          "isCaseOwner": false,
+          "name": "Pensacola Police Department",
+          "city": "Pensacola",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 396,
+            "name": "Escambia County",
+            "localizedName": "Escambia"
+          },
+          "countyDisplayName": "Escambia",
+          "selection": {
+            "id": 239081,
+            "agency": {
+              "id": 45411,
+              "name": "Pensacola Police Department",
+              "street1": "711 North Hayne Street",
+              "city": "Pensacola",
+              "county": {
+                "id": 396,
+                "name": "Escambia County",
+                "localizedName": "Escambia"
+              },
+              "zipCode": "32534",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "8504351900",
+              "email": "nheintzelman@cityofpensacola.com",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.cityofpensacola.com/733/Pensacola-Police-Department"
+            }
+          },
+          "caseNumber": "26-009115"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 45411,
+        "isCaseOwner": false,
+        "name": "Pensacola Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137076,
+        "investigatingAgencyIdentityId": 205239
+      },
+      "physicalDescription": {
+        "id": 237224,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165114/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165114/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165114/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
     }
   ]
 }
