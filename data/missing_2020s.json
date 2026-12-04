@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T06:40:49.571048+00:00",
+  "generated_at": "2026-12-04T14:32:10.568582+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7955,
+  "count": 7956,
   "cases": [
     {
       "id": 64325,
@@ -2006816,6 +2006816,229 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165150/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165150/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165161,
+      "idFormatted": "MP165161",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-02T13:02:45.54",
+      "modifiedDateTime": "2026-12-03T19:33:37.923",
+      "subjectIdentification": {
+        "id": 273700,
+        "firstName": "Madison",
+        "lastName": "Hendrix",
+        "currentMinAge": 15,
+        "currentMaxAge": 15,
+        "computedMissingMinAge": 15,
+        "computedMissingMaxAge": 15
+      },
+      "subjectDescription": {
+        "id": 242797,
+        "heightFrom": 62,
+        "heightTo": 63,
+        "weightFrom": 105,
+        "weightTo": 110,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121018
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288620,
+        "circumstancesOfDisappearance": "Madison Hendrix was last seen at her residence on the morning of 11/25/2026. Madison's clothing and possible destination are unknown."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 340961,
+        "date": "2026-11-25",
+        "address": {
+          "city": "Lawton",
+          "state": {
+            "id": 33,
+            "name": "Oklahoma",
+            "displayName": "OK"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2212,
+            "name": "Comanche County",
+            "displayName": "Comanche"
+          },
+          "countyId": 0,
+          "zipCode": "73505"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 34.631685,
+            "lon": -98.5062007
+          },
+          "formattedAddress": "Lawton, OK 73505, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205262,
+          "isCaseOwner": false,
+          "name": "Lawton Police Department",
+          "city": "Lawton",
+          "state": {
+            "id": 33,
+            "name": "Oklahoma",
+            "localizedName": "OK"
+          },
+          "stateDisplayName": "OK",
+          "county": {
+            "id": 2212,
+            "name": "Comanche County",
+            "localizedName": "Comanche"
+          },
+          "countyDisplayName": "Comanche",
+          "selection": {
+            "id": 239128,
+            "agency": {
+              "id": 43177,
+              "name": "Lawton Police Department",
+              "street1": "100 South Railroad Street",
+              "city": "Lawton",
+              "county": {
+                "id": 2212,
+                "name": "Comanche County",
+                "localizedName": "Comanche"
+              },
+              "zipCode": "73501",
+              "state": {
+                "id": 33,
+                "name": "Oklahoma",
+                "localizedName": "OK"
+              },
+              "phone": "5805813270",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-00086945"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43177,
+        "isCaseOwner": false,
+        "name": "Lawton Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137114,
+        "investigatingAgencyIdentityId": 205262
+      },
+      "physicalDescription": {
+        "id": 237254,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 267356,
+          "identityId": 249951,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "caption": "Madison Hendrix image",
+          "isPublic": true,
+          "createdDateTime": "2026-12-02T13:06:00.543",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 397,
+              "width": 416,
+              "storageKey": "0c17889234a644578029a0dd22687af6",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/249951/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 115,
+              "width": 120,
+              "storageKey": "03fa96270057484a9fde908ee57882aa",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/249951/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/249951/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140797,
+        "defaultImageIdentityId": 249951
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Oklahoma"
     }
   ]
 }
