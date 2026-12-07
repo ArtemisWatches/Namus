@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-26T16:38:56.157899+00:00",
+  "generated_at": "2026-12-07T18:51:40.336080+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2677,
+  "count": 2683,
   "cases": [
     {
       "id": 64643,
@@ -796399,6 +796399,1655 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/164898/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/164898/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Illinois"
+    },
+    {
+      "id": 165203,
+      "idFormatted": "UP165203",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-03T14:04:38.49",
+      "modifiedDateTime": "2026-12-07T14:30:44.5",
+      "caseIdentification": {
+        "id": 53725,
+        "caseNumber": "09-26-0365"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74877,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 7,
+          "name": "Adult",
+          "localizedName": "Adult"
+        },
+        "heightFrom": 70,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "possibleFirstName": "Calvin",
+        "possibleLastName": "Miller",
+        "weightFrom": 53,
+        "weightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        }
+      },
+      "circumstances": {
+        "id": 80948,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-04-23",
+        "address": {
+          "city": "Union City",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1844,
+            "name": "Hudson County",
+            "displayName": "Hudson"
+          },
+          "countyId": 0,
+          "zipCode": "07087"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Skeletal remains found within a homeless encampment in a wooded area adjacent to the light rail tracks in Union City, NJ.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.773694,
+            "lon": -74.0270745
+          },
+          "formattedAddress": "Union City, NJ 07087, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56554,
+        "conditionOfRemains": {
+          "id": 7,
+          "name": "Not recognizable - Near complete or complete skeleton",
+          "localizedName": "Not recognizable - Near complete or complete skeleton"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59776,
+          "identityId": 50143,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "blue jeans",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59777,
+          "identityId": 50144,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "yellow hospital socks",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59778,
+          "identityId": 50145,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "black long-sleeve shirt",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59779,
+          "identityId": 50146,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "underwear",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48675,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "headHairDescription": "Mostly bald/skeletonized. Some curly orange-ish hair around base of skull and temples.",
+        "facialHairDescription": "Beard, mustache, and eyebrows orange-ish in color.",
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [
+        {
+          "id": 28999,
+          "identityId": 27576,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 21,
+            "name": "Other",
+            "localizedName": "Other",
+            "ordinal": 210
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T14:17:23.597",
+          "file": {
+            "mimeType": "application/pdf",
+            "fileName": "09-26-0365-RIME",
+            "fileExtension": "pdf",
+            "storageKey": "2770cb590b1946c3b36bcc25279e4132",
+            "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165203/Documents/27576"
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165203/Documents/27576/Download"
+        }
+      ],
+      "investigatingAgencies": [
+        {
+          "id": 53727,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65459,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "09-26-0365",
+          "dateReported": "2026-04-23"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26795,
+        "investigatingAgencyIdentityId": 53727
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165203/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165203/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
+    },
+    {
+      "id": 165215,
+      "idFormatted": "UP165215",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-03T15:26:03.443",
+      "modifiedDateTime": "2026-12-07T15:21:08.673",
+      "caseIdentification": {
+        "id": 53728,
+        "caseNumber": "20-21-0893"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74884,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "estimatedAgeGroup": {
+          "id": 11,
+          "name": "Adult - Pre 50",
+          "localizedName": "Adult - Pre 50"
+        },
+        "heightFrom": 63,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightFrom": 140,
+        "weightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        }
+      },
+      "circumstances": {
+        "id": 80956,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2021-08-26",
+        "address": {
+          "city": "Plainfield",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1855,
+            "name": "Union County",
+            "displayName": "Union"
+          },
+          "countyId": 0,
+          "zipCode": "07060"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Found unresponsive on the ground near intersection of Park Ave and E. 7th St., in Plainfield, NJ. Pronounced upon arrival in ED of JFK University Medical Center.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.61374379999999,
+            "lon": -74.4232507
+          },
+          "formattedAddress": "Plainfield, NJ 07060, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56558,
+        "conditionOfRemains": {
+          "id": 1,
+          "name": "Recognizable face",
+          "localizedName": "Recognizable face"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48681,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Straight, black scalp hair",
+        "facialHairDescription": "brown mustache and brown goatee",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 139189,
+          "identityId": 125806,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T15:40:39.37",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 1600,
+              "width": 1200,
+              "storageKey": "7d987f1c25924e6980b890f1f4cde7cc",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Images/125806/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "fb9be5bf583d4b0a93ed2398d5cf58b1",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Images/125806/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Images/125806/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 27096,
+        "defaultImageIdentityId": 125806
+      },
+      "documents": [
+        {
+          "id": 29004,
+          "identityId": 27581,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 21,
+            "name": "Other",
+            "localizedName": "Other",
+            "ordinal": 210
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T15:37:38.327",
+          "file": {
+            "mimeType": "application/pdf",
+            "fileName": "Rime Report 002",
+            "fileExtension": "pdf",
+            "storageKey": "2d1b21e0531d47ff81907b038bda36de",
+            "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Documents/27581"
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Documents/27581/Download"
+        }
+      ],
+      "investigatingAgencies": [
+        {
+          "id": 53730,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65462,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "20-21-0893",
+          "dateReported": "2021-08-27"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26798,
+        "investigatingAgencyIdentityId": 53730
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165215/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
+    },
+    {
+      "id": 165206,
+      "idFormatted": "UP165206",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-03T14:29:03.937",
+      "modifiedDateTime": "2026-12-07T15:44:00.967",
+      "caseIdentification": {
+        "id": 53726,
+        "caseNumber": "16-26-0432"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74879,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "estimatedAgeGroup": {
+          "id": 13,
+          "name": "Adult - Pre 70",
+          "localizedName": "Adult - Pre 70"
+        },
+        "heightFrom": 65,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "possibleFirstName": "Luis",
+        "possibleLastName": "Gonzalez",
+        "weightFrom": 182,
+        "weightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        }
+      },
+      "circumstances": {
+        "id": 80950,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-06-10",
+        "address": {
+          "city": "Paterson",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1851,
+            "name": "Passaic County",
+            "displayName": "Passaic"
+          },
+          "countyId": 0,
+          "zipCode": "07501"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Found in a grassy area under a highway bridge",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.9111613,
+            "lon": -74.1621634
+          },
+          "formattedAddress": "Paterson, NJ 07501, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56555,
+        "conditionOfRemains": {
+          "id": 1,
+          "name": "Recognizable face",
+          "localizedName": "Recognizable face"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59783,
+          "identityId": 50147,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "One black sock",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59781,
+          "identityId": 50148,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Tan medical wrap used as a belt.",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59782,
+          "identityId": 50149,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Tan cargo pants",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48677,
+        "hairColor": {
+          "id": 3,
+          "name": "White",
+          "localizedName": "White"
+        },
+        "headHairDescription": "Mostly bald with scattered white hairs around back of head.",
+        "facialHairDescription": "Short salt and pepper mustache and beard.",
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 139154,
+          "identityId": 125771,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T14:36:58.283",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 4000,
+              "width": 6000,
+              "storageKey": "b6e212595d1f4e73bfa94aa3fd2ea320",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125771/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 80,
+              "width": 120,
+              "storageKey": "f81c25f3943a494ab925555499441310",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125771/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125771/Download"
+        },
+        {
+          "id": 139155,
+          "identityId": 125772,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T14:37:15.143",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 4000,
+              "width": 6000,
+              "storageKey": "3d28fdc6b99d4e3fbb720ddbe761284c",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125772/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 80,
+              "width": 120,
+              "storageKey": "90f441a3886c4e159df8b4409615baa4",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125772/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125772/Download"
+        },
+        {
+          "id": 139328,
+          "identityId": 125944,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-07T15:44:00.47",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 4000,
+              "width": 6000,
+              "storageKey": "fee21698b308454dbe97709439e824c2",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125944/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 80,
+              "width": 120,
+              "storageKey": "098a316b414e4af39b5583f82d407f85",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125944/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/125944/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 27110,
+        "defaultImageIdentityId": 125944
+      },
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53728,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65460,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "16-26-0432",
+          "dateReported": "2026-06-10"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26796,
+        "investigatingAgencyIdentityId": 53728
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165206/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
+    },
+    {
+      "id": 165220,
+      "idFormatted": "UP165220",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-03T15:47:53.907",
+      "modifiedDateTime": "2026-12-07T13:12:29.547",
+      "caseIdentification": {
+        "id": 53729,
+        "caseNumber": "20-22-0483"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74887,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "estimatedAgeGroup": {
+          "id": 11,
+          "name": "Adult - Pre 50",
+          "localizedName": "Adult - Pre 50"
+        },
+        "estimatedAgeFrom": 30,
+        "estimatedAgeTo": 50,
+        "heightFrom": 69,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightFrom": 160,
+        "weightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        }
+      },
+      "circumstances": {
+        "id": 80958,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2022-04-30",
+        "address": {
+          "city": "Plainfield",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1855,
+            "name": "Union County",
+            "displayName": "Union"
+          },
+          "countyId": 0,
+          "zipCode": "07060"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Found near intersection of W Front St., and Central Ave., Plainfield, NJ 07060. Pronounced shortly after in ED of JFK Medical Center.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.61374379999999,
+            "lon": -74.4232507
+          },
+          "formattedAddress": "Plainfield, NJ 07060, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56559,
+        "conditionOfRemains": {
+          "id": 1,
+          "name": "Recognizable face",
+          "localizedName": "Recognizable face"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48683,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Shaggy black hair",
+        "facialHairDescription": "Dark stubble around chin and top lip",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 18022,
+          "identityId": 15087,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "2.5\" rectangular hyperpigmented scar in left inguinal area"
+        },
+        {
+          "id": 18023,
+          "identityId": 15088,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "multiple horizontally oriented linear scars on dorsal left forearm"
+        },
+        {
+          "id": 18024,
+          "identityId": 15089,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "irregular scars on knees and anterior legs"
+        }
+      ],
+      "images": [
+        {
+          "id": 139209,
+          "identityId": 125826,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T15:56:35.997",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 1200,
+              "width": 1188,
+              "storageKey": "862a69bdda6441098765dfd472284903",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165220/Images/125826/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 119,
+              "storageKey": "1a4914bb172d4c918924fd6be9d3957e",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165220/Images/125826/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165220/Images/125826/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 27097,
+        "defaultImageIdentityId": 125826
+      },
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53731,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65463,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "20-22-0483",
+          "dateReported": "2022-04-30"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26799,
+        "investigatingAgencyIdentityId": 53731
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165220/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165220/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
+    },
+    {
+      "id": 165213,
+      "idFormatted": "UP165213",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-03T15:07:23.54",
+      "modifiedDateTime": "2026-12-07T15:03:01.507",
+      "caseIdentification": {
+        "id": 53727,
+        "caseNumber": "07-26-1222"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74883,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 13,
+          "name": "Adult - Pre 70",
+          "localizedName": "Adult - Pre 70"
+        },
+        "heightFrom": 68,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "possibleFirstName": "Tim",
+        "possibleLastName": "Johnson",
+        "possibleNicknames": "Tim Robinson",
+        "weightFrom": 123,
+        "weightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        }
+      },
+      "circumstances": {
+        "id": 80953,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-07-05",
+        "address": {
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "displayName": "Essex"
+          },
+          "countyId": 0,
+          "zipCode": "07108"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Found in residence where he was allowed to stay temporarily.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.7235275,
+            "lon": -74.197388
+          },
+          "formattedAddress": "Newark, NJ 07108, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56556,
+        "conditionOfRemains": {
+          "id": 3,
+          "name": "Not recognizable - Decomposing/putrefaction",
+          "localizedName": "Not recognizable - Decomposing/putrefaction"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59784,
+          "identityId": 50150,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Gray pants",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59785,
+          "identityId": 50151,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Red shorts",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48679,
+        "hairColor": {
+          "id": 3,
+          "name": "White",
+          "localizedName": "White"
+        },
+        "headHairDescription": "Curly gray-white scalp hair measures up to 4\"",
+        "facialHairDescription": "gray 1/2\" beard",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [
+        {
+          "id": 29002,
+          "identityId": 27579,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 21,
+            "name": "Other",
+            "localizedName": "Other",
+            "ordinal": 210
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T15:13:41.52",
+          "file": {
+            "mimeType": "application/pdf",
+            "fileName": "07-26-1222-RIME",
+            "fileExtension": "pdf",
+            "storageKey": "ed76335b563a420d9ac4e32163d0dd76",
+            "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165213/Documents/27579"
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165213/Documents/27579/Download"
+        }
+      ],
+      "investigatingAgencies": [
+        {
+          "id": 53729,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65461,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "07-26-1222",
+          "dateReported": "2026-07-05"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26797,
+        "investigatingAgencyIdentityId": 53729
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165213/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165213/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
+    },
+    {
+      "id": 165223,
+      "idFormatted": "UP165223",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-03T16:07:29.457",
+      "modifiedDateTime": "2026-12-07T15:18:08.017",
+      "caseIdentification": {
+        "id": 53731,
+        "caseNumber": "20-25-0146"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74892,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "estimatedAgeGroup": {
+          "id": 7,
+          "name": "Adult",
+          "localizedName": "Adult"
+        },
+        "estimatedAgeFrom": 50,
+        "estimatedAgeTo": 100,
+        "heightFrom": 68,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 80963,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2025-02-18",
+        "address": {
+          "city": "Elizabeth",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1855,
+            "name": "Union County",
+            "displayName": "Union"
+          },
+          "countyId": 0,
+          "zipCode": "07206"
+        },
+        "description": "wooded area near train tracks at intersection of Trumbull St., and Dowd Ave.",
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Skeletonized remains found in a concrete possible storage shed within a wooded area near train tracks at intersection of Trumbull St., and Dowd Ave., in Elizabeth NJ.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.6517773,
+            "lon": -74.1797766
+          },
+          "formattedAddress": "Elizabethport, NJ 07206, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56561,
+        "conditionOfRemains": {
+          "id": 7,
+          "name": "Not recognizable - Near complete or complete skeleton",
+          "localizedName": "Not recognizable - Near complete or complete skeleton"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59786,
+          "identityId": 50152,
+          "article": {
+            "id": 5,
+            "name": "Jewelry",
+            "localizedName": "Jewelry",
+            "ordinal": 5
+          },
+          "description": "red beaded rosary",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48686,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 139300,
+          "identityId": 125917,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 20,
+            "name": "Jewelry",
+            "localizedName": "Jewelry",
+            "ordinal": 200
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T16:21:26.887",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 3648,
+              "width": 5472,
+              "storageKey": "c5973e0981ae4e14a236014b72bfc138",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/125917/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 80,
+              "width": 120,
+              "storageKey": "9655207f4e1042e887682bc1d7ba5da5",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/125917/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/125917/Download"
+        },
+        {
+          "id": 139301,
+          "identityId": 125918,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 20,
+            "name": "Jewelry",
+            "localizedName": "Jewelry",
+            "ordinal": 200
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-03T16:22:21.267",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 722,
+              "width": 3103,
+              "storageKey": "69e6b82f00574f46af28dae1fee4d4e0",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/125918/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 28,
+              "width": 120,
+              "storageKey": "e5bc2565d46948e5941034d627986041",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/125918/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/125918/Download"
+        }
+      ],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53732,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65464,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "20-25-0146",
+          "dateReported": "2025-02-18"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26800,
+        "investigatingAgencyIdentityId": 53732
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
     }
   ]
 }
