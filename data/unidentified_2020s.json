@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T18:51:40.336080+00:00",
+  "generated_at": "2026-12-08T17:55:35.298211+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2683,
+  "count": 2684,
   "cases": [
     {
       "id": 64643,
@@ -798048,6 +798048,211 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165223/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
+    },
+    {
+      "id": 165240,
+      "idFormatted": "UP165240",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-04T14:45:50.807",
+      "modifiedDateTime": "2026-12-07T21:45:29.887",
+      "caseIdentification": {
+        "id": 53733,
+        "caseNumber": "2515524"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74897,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 1,
+          "name": "Cannot Determine",
+          "localizedName": "Cannot Determine"
+        },
+        "estimatedAgeFrom": 14,
+        "estimatedAgeTo": 99,
+        "heightFrom": 60,
+        "heightTo": 67,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 80968,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2025-09-26",
+        "address": {
+          "city": "Bedford",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "displayName": "TX"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2809,
+            "name": "Tarrant County",
+            "displayName": "Tarrant"
+          },
+          "countyId": 0,
+          "zipCode": "76022"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Isolated skeletonized right femur discovered in the backyard of a private residence.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 32.8329317,
+            "lon": -97.14401459999999
+          },
+          "formattedAddress": "Bedford, TX 76022, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56564,
+        "headNotRecovered": true,
+        "torsoNotRecovered": true,
+        "limbsNotRecovered": true,
+        "handsNotRecovered": true,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48690,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53737,
+          "isCaseOwner": false,
+          "name": "Tarrant County Medical Examiner's Office",
+          "city": "Fort Worth",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "localizedName": "TX"
+          },
+          "stateDisplayName": "TX",
+          "county": {
+            "id": 2809,
+            "name": "Tarrant County",
+            "localizedName": "Tarrant"
+          },
+          "countyDisplayName": "Tarrant",
+          "selection": {
+            "id": 65472,
+            "contact": {
+              "id": 101328,
+              "firstName": "Christian",
+              "lastName": "Crowder",
+              "jobTitle": "Chief, Human Identification Laboratory",
+              "roleId": 6,
+              "role": "Forensic Anthropologist",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 35260,
+              "name": "Tarrant County Medical Examiner's Office",
+              "street1": "200 Feliks Gwozdz Plaza",
+              "city": "Fort Worth",
+              "county": {
+                "id": 2809,
+                "name": "Tarrant County",
+                "localizedName": "Tarrant"
+              },
+              "zipCode": "76104",
+              "state": {
+                "id": 32,
+                "name": "Texas",
+                "localizedName": "TX"
+              },
+              "phone": "8179205700",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "http://access.tarrantcounty.com/en/medical-examiner.html"
+            }
+          },
+          "caseNumber": "2515524",
+          "dateReported": "2025-09-26"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26804,
+        "investigatingAgencyIdentityId": 53737
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165240/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165240/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Texas"
     }
   ]
 }

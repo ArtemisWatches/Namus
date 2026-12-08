@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T14:32:10.568582+00:00",
+  "generated_at": "2026-12-08T17:55:26.464171+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7956,
+  "count": 7960,
   "cases": [
     {
       "id": 64325,
@@ -2007039,6 +2007039,809 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165161/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Oklahoma"
+    },
+    {
+      "id": 165236,
+      "idFormatted": "MP165236",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-04T12:51:52.14",
+      "modifiedDateTime": "2026-12-08T15:04:35.673",
+      "subjectIdentification": {
+        "id": 273749,
+        "firstName": "Tony",
+        "middleName": "Lynn",
+        "lastName": "Young",
+        "currentMinAge": 46,
+        "currentMaxAge": 46,
+        "computedMissingMinAge": 46,
+        "computedMissingMaxAge": 46
+      },
+      "subjectDescription": {
+        "id": 242840,
+        "heightFrom": 67,
+        "heightTo": 68,
+        "weightFrom": 220,
+        "weightTo": 240,
+        "ethnicities": [
+          {
+            "id": 5,
+            "name": "American Indian / Alaska Native",
+            "localizedName": "American Indian / Alaska Native"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "American Indian / Alaska Native",
+          "localizedName": "American Indian / Alaska Native"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribalAffiliation": {
+          "id": 1,
+          "name": "Yes",
+          "localizedName": "Yes"
+        },
+        "tribeAssociations": [
+          {
+            "tribe": {
+              "tribeId": 61,
+              "tribeName": "Cherokee Nation"
+            },
+            "isEnrolled": true
+          }
+        ]
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288914,
+        "circumstancesOfDisappearance": "Tony was last seen on 12/01/2026 in a gold colored Dodge Ram."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341044,
+        "date": "2026-12-01",
+        "address": {
+          "city": "Collinsville",
+          "state": {
+            "id": 33,
+            "name": "Oklahoma",
+            "displayName": "OK"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2268,
+            "name": "Tulsa County",
+            "displayName": "Tulsa"
+          },
+          "countyId": 0,
+          "zipCode": "74021"
+        },
+        "missingFromTribalLand": {
+          "id": 1,
+          "name": "Yes",
+          "localizedName": "Yes"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 1,
+          "name": "Yes",
+          "localizedName": "Yes"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 36.3645384,
+            "lon": -95.83887659999999
+          },
+          "formattedAddress": "Collinsville, OK 74021, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205291,
+          "isCaseOwner": false,
+          "name": "Collinsville Police Department",
+          "city": "Collinsville",
+          "state": {
+            "id": 33,
+            "name": "Oklahoma",
+            "localizedName": "OK"
+          },
+          "stateDisplayName": "OK",
+          "county": {
+            "id": 2268,
+            "name": "Tulsa County",
+            "localizedName": "Tulsa"
+          },
+          "countyDisplayName": "Tulsa",
+          "selection": {
+            "id": 239197,
+            "agency": {
+              "id": 58138,
+              "name": "Collinsville Police Department",
+              "street1": "1023 W Center Street",
+              "city": "Collinsville",
+              "county": {
+                "id": 2268,
+                "name": "Tulsa County",
+                "localizedName": "Tulsa"
+              },
+              "zipCode": "74021",
+              "state": {
+                "id": 33,
+                "name": "Oklahoma",
+                "localizedName": "OK"
+              },
+              "phone": "9183711000",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2612672"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 58138,
+        "isCaseOwner": false,
+        "name": "Collinsville Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137146,
+        "investigatingAgencyIdentityId": 205291
+      },
+      "physicalDescription": {
+        "id": 237286,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165236/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165236/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165236/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Oklahoma"
+    },
+    {
+      "id": 165305,
+      "idFormatted": "MP165305",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-07T06:35:51.01",
+      "modifiedDateTime": "2026-12-07T21:08:55.163",
+      "subjectIdentification": {
+        "id": 273787,
+        "firstName": "KAYLEE",
+        "middleName": "EUNICE",
+        "lastName": "LOPEZ",
+        "currentMinAge": 15,
+        "currentMaxAge": 15,
+        "computedMissingMinAge": 15,
+        "computedMissingMaxAge": 15
+      },
+      "subjectDescription": {
+        "id": 242874,
+        "heightFrom": 65,
+        "weightFrom": 140,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288876,
+        "circumstancesOfDisappearance": "Unknown location"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341174,
+        "date": "2026-12-06",
+        "address": {
+          "city": "Beverly Hills",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "displayName": "Citrus"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 28.9169245,
+            "lon": -82.45815360000002
+          },
+          "formattedAddress": "Beverly Hills, FL 34465, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205316,
+          "isCaseOwner": false,
+          "name": "Citrus County Sheriff's Office",
+          "city": "Lecanto",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "localizedName": "Citrus"
+          },
+          "countyDisplayName": "Citrus",
+          "selection": {
+            "id": 239240,
+            "agency": {
+              "id": 43636,
+              "name": "Citrus County Sheriff's Office",
+              "street1": "3549 Saunders Way",
+              "city": "Lecanto",
+              "county": {
+                "id": 389,
+                "name": "Citrus County",
+                "localizedName": "Citrus"
+              },
+              "zipCode": "34461",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3527261121",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-12689"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43636,
+        "isCaseOwner": false,
+        "name": "Citrus County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137174,
+        "investigatingAgencyIdentityId": 205316
+      },
+      "physicalDescription": {
+        "id": 237315,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165305/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165305/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165305/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165317,
+      "idFormatted": "MP165317",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-07T16:14:25.497",
+      "modifiedDateTime": "2026-12-07T19:23:28.447",
+      "subjectIdentification": {
+        "id": 273798,
+        "firstName": "Danielle",
+        "lastName": "Stone",
+        "currentMinAge": 43,
+        "currentMaxAge": 43,
+        "computedMissingMinAge": 43,
+        "computedMissingMaxAge": 43
+      },
+      "subjectDescription": {
+        "id": 242881,
+        "heightFrom": 67,
+        "weightFrom": 240,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288846,
+        "circumstancesOfDisappearance": "Left the residence."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143222,
+          "identityId": 129567,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Green \"GAP\" hooded sweatshirt"
+        }
+      ],
+      "sighting": {
+        "id": 341128,
+        "date": "2026-12-06",
+        "address": {
+          "city": "Meriden",
+          "state": {
+            "id": 21,
+            "name": "Connecticut",
+            "displayName": "CT"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 373,
+            "name": "New Haven County",
+            "displayName": "New Haven"
+          },
+          "countyId": 0,
+          "zipCode": "06450"
+        },
+        "missingFromTribalLand": {
+          "id": 1,
+          "name": "Yes",
+          "localizedName": "Yes"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 41.5254822,
+            "lon": -72.7688226
+          },
+          "formattedAddress": "Meriden, CT 06450, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205323,
+          "isCaseOwner": false,
+          "name": "Meriden Police Department",
+          "city": "Meriden",
+          "state": {
+            "id": 21,
+            "name": "Connecticut",
+            "localizedName": "CT"
+          },
+          "stateDisplayName": "CT",
+          "county": {
+            "id": 373,
+            "name": "New Haven County",
+            "localizedName": "New Haven"
+          },
+          "countyDisplayName": "New Haven",
+          "selection": {
+            "id": 239251,
+            "agency": {
+              "id": 43287,
+              "name": "Meriden Police Department",
+              "street1": "50 West Main Street",
+              "city": "Meriden",
+              "county": {
+                "id": 373,
+                "name": "New Haven County",
+                "localizedName": "New Haven"
+              },
+              "zipCode": "06451",
+              "state": {
+                "id": 21,
+                "name": "Connecticut",
+                "localizedName": "CT"
+              },
+              "phone": "2036306201",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2600038123"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43287,
+        "isCaseOwner": false,
+        "name": "Meriden Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137182,
+        "investigatingAgencyIdentityId": 205323
+      },
+      "physicalDescription": {
+        "id": 237324,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 1,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "rightEyeColor": {
+          "id": 1,
+          "name": "Black",
+          "localizedName": "Black"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 267506,
+          "identityId": 250058,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-07T16:18:36.423",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 491,
+              "width": 311,
+              "storageKey": "4f9d4d37059b4a9e8efcb60fd9d1cbff",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165317/Images/250058/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 76,
+              "storageKey": "dfb26aba70f1447a8bae869211701fc8",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165317/Images/250058/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165317/Images/250058/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140869,
+        "defaultImageIdentityId": 250058
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165317/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165317/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165317/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Connecticut"
+    },
+    {
+      "id": 165350,
+      "idFormatted": "MP165350",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-07T20:41:05.567",
+      "modifiedDateTime": "2026-12-07T21:07:08.573",
+      "subjectIdentification": {
+        "id": 273812,
+        "firstName": "ANNA",
+        "middleName": "LEE",
+        "lastName": "MILLER",
+        "currentMinAge": 24,
+        "currentMaxAge": 24,
+        "computedMissingMinAge": 24,
+        "computedMissingMaxAge": 24
+      },
+      "subjectDescription": {
+        "id": 242891,
+        "heightFrom": 65,
+        "weightFrom": 130,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121056
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 288875,
+        "circumstancesOfDisappearance": "LAST SEEN AT A FACILITY"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341170,
+        "date": "2026-12-07",
+        "address": {
+          "city": "Crystal River",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "displayName": "Citrus"
+          },
+          "countyId": 0,
+          "zipCode": "34428"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 28.8997632,
+            "lon": -82.5952976
+          },
+          "formattedAddress": "Crystal River, FL, USA"
+        }
+      },
+      "vehicles": [
+        {
+          "id": 40189,
+          "vehicleMake": "Kia Motor Corporation",
+          "vehicleYear": 2010,
+          "vehicleStyle": "Hatchback",
+          "vehicleColor": "Bronze",
+          "tagState": "Florida",
+          "tagNumber": "ED64AC",
+          "tagExpirationYear": 2027
+        }
+      ],
+      "investigatingAgencies": [
+        {
+          "id": 205331,
+          "isCaseOwner": false,
+          "name": "Citrus County Sheriff's Office",
+          "city": "Lecanto",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "localizedName": "Citrus"
+          },
+          "countyDisplayName": "Citrus",
+          "selection": {
+            "id": 239260,
+            "agency": {
+              "id": 43636,
+              "name": "Citrus County Sheriff's Office",
+              "street1": "3549 Saunders Way",
+              "city": "Lecanto",
+              "county": {
+                "id": 389,
+                "name": "Citrus County",
+                "localizedName": "Citrus"
+              },
+              "zipCode": "34461",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3527261121",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-12697"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43636,
+        "isCaseOwner": false,
+        "name": "Citrus County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137191,
+        "investigatingAgencyIdentityId": 205331
+      },
+      "physicalDescription": {
+        "id": 237335,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165350/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165350/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165350/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
     }
   ]
 }
