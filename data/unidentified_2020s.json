@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T17:55:35.298211+00:00",
+  "generated_at": "2026-12-10T22:13:05.473938+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2684,
+  "count": 2687,
   "cases": [
     {
       "id": 64643,
@@ -798253,6 +798253,810 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165240/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165240/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Texas"
+    },
+    {
+      "id": 165343,
+      "idFormatted": "UP165343",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-07T19:17:48.393",
+      "modifiedDateTime": "2026-12-10T14:08:16.247",
+      "caseIdentification": {
+        "id": 53742,
+        "caseNumber": "25-07592"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74916,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "estimatedAgeGroup": {
+          "id": 13,
+          "name": "Adult - Pre 70",
+          "localizedName": "Adult - Pre 70"
+        },
+        "heightFrom": 65,
+        "heightTo": 72,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 80989,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2025-06-04",
+        "address": {
+          "city": "Baltimore",
+          "state": {
+            "id": 46,
+            "name": "Maryland",
+            "displayName": "MD"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1257,
+            "name": "Baltimore City",
+            "displayName": "Baltimore"
+          },
+          "countyId": 0,
+          "zipCode": "21224"
+        },
+        "description": "4800 E. Lombard St.",
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Decomposed/skeletal remains located in a wooded area.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 39.2713976,
+            "lon": -76.5603828
+          },
+          "formattedAddress": "Baltimore, MD 21224, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56574,
+        "conditionOfRemains": {
+          "id": 6,
+          "name": "Not recognizable - Mummified",
+          "localizedName": "Not recognizable - Mummified"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59796,
+          "identityId": 50161,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "-Red/Black Knit Cap, brand and size unknown\n-Gray zip-up sweater, Goodfellow & Co., size M\n-Red hooded \"Gar-Field Indians Volleyball\" sweater, Russell Athletic, size M\n-Gray \"Ski Ya Later 2024, Sugar Tree Lodge, Stahlstown, PA\" sweatshirt, brand and size unknown\n-Tattered black t-shirt, brand and size unknown\n-Black sweatpants, brand and size unknown\n-Gray athletic pants, All In Motion, size M\n-Blue underwear, brand and size unknown\n-Black socks, brand and size unknown",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48703,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "headHairDescription": "Long and wavy",
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 18033,
+          "identityId": 15097,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "Tattoos are present on the posterior left and right shoulder of the back as well as on the left and right upper forearms. Photographs were taken of these tattoos however their respective patterns/depictions represented cannot be determined due to advanced mumification."
+        }
+      ],
+      "images": [
+        {
+          "id": 139352,
+          "identityId": 125968,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 18,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 180
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-07T19:45:19.643",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 3297,
+              "width": 3723,
+              "storageKey": "a2dee820137e4aba84958b8bc83bc55d",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/125968/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 106,
+              "width": 120,
+              "storageKey": "b67725601a074cc08c6fd6633bf51003",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/125968/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/125968/Download"
+        },
+        {
+          "id": 139353,
+          "identityId": 125969,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 18,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 180
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-07T19:47:54.96",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 486,
+              "width": 511,
+              "storageKey": "6ebe3ca0790647d1a7d76a1af37439ee",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/125969/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 114,
+              "width": 120,
+              "storageKey": "dd28c2cf23c6415c8c8d35dbc0a43bbf",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/125969/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/125969/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 27117,
+        "defaultImageIdentityId": 125969
+      },
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53751,
+          "isCaseOwner": false,
+          "name": "Baltimore Police Department - Headquarters",
+          "city": "Baltimore",
+          "state": {
+            "id": 46,
+            "name": "Maryland",
+            "localizedName": "MD"
+          },
+          "stateDisplayName": "MD",
+          "county": {
+            "id": 1257,
+            "name": "Baltimore City",
+            "localizedName": "Baltimore"
+          },
+          "countyDisplayName": "Baltimore",
+          "selection": {
+            "id": 65499,
+            "agency": {
+              "id": 45628,
+              "name": "Baltimore Police Department - Headquarters",
+              "street1": "601 East Fayette Street",
+              "city": "Baltimore",
+              "county": {
+                "id": 1257,
+                "name": "Baltimore City",
+                "localizedName": "Baltimore"
+              },
+              "zipCode": "21202",
+              "state": {
+                "id": 46,
+                "name": "Maryland",
+                "localizedName": "MD"
+              },
+              "email": "HomicideTips@baltimorepolice.org",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.baltimorepolice.org/"
+            }
+          },
+          "caseNumber": "2-250601169",
+          "dateReported": "2025-06-04"
+        },
+        {
+          "id": 53762,
+          "isCaseOwner": false,
+          "name": "Maryland Office of the Chief Medical Examiner",
+          "city": "Baltimore",
+          "state": {
+            "id": 46,
+            "name": "Maryland",
+            "localizedName": "MD"
+          },
+          "stateDisplayName": "MD",
+          "county": {
+            "id": 1257,
+            "name": "Baltimore City",
+            "localizedName": "Baltimore"
+          },
+          "countyDisplayName": "Baltimore",
+          "selection": {
+            "id": 65576,
+            "agency": {
+              "id": 43731,
+              "name": "Maryland Office of the Chief Medical Examiner",
+              "street1": "900 W. Baltimore Street",
+              "city": "Baltimore",
+              "county": {
+                "id": 1257,
+                "name": "Baltimore City",
+                "localizedName": "Baltimore"
+              },
+              "zipCode": "21223",
+              "state": {
+                "id": 46,
+                "name": "Maryland",
+                "localizedName": "MD"
+              },
+              "phone": "4103333250",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://health.maryland.gov/ocme/Pages/Home.aspx"
+            }
+          },
+          "caseNumber": "25-07592"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26830,
+        "investigatingAgencyIdentityId": 53762
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165343/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Maryland"
+    },
+    {
+      "id": 165335,
+      "idFormatted": "UP165335",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-07T17:52:30.94",
+      "modifiedDateTime": "2026-12-10T14:03:16.847",
+      "caseIdentification": {
+        "id": 53740,
+        "caseNumber": "25-14664"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74914,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "estimatedAgeGroup": {
+          "id": 11,
+          "name": "Adult - Pre 50",
+          "localizedName": "Adult - Pre 50"
+        },
+        "heightFrom": 77,
+        "heightTo": 79,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 80984,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2025-11-05",
+        "address": {
+          "city": "New Market",
+          "state": {
+            "id": 46,
+            "name": "Maryland",
+            "displayName": "MD"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1265,
+            "name": "Frederick County",
+            "displayName": "Frederick"
+          },
+          "countyId": 0,
+          "zipCode": "21774"
+        },
+        "description": "Wooded area rt. 75 exit off of 70 EB",
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Skeletal remains located in a wooded area by DNR.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 39.3827016,
+            "lon": -77.2754595
+          },
+          "formattedAddress": "New Market, MD, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56571,
+        "conditionOfRemains": {
+          "id": 7,
+          "name": "Not recognizable - Near complete or complete skeleton",
+          "localizedName": "Not recognizable - Near complete or complete skeleton"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59793,
+          "identityId": 50157,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "-Patterned scarf ( black fern leaf print on white scarf)\n-Red Ralph Lauren polo shirt, 2XL\n- 4 discolored (possibly white) Hanes and Andrew tank tops, 3XL\n-Blue Levi Strauss jeans, size unknown \n-Black Dickies belt, size 44\n-Black/red And 1 athletic shorts, size unknown\n-Blue Hanes underwear, XL\n-Black/gray  Weatherproof socks, size unknown",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59792,
+          "identityId": 50158,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Items located near the body: \n-4 pairs of blue/gray Hanes underwear, XL \n-Two black combs tied together with black shoestring",
+          "location": {
+            "id": 2,
+            "name": "Near the Body",
+            "localizedName": "Near the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48701,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Black/gray curly hair found on the scalp of the skull.",
+        "facialHairDescription": "Evidence of black facial hair.",
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53749,
+          "isCaseOwner": false,
+          "name": "Maryland State Police Barrack B",
+          "city": "Frederick",
+          "state": {
+            "id": 46,
+            "name": "Maryland",
+            "localizedName": "MD"
+          },
+          "stateDisplayName": "MD",
+          "county": {
+            "id": 1265,
+            "name": "Frederick County",
+            "localizedName": "Frederick"
+          },
+          "countyDisplayName": "Frederick",
+          "selection": {
+            "id": 65497,
+            "agency": {
+              "id": 67283,
+              "name": "Maryland State Police Barrack B",
+              "street1": "Frederick",
+              "street2": "110 Airport Dive East",
+              "city": "Frederick",
+              "county": {
+                "id": 1265,
+                "name": "Frederick County",
+                "localizedName": "Frederick"
+              },
+              "zipCode": "21701",
+              "state": {
+                "id": 46,
+                "name": "Maryland",
+                "localizedName": "MD"
+              },
+              "phone": "3016004150",
+              "email": "msp.frederick@maryland.gov",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://mdsp.maryland.gov/Organization/Pages/FieldOperationsBureau/BarrackBFrederick.aspx"
+            }
+          },
+          "caseNumber": "Tfc. C. Mills",
+          "dateReported": "2025-11-05"
+        },
+        {
+          "id": 53761,
+          "isCaseOwner": false,
+          "name": "Maryland Office of the Chief Medical Examiner",
+          "city": "Baltimore",
+          "state": {
+            "id": 46,
+            "name": "Maryland",
+            "localizedName": "MD"
+          },
+          "stateDisplayName": "MD",
+          "county": {
+            "id": 1257,
+            "name": "Baltimore City",
+            "localizedName": "Baltimore"
+          },
+          "countyDisplayName": "Baltimore",
+          "selection": {
+            "id": 65575,
+            "agency": {
+              "id": 43731,
+              "name": "Maryland Office of the Chief Medical Examiner",
+              "street1": "900 W. Baltimore Street",
+              "city": "Baltimore",
+              "county": {
+                "id": 1257,
+                "name": "Baltimore City",
+                "localizedName": "Baltimore"
+              },
+              "zipCode": "21223",
+              "state": {
+                "id": 46,
+                "name": "Maryland",
+                "localizedName": "MD"
+              },
+              "phone": "4103333250",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://health.maryland.gov/ocme/Pages/Home.aspx"
+            }
+          },
+          "caseNumber": "25-14664"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26829,
+        "investigatingAgencyIdentityId": 53761
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165335/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165335/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Maryland"
+    },
+    {
+      "id": 165394,
+      "idFormatted": "UP165394",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-08T19:49:47.32",
+      "modifiedDateTime": "2026-12-10T14:52:29.267",
+      "caseIdentification": {
+        "id": 53748,
+        "caseNumber": "15250867"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74925,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "estimatedAgeGroup": {
+          "id": 13,
+          "name": "Adult - Pre 70",
+          "localizedName": "Adult - Pre 70"
+        },
+        "estimatedAgeFrom": 60,
+        "estimatedAgeTo": 70,
+        "heightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81005,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2025-06-23",
+        "address": {
+          "city": "Bayville",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1850,
+            "name": "Ocean County",
+            "displayName": "Ocean"
+          },
+          "countyId": 0,
+          "zipCode": "08721"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "The decedent was found inside the residence.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 39.9090924,
+            "lon": -74.1549173
+          },
+          "formattedAddress": "Bayville, Berkeley Township, NJ 08721, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56580,
+        "allPartsRecovered": true,
+        "conditionOfRemains": {
+          "id": 3,
+          "name": "Not recognizable - Decomposing/putrefaction",
+          "localizedName": "Not recognizable - Decomposing/putrefaction"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48711,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53760,
+          "isCaseOwner": false,
+          "name": "Ocean County Medical Examiner Office",
+          "city": "Toms River",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1850,
+            "name": "Ocean County",
+            "localizedName": "Ocean"
+          },
+          "countyDisplayName": "Ocean",
+          "selection": {
+            "id": 65556,
+            "agency": {
+              "id": 45801,
+              "name": "Ocean County Medical Examiner Office",
+              "street1": "P.O. Box 2191, Sunset Ave.",
+              "city": "Toms River",
+              "county": {
+                "id": 1850,
+                "name": "Ocean County",
+                "localizedName": "Ocean"
+              },
+              "zipCode": "08754",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "7323413424",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "15250867",
+          "dateReported": "2025-06-23"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26827,
+        "investigatingAgencyIdentityId": 53760
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165394/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165394/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
     }
   ]
 }
