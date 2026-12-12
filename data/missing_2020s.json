@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T22:12:56.613341+00:00",
+  "generated_at": "2026-12-12T21:50:44.933355+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7963,
+  "count": 7965,
   "cases": [
     {
       "id": 64325,
@@ -2008698,6 +2008698,398 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165418/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165418/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Alaska"
+    },
+    {
+      "id": 165425,
+      "idFormatted": "MP165425",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-10T13:47:16.917",
+      "modifiedDateTime": "2026-12-12T20:34:08.053",
+      "subjectIdentification": {
+        "id": 273904,
+        "firstName": "Seydi",
+        "lastName": "Fernandez Molina",
+        "currentMinAge": 15,
+        "currentMaxAge": 15,
+        "computedMissingMinAge": 15,
+        "computedMissingMaxAge": 15
+      },
+      "subjectDescription": {
+        "id": 242958,
+        "heightFrom": 59,
+        "weightFrom": 115,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121086
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 289131,
+        "circumstancesOfDisappearance": "Left her home. Has communicated sporadically with family and advised that she was doing well; however, has refused to disclose her location or give any indications that she plans to return."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341473,
+        "date": "2026-09-15",
+        "address": {
+          "city": "Jacksonville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 395,
+            "name": "Duval County",
+            "displayName": "Duval"
+          },
+          "countyId": 0,
+          "zipCode": "32216"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 30.2906907,
+            "lon": -81.57061089999999
+          },
+          "formattedAddress": "Jacksonville, FL 32216, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205384,
+          "isCaseOwner": false,
+          "name": "Jacksonville Sheriff's Office",
+          "city": "Jacksonville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 395,
+            "name": "Duval County",
+            "localizedName": "Duval"
+          },
+          "countyDisplayName": "Duval",
+          "selection": {
+            "id": 239343,
+            "agency": {
+              "id": 43723,
+              "name": "Jacksonville Sheriff's Office",
+              "street1": "501 East Bay Street",
+              "city": "Jacksonville",
+              "county": {
+                "id": 395,
+                "name": "Duval County",
+                "localizedName": "Duval"
+              },
+              "zipCode": "32202",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "9046300500",
+              "email": "JSOCrimeTips@jaxsheriff.org",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.jaxsheriff.org/"
+            }
+          },
+          "caseNumber": "26-549062"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43723,
+        "isCaseOwner": false,
+        "name": "Jacksonville Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137248,
+        "investigatingAgencyIdentityId": 205384
+      },
+      "physicalDescription": {
+        "id": 237407,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165425/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165425/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165425/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165507,
+      "idFormatted": "MP165507",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-12T04:34:26.77",
+      "modifiedDateTime": "2026-12-12T16:54:45.967",
+      "subjectIdentification": {
+        "id": 273963,
+        "firstName": "ANTWUN",
+        "middleName": "ASKIA",
+        "lastName": "GRIFFIN",
+        "currentMinAge": 53,
+        "currentMaxAge": 53,
+        "computedMissingMinAge": 53,
+        "computedMissingMaxAge": 53
+      },
+      "subjectDescription": {
+        "id": 243010,
+        "heightFrom": 70,
+        "weightFrom": 140,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 289116,
+        "circumstancesOfDisappearance": "Last seen wearing white t-shirt, black jeans, and black shoes. Has scars on back of calves."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341455,
+        "date": "2026-11-30",
+        "address": {
+          "city": "North Miami Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 423,
+            "name": "Miami-Dade County",
+            "displayName": "Miami-Dade"
+          },
+          "countyId": 0,
+          "zipCode": "33162"
+        },
+        "missingFromTribalLand": {
+          "id": 1,
+          "name": "Yes",
+          "localizedName": "Yes"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 25.9260794,
+            "lon": -80.1819268
+          },
+          "formattedAddress": "Miami, FL 33162, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205427,
+          "isCaseOwner": false,
+          "name": "North Miami Beach Police Department",
+          "city": "North Miami Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 423,
+            "name": "Miami-Dade County",
+            "localizedName": "Miami-Dade"
+          },
+          "countyDisplayName": "Miami-Dade",
+          "selection": {
+            "id": 239424,
+            "agency": {
+              "id": 46073,
+              "name": "North Miami Beach Police Department",
+              "street1": "16901 North East 19th Avenue",
+              "city": "North Miami Beach",
+              "county": {
+                "id": 423,
+                "name": "Miami-Dade County",
+                "localizedName": "Miami-Dade"
+              },
+              "zipCode": "33162",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3059495500",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.citynmb.com/150/Police"
+            }
+          },
+          "caseNumber": "2026121122"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 46073,
+        "isCaseOwner": false,
+        "name": "North Miami Beach Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137297,
+        "investigatingAgencyIdentityId": 205427
+      },
+      "physicalDescription": {
+        "id": 237466,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 115293,
+          "identityId": 103559,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "Has scars on back of calves."
+        },
+        {
+          "id": 115294,
+          "identityId": 103560,
+          "physicalFeature": {
+            "id": 8,
+            "name": "Other distinctive physical characteristic",
+            "localizedName": "Other distinctive physical characteristic",
+            "ordinal": 100
+          },
+          "description": "Has hair on both ears."
+        }
+      ],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165507/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165507/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165507/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
     }
   ]
 }

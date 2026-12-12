@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T23:05:05.210655+00:00",
+  "generated_at": "2026-12-12T21:50:53.827182+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2690,
+  "count": 2692,
   "cases": [
     {
       "id": 64643,
@@ -800087,6 +800087,390 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165493/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165493/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165501,
+      "idFormatted": "UP165501",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-11T20:47:54.747",
+      "modifiedDateTime": "2026-12-12T00:16:37.463",
+      "caseIdentification": {
+        "id": 53765,
+        "caseNumber": "2026-06762"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74954,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          },
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          },
+          {
+            "id": 4,
+            "name": "Asian",
+            "localizedName": "Asian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Multiple",
+          "localizedName": "Multiple"
+        },
+        "estimatedAgeGroup": {
+          "id": 7,
+          "name": "Adult",
+          "localizedName": "Adult"
+        },
+        "heightFrom": 61,
+        "heightTo": 68,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81035,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-09-20",
+        "address": {
+          "city": "Alamo",
+          "state": {
+            "id": 18,
+            "name": "Nevada",
+            "displayName": "NV"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1818,
+            "name": "Lincoln County",
+            "displayName": "Lincoln"
+          },
+          "countyId": 0,
+          "zipCode": "89001"
+        },
+        "foundOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "circumstancesOfRecovery": "On 09/20, a boy was playing on the shore of Pahranagat Lake when he discovered the skeletal remains of the decedent. His mother was alerted and called the Lincoln County Sheriff's Office (LCSO).",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 37.3649613,
+            "lon": -115.1644614
+          },
+          "formattedAddress": "Alamo, NV 89001, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56595,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48731,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53777,
+          "isCaseOwner": false,
+          "name": "Clark County Office of the Coroner/ Medical Examiner",
+          "city": "Las Vegas",
+          "state": {
+            "id": 18,
+            "name": "Nevada",
+            "localizedName": "NV"
+          },
+          "stateDisplayName": "NV",
+          "county": {
+            "id": 1811,
+            "name": "Clark County",
+            "localizedName": "Clark"
+          },
+          "countyDisplayName": "Clark",
+          "selection": {
+            "id": 65611,
+            "agency": {
+              "id": 45346,
+              "name": "Clark County Office of the Coroner/ Medical Examiner",
+              "street1": "1704 Pinto Lane",
+              "city": "Las Vegas",
+              "county": {
+                "id": 1811,
+                "name": "Clark County",
+                "localizedName": "Clark"
+              },
+              "zipCode": "89106",
+              "state": {
+                "id": 18,
+                "name": "Nevada",
+                "localizedName": "NV"
+              },
+              "phone": "7024553210",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 3,
+                "name": "Coroner",
+                "localizedName": "Coroner"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.clarkcountynv.gov/coroner/Pages/default.aspx"
+            }
+          },
+          "caseNumber": "2026-06762"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26847,
+        "investigatingAgencyIdentityId": 53777
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165501/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165501/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Nevada"
+    },
+    {
+      "id": 165500,
+      "idFormatted": "UP165500",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-11T20:01:45.517",
+      "modifiedDateTime": "2026-12-12T00:08:59.71",
+      "caseIdentification": {
+        "id": 53763,
+        "caseNumber": "2026-07643"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74952,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "estimatedAgeGroup": {
+          "id": 7,
+          "name": "Adult",
+          "localizedName": "Adult"
+        },
+        "heightFrom": 65,
+        "heightTo": 72,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81031,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-10-29",
+        "address": {
+          "city": "Las Vegas",
+          "state": {
+            "id": 18,
+            "name": "Nevada",
+            "displayName": "NV"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1811,
+            "name": "Clark County",
+            "displayName": "Clark"
+          },
+          "countyId": 0,
+          "zipCode": "89122"
+        },
+        "foundOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "circumstancesOfRecovery": "LVMPD officers were conducting a comprehensive aerial scan of the area using a drone when the footage revealed suspected human bones in an open field.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 36.1067341,
+            "lon": -115.0406679
+          },
+          "formattedAddress": "Las Vegas, NV 89122, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56593,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48730,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53776,
+          "isCaseOwner": false,
+          "name": "Clark County Office of the Coroner/ Medical Examiner",
+          "city": "Las Vegas",
+          "state": {
+            "id": 18,
+            "name": "Nevada",
+            "localizedName": "NV"
+          },
+          "stateDisplayName": "NV",
+          "county": {
+            "id": 1811,
+            "name": "Clark County",
+            "localizedName": "Clark"
+          },
+          "countyDisplayName": "Clark",
+          "selection": {
+            "id": 65610,
+            "agency": {
+              "id": 45346,
+              "name": "Clark County Office of the Coroner/ Medical Examiner",
+              "street1": "1704 Pinto Lane",
+              "city": "Las Vegas",
+              "county": {
+                "id": 1811,
+                "name": "Clark County",
+                "localizedName": "Clark"
+              },
+              "zipCode": "89106",
+              "state": {
+                "id": 18,
+                "name": "Nevada",
+                "localizedName": "NV"
+              },
+              "phone": "7024553210",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 3,
+                "name": "Coroner",
+                "localizedName": "Coroner"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.clarkcountynv.gov/coroner/Pages/default.aspx"
+            }
+          },
+          "caseNumber": "2026-07643"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26846,
+        "investigatingAgencyIdentityId": 53776
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165500/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165500/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Nevada"
     }
   ]
 }
