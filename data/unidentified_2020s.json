@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T21:50:53.827182+00:00",
+  "generated_at": "2026-12-16T16:54:16.593892+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2692,
+  "count": 2693,
   "cases": [
     {
       "id": 64643,
@@ -800471,6 +800471,200 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165500/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165500/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Nevada"
+    },
+    {
+      "id": 165596,
+      "idFormatted": "UP165596",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-15T14:53:51.667",
+      "modifiedDateTime": "2026-12-16T14:45:08.343",
+      "caseIdentification": {
+        "id": 53781,
+        "caseNumber": "26-05627"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74961,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 1,
+          "name": "Cannot Determine",
+          "localizedName": "Cannot Determine"
+        },
+        "heightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81046,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-05-02",
+        "address": {
+          "city": "Detroit",
+          "state": {
+            "id": 17,
+            "name": "Michigan",
+            "displayName": "MI"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1374,
+            "name": "Wayne County",
+            "displayName": "Wayne"
+          },
+          "countyId": 0
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Discovered severely decomposed in a vacant dwelling",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 42.32971819999999,
+            "lon": -83.0424533
+          },
+          "formattedAddress": "Detroit, MI, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56601,
+        "conditionOfRemains": {
+          "id": 3,
+          "name": "Not recognizable - Decomposing/putrefaction",
+          "localizedName": "Not recognizable - Decomposing/putrefaction"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48738,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53796,
+          "isCaseOwner": false,
+          "name": "Wayne County Medical Examiner's Office",
+          "city": "Detroit",
+          "state": {
+            "id": 17,
+            "name": "Michigan",
+            "localizedName": "MI"
+          },
+          "stateDisplayName": "MI",
+          "county": {
+            "id": 1374,
+            "name": "Wayne County",
+            "localizedName": "Wayne"
+          },
+          "countyDisplayName": "Wayne",
+          "selection": {
+            "id": 65639,
+            "contact": {
+              "id": 26495,
+              "firstName": "Quintina",
+              "lastName": "Glover",
+              "jobTitle": "Medicolegal Death Investigator",
+              "roleId": 3,
+              "role": "Medicolegal Death Investigator",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 17103,
+              "name": "Wayne County Medical Examiner's Office",
+              "street1": "1300 East Warren Ave.",
+              "city": "Detroit",
+              "county": {
+                "id": 1374,
+                "name": "Wayne County",
+                "localizedName": "Wayne"
+              },
+              "zipCode": "48207",
+              "state": {
+                "id": 17,
+                "name": "Michigan",
+                "localizedName": "MI"
+              },
+              "phone": "3138332504",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "26-05627"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26868,
+        "investigatingAgencyIdentityId": 53796
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165596/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165596/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Michigan"
     }
   ]
 }
