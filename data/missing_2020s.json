@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T21:50:44.933355+00:00",
+  "generated_at": "2026-12-16T02:04:30.515806+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7965,
+  "count": 7967,
   "cases": [
     {
       "id": 64325,
@@ -2009090,6 +2009090,561 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165507/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165507/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165582,
+      "idFormatted": "MP165582",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-14T19:33:32.147",
+      "modifiedDateTime": "2026-12-15T18:24:50.71",
+      "subjectIdentification": {
+        "id": 273991,
+        "firstName": "Story",
+        "middleName": "Springs",
+        "lastName": "Bohlare",
+        "currentMinAge": 16,
+        "currentMaxAge": 16,
+        "computedMissingMinAge": 16,
+        "computedMissingMaxAge": 16
+      },
+      "subjectDescription": {
+        "id": 243027,
+        "heightFrom": 63,
+        "weightFrom": 120,
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121118
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 289189,
+        "circumstancesOfDisappearance": "Story left her residence in Willow at approximately 0330 hours and never returned."
+      },
+      "notes": [
+        {
+          "id": 141598,
+          "identityId": 127600,
+          "noteType": "Transportation",
+          "isPublic": true,
+          "description": "Story may have gotten into a dark colored compact car"
+        }
+      ],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 143390,
+          "identityId": 129667,
+          "article": {
+            "id": 1,
+            "name": "Accessories",
+            "localizedName": "Accessories",
+            "ordinal": 1
+          },
+          "description": "Large black backpack reportedly containing multiple knives and a guitar"
+        },
+        {
+          "id": 143387,
+          "identityId": 129666,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Possibly wearing a black snowmachine jacket"
+        }
+      ],
+      "sighting": {
+        "id": 341530,
+        "date": "2026-10-15",
+        "address": {
+          "city": "Willow",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "displayName": "AK"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 140,
+            "name": "Matanuska-Susitna Borough",
+            "displayName": "Matanuska-Susitna"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 61.75836359999999,
+            "lon": -150.0621951
+          },
+          "formattedAddress": "Willow, AK, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205442,
+          "isCaseOwner": false,
+          "name": "Alaska State Troopers",
+          "city": "Anchorage",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "localizedName": "AK"
+          },
+          "stateDisplayName": "AK",
+          "county": {
+            "id": 126,
+            "name": "Anchorage Borough",
+            "localizedName": "Anchorage"
+          },
+          "countyDisplayName": "Anchorage",
+          "selection": {
+            "id": 239448,
+            "contact": {
+              "id": 21038,
+              "firstName": "Malia",
+              "lastName": "Miller",
+              "jobTitle": "Missing Persons Clearinghouse Manager",
+              "roleId": 16,
+              "role": "LE/ME/Coroner Support",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 40118,
+              "name": "Alaska State Troopers",
+              "street1": "5700 East Tudor Road",
+              "city": "Anchorage",
+              "county": {
+                "id": 126,
+                "name": "Anchorage Borough",
+                "localizedName": "Anchorage"
+              },
+              "zipCode": "99507",
+              "state": {
+                "id": 45,
+                "name": "Alaska",
+                "localizedName": "AK"
+              },
+              "phone": "9072695511",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "AK26102658",
+          "dateReported": "2026-10-15"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 40118,
+        "isCaseOwner": false,
+        "name": "Alaska State Troopers"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137314,
+        "investigatingAgencyIdentityId": 205442
+      },
+      "physicalDescription": {
+        "id": 237509,
+        "hairColor": {
+          "id": 6,
+          "name": "Red/Auburn",
+          "localizedName": "Red/Auburn"
+        },
+        "leftEyeColor": {
+          "id": 6,
+          "name": "Hazel",
+          "localizedName": "Hazel"
+        },
+        "rightEyeColor": {
+          "id": 6,
+          "name": "Hazel",
+          "localizedName": "Hazel"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 115314,
+          "identityId": 103565,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "Scars on both arms"
+        }
+      ],
+      "images": [
+        {
+          "id": 267814,
+          "identityId": 250305,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-14T19:37:17.16",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 1448,
+              "width": 1086,
+              "storageKey": "3f2fdd70cd3247bc869a79cf85af1e5b",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/250305/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "40963aa4c7e049aba1b5e3aba3efbb33",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/250305/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/250305/Download"
+        },
+        {
+          "id": 267815,
+          "identityId": 250306,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-14T19:37:31.047",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 1448,
+              "width": 913,
+              "storageKey": "499bee6c56624f3e87bbae348f68b912",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/250306/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 76,
+              "storageKey": "358b92e4bfa846fa8064480f33bee20c",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/250306/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/250306/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 140985,
+        "defaultImageIdentityId": 250305
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165582/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Alaska"
+    },
+    {
+      "id": 165641,
+      "idFormatted": "MP165641",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-15T23:11:07.457",
+      "modifiedDateTime": "2026-12-16T02:03:56.84",
+      "subjectIdentification": {
+        "id": 274013,
+        "firstName": "Zoe",
+        "middleName": "Lee",
+        "lastName": "Kennedy",
+        "currentMinAge": 20,
+        "currentMaxAge": 20,
+        "computedMissingMinAge": 20,
+        "computedMissingMaxAge": 20
+      },
+      "subjectDescription": {
+        "id": 243049,
+        "heightFrom": 65,
+        "weightFrom": 120,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121129
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 289248,
+        "circumstancesOfDisappearance": "Zoe was last in contact with an out of state family member via text on 10-13-2026.  She was last known to be in Anchorage."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341578,
+        "date": "2026-10-13",
+        "address": {
+          "city": "Anchorage",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "displayName": "AK"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 126,
+            "name": "Anchorage Borough",
+            "displayName": "Anchorage"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 61.2175758,
+            "lon": -149.8996785
+          },
+          "formattedAddress": "Anchorage, AK, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205459,
+          "isCaseOwner": false,
+          "name": "Anchorage Police Department",
+          "city": "Anchorage",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "localizedName": "AK"
+          },
+          "stateDisplayName": "AK",
+          "county": {
+            "id": 126,
+            "name": "Anchorage Borough",
+            "localizedName": "Anchorage"
+          },
+          "countyDisplayName": "Anchorage",
+          "selection": {
+            "id": 239485,
+            "agency": {
+              "id": 43808,
+              "name": "Anchorage Police Department",
+              "street1": "716 West 4th Avenue",
+              "city": "Anchorage",
+              "county": {
+                "id": 126,
+                "name": "Anchorage Borough",
+                "localizedName": "Anchorage"
+              },
+              "zipCode": "99501",
+              "state": {
+                "id": 45,
+                "name": "Alaska",
+                "localizedName": "AK"
+              },
+              "phone": "9077868900",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.muni.org/Departments/police/Pages/default.aspx"
+            }
+          },
+          "caseNumber": "26-0027896",
+          "dateReported": "2026-10-23"
+        },
+        {
+          "id": 205460,
+          "isCaseOwner": false,
+          "name": "Alaska State Troopers",
+          "city": "Anchorage",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "localizedName": "AK"
+          },
+          "stateDisplayName": "AK",
+          "county": {
+            "id": 126,
+            "name": "Anchorage Borough",
+            "localizedName": "Anchorage"
+          },
+          "countyDisplayName": "Anchorage",
+          "selection": {
+            "id": 239486,
+            "contact": {
+              "id": 21038,
+              "firstName": "Malia",
+              "lastName": "Miller",
+              "jobTitle": "Missing Persons Clearinghouse Manager",
+              "roleId": 16,
+              "role": "LE/ME/Coroner Support",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 40118,
+              "name": "Alaska State Troopers",
+              "street1": "5700 East Tudor Road",
+              "city": "Anchorage",
+              "county": {
+                "id": 126,
+                "name": "Anchorage Borough",
+                "localizedName": "Anchorage"
+              },
+              "zipCode": "99507",
+              "state": {
+                "id": 45,
+                "name": "Alaska",
+                "localizedName": "AK"
+              },
+              "phone": "9072695511",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "AK26122501",
+          "dateReported": "2026-10-23"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43808,
+        "isCaseOwner": false,
+        "name": "Anchorage Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137335,
+        "investigatingAgencyIdentityId": 205459
+      },
+      "physicalDescription": {
+        "id": 237530,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165641/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165641/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165641/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Alaska"
     }
   ]
 }
