@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:04:30.515806+00:00",
+  "generated_at": "2026-12-17T12:40:44.632207+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7967,
+  "count": 7968,
   "cases": [
     {
       "id": 64325,
@@ -2009644,6 +2009644,298 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165641/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165641/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165641/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Alaska"
+    },
+    {
+      "id": 165661,
+      "idFormatted": "MP165661",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-16T16:27:05.187",
+      "modifiedDateTime": "2026-12-16T20:49:17.5",
+      "subjectIdentification": {
+        "id": 274034,
+        "firstName": "Sterling",
+        "lastName": "Dewilde",
+        "nicknames": "Sterling De Wilde",
+        "currentMinAge": 46,
+        "currentMaxAge": 46,
+        "computedMissingMinAge": 45,
+        "computedMissingMaxAge": 45
+      },
+      "subjectDescription": {
+        "id": 243067,
+        "heightFrom": 69,
+        "weightFrom": 140,
+        "ethnicities": [
+          {
+            "id": 5,
+            "name": "American Indian / Alaska Native",
+            "localizedName": "American Indian / Alaska Native"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "American Indian / Alaska Native",
+          "localizedName": "American Indian / Alaska Native"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribalAffiliation": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121140
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 289294,
+        "circumstancesOfDisappearance": "Sterling has not been in contact with family members since 09-28-2026."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341617,
+        "date": "2026-09-28",
+        "address": {
+          "city": "Fairbanks",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "displayName": "AK"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 131,
+            "name": "Fairbanks North Star Borough",
+            "displayName": "Fairbanks North Star"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 64.8400511,
+            "lon": -147.7199756
+          },
+          "formattedAddress": "Fairbanks, AK, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205475,
+          "isCaseOwner": false,
+          "name": "Fairbanks Police Department",
+          "city": "Fairbanks",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "localizedName": "AK"
+          },
+          "stateDisplayName": "AK",
+          "county": {
+            "id": 131,
+            "name": "Fairbanks North Star Borough",
+            "localizedName": "Fairbanks North Star"
+          },
+          "countyDisplayName": "Fairbanks North Star",
+          "selection": {
+            "id": 239506,
+            "agency": {
+              "id": 47422,
+              "name": "Fairbanks Police Department",
+              "street1": "911 Cushman Street",
+              "city": "Fairbanks",
+              "county": {
+                "id": 131,
+                "name": "Fairbanks North Star Borough",
+                "localizedName": "Fairbanks North Star"
+              },
+              "zipCode": "99701",
+              "state": {
+                "id": 45,
+                "name": "Alaska",
+                "localizedName": "AK"
+              },
+              "phone": "9074506500",
+              "email": "FPDInvestigations@fairbanks.us",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.fairbanksalaska.us/police"
+            }
+          },
+          "caseNumber": "2026074573",
+          "dateReported": "2026-10-24"
+        },
+        {
+          "id": 205476,
+          "isCaseOwner": false,
+          "name": "Alaska State Troopers",
+          "city": "Anchorage",
+          "state": {
+            "id": 45,
+            "name": "Alaska",
+            "localizedName": "AK"
+          },
+          "stateDisplayName": "AK",
+          "county": {
+            "id": 126,
+            "name": "Anchorage Borough",
+            "localizedName": "Anchorage"
+          },
+          "countyDisplayName": "Anchorage",
+          "selection": {
+            "id": 239507,
+            "contact": {
+              "id": 21038,
+              "firstName": "Malia",
+              "lastName": "Miller",
+              "jobTitle": "Missing Persons Clearinghouse Manager",
+              "roleId": 16,
+              "role": "LE/ME/Coroner Support",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 40118,
+              "name": "Alaska State Troopers",
+              "street1": "5700 East Tudor Road",
+              "city": "Anchorage",
+              "county": {
+                "id": 126,
+                "name": "Anchorage Borough",
+                "localizedName": "Anchorage"
+              },
+              "zipCode": "99507",
+              "state": {
+                "id": 45,
+                "name": "Alaska",
+                "localizedName": "AK"
+              },
+              "phone": "9072695511",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "AK26106179",
+          "dateReported": "2026-10-24"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47422,
+        "isCaseOwner": false,
+        "name": "Fairbanks Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137351,
+        "investigatingAgencyIdentityId": 205475
+      },
+      "physicalDescription": {
+        "id": 237554,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 267885,
+          "identityId": 250356,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "caption": "Date of photo:  02-27-2025",
+          "isPublic": true,
+          "createdDateTime": "2026-12-16T16:28:48.42",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 800,
+              "width": 600,
+              "storageKey": "d7b404e924554b0e86b1fbcd698d359e",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/250356/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "f9cee5270b904ec5946d9b651896e557",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/250356/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/250356/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 141024,
+        "defaultImageIdentityId": 250356
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Alaska"
     }
   ]

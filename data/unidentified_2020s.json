@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T16:54:16.593892+00:00",
+  "generated_at": "2026-12-17T12:40:54.058642+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2693,
+  "count": 2694,
   "cases": [
     {
       "id": 64643,
@@ -800665,6 +800665,263 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165596/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165596/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Michigan"
+    },
+    {
+      "id": 165656,
+      "idFormatted": "UP165656",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-16T15:43:14.62",
+      "modifiedDateTime": "2026-12-16T20:40:25.067",
+      "caseIdentification": {
+        "id": 53799,
+        "caseNumber": "ML26-4024"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74986,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          },
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Multiple",
+          "localizedName": "Multiple"
+        },
+        "estimatedAgeGroup": {
+          "id": 12,
+          "name": "Adult - Pre 60",
+          "localizedName": "Adult - Pre 60"
+        },
+        "heightFrom": 69,
+        "heightTo": 76,
+        "heightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81091,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-10-24",
+        "address": {
+          "city": "Houston",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "displayName": "TX"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2690,
+            "name": "Harris County",
+            "displayName": "Harris"
+          },
+          "countyId": 0,
+          "zipCode": "77041"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Skeletal remains found in a grassy field near a road",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 29.86738769999999,
+            "lon": -95.593239
+          },
+          "formattedAddress": "Houston, TX 77041, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56621,
+        "conditionOfRemains": {
+          "id": 7,
+          "name": "Not recognizable - Near complete or complete skeleton",
+          "localizedName": "Not recognizable - Near complete or complete skeleton"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48756,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53823,
+          "isCaseOwner": false,
+          "name": "Houston Police Department",
+          "city": "Houston",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "localizedName": "TX"
+          },
+          "stateDisplayName": "TX",
+          "county": {
+            "id": 2690,
+            "name": "Harris County",
+            "localizedName": "Harris"
+          },
+          "countyDisplayName": "Harris",
+          "selection": {
+            "id": 65672,
+            "contact": {
+              "id": 244098,
+              "firstName": "Richard",
+              "lastName": "Rodriguez",
+              "jobTitle": "Detective Sergeant",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 57880,
+              "name": "Houston Police Department",
+              "street1": "1200 Travis",
+              "city": "Houston",
+              "county": {
+                "id": 2690,
+                "name": "Harris County",
+                "localizedName": "Harris"
+              },
+              "zipCode": "77062",
+              "state": {
+                "id": 32,
+                "name": "Texas",
+                "localizedName": "TX"
+              },
+              "phone": "8327071284",
+              "email": "public.affairs@houstonpolice.org",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.houstontx.gov/police/"
+            }
+          },
+          "caseNumber": "HX704869026",
+          "dateReported": "2026-10-24"
+        },
+        {
+          "id": 53827,
+          "isCaseOwner": false,
+          "name": "Harris County Institute of Forensic Sciences",
+          "city": "Houston",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "localizedName": "TX"
+          },
+          "stateDisplayName": "TX",
+          "county": {
+            "id": 2690,
+            "name": "Harris County",
+            "localizedName": "Harris"
+          },
+          "countyDisplayName": "Harris",
+          "selection": {
+            "id": 65677,
+            "agency": {
+              "id": 33932,
+              "name": "Harris County Institute of Forensic Sciences",
+              "street1": "1861 Old Spanish Trail",
+              "city": "Houston",
+              "county": {
+                "id": 2690,
+                "name": "Harris County",
+                "localizedName": "Harris"
+              },
+              "zipCode": "77030",
+              "state": {
+                "id": 32,
+                "name": "Texas",
+                "localizedName": "TX"
+              },
+              "phone": "8329275000",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ifs.harriscountytx.gov/Pages/default.aspx"
+            }
+          },
+          "caseNumber": "ML26-4024"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26906,
+        "investigatingAgencyIdentityId": 53827
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165656/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165656/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Texas"
     }
   ]
 }
