@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T12:40:44.632207+00:00",
+  "generated_at": "2026-12-18T12:16:54.752582+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7968,
+  "count": 7971,
   "cases": [
     {
       "id": 64325,
@@ -2009937,6 +2009937,726 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165661/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Alaska"
+    },
+    {
+      "id": 165676,
+      "idFormatted": "MP165676",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-16T20:55:16.993",
+      "modifiedDateTime": "2026-12-17T15:42:12.92",
+      "subjectIdentification": {
+        "id": 274046,
+        "firstName": "Trayvon",
+        "middleName": "Chase",
+        "lastName": "Tate",
+        "currentMinAge": 14,
+        "currentMaxAge": 14,
+        "computedMissingMinAge": 14,
+        "computedMissingMaxAge": 14
+      },
+      "subjectDescription": {
+        "id": 243077,
+        "heightFrom": 61,
+        "weightFrom": 118,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121147,
+        "ncmecNumber": "2109268"
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 289297,
+        "circumstancesOfDisappearance": "On 11/16/2026 at approximately 2229 hours, Trayvon Tate ran away from Canyon State Academy, located at 20061 E Rittenhouse Rd in Queen Creek. Trayvon was accompanied by four other juveniles. All four juveniles were last seen wearing black sweatpants with gray Right of Passage sweatshirts."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 341636,
+        "date": "2026-11-16",
+        "address": {
+          "city": "Queen Creek",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "displayName": "AZ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 164,
+            "name": "Maricopa County",
+            "displayName": "Maricopa"
+          },
+          "countyId": 0,
+          "zipCode": "85142"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 33.2028363,
+            "lon": -111.642224
+          },
+          "formattedAddress": "Queen Creek, AZ 85142, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 205485,
+          "isCaseOwner": false,
+          "name": "Queen Creek Police Department",
+          "city": "Queen Creek",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "localizedName": "AZ"
+          },
+          "stateDisplayName": "AZ",
+          "county": {
+            "id": 164,
+            "name": "Maricopa County",
+            "localizedName": "Maricopa"
+          },
+          "countyDisplayName": "Maricopa",
+          "selection": {
+            "id": 239524,
+            "agency": {
+              "id": 76051,
+              "name": "Queen Creek Police Department",
+              "street1": "20727 East Civic Parkway",
+              "city": "Queen Creek",
+              "county": {
+                "id": 164,
+                "name": "Maricopa County",
+                "localizedName": "Maricopa"
+              },
+              "zipCode": "85242",
+              "state": {
+                "id": 34,
+                "name": "Arizona",
+                "localizedName": "AZ"
+              },
+              "phone": "4803583500",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.queencreekaz.gov/government/departments/queen-creek-police"
+            }
+          },
+          "caseNumber": "2026-41636"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 76051,
+        "isCaseOwner": false,
+        "name": "Queen Creek Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 137359,
+        "investigatingAgencyIdentityId": 205485
+      },
+      "physicalDescription": {
+        "id": 237567,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 267897,
+          "identityId": 250363,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-16T20:57:59.653",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 306,
+              "width": 272,
+              "storageKey": "04e8eaeddd8842dabec5945093298c3e",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165676/Images/250363/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 107,
+              "storageKey": "684c28839a0e49659d407a5678fb9ebc",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165676/Images/250363/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165676/Images/250363/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 141031,
+        "defaultImageIdentityId": 250363
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165676/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165676/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165676/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arizona"
+    },
+    {
+      "id": 165707,
+      "idFormatted": "MP165707",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-17T15:26:12.743",
+      "modifiedDateTime": "2026-12-17T17:30:31.513",
+      "subjectIdentification": {
+        "id": 276069,
+        "firstName": "Javell",
+        "middleName": "Xavia",
+        "lastName": "Rhodes",
+        "currentMinAge": 26,
+        "currentMaxAge": 26,
+        "computedMissingMinAge": 26,
+        "computedMissingMaxAge": 26
+      },
+      "subjectDescription": {
+        "id": 245088,
+        "heightFrom": 68,
+        "weightFrom": 220,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121154
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291344,
+        "circumstancesOfDisappearance": "On November 26, 2026, Javell left his residence on foot. Officers attempted to locate Javell utilizing a drone, K9 searches, and a phone ping but were unsuccessful."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144445,
+          "identityId": 130693,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Last seen wearing a black bonnet, black zip up sweater, blue shorts, and no shoes."
+        }
+      ],
+      "sighting": {
+        "id": 343676,
+        "date": "2026-11-26",
+        "address": {
+          "city": "Goose Creek",
+          "state": {
+            "id": 5,
+            "name": "South Carolina",
+            "displayName": "SC"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2390,
+            "name": "Berkeley County",
+            "displayName": "Berkeley"
+          },
+          "countyId": 0,
+          "zipCode": "29445"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 33.0026132,
+            "lon": -79.99759159999999
+          },
+          "formattedAddress": "Goose Creek, SC 29445, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207494,
+          "isCaseOwner": false,
+          "name": "Goose Creek Police Department",
+          "city": "Goose Creek",
+          "state": {
+            "id": 5,
+            "name": "South Carolina",
+            "localizedName": "SC"
+          },
+          "stateDisplayName": "SC",
+          "county": {
+            "id": 2390,
+            "name": "Berkeley County",
+            "localizedName": "Berkeley"
+          },
+          "countyDisplayName": "Berkeley",
+          "selection": {
+            "id": 242547,
+            "contact": {
+              "id": 352758,
+              "firstName": "Douglas",
+              "lastName": "Ames",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 48082,
+              "name": "Goose Creek Police Department",
+              "street1": "519 North Goose Creek Blvd.",
+              "city": "Goose Creek",
+              "county": {
+                "id": 2390,
+                "name": "Berkeley County",
+                "localizedName": "Berkeley"
+              },
+              "zipCode": "29445",
+              "state": {
+                "id": 5,
+                "name": "South Carolina",
+                "localizedName": "SC"
+              },
+              "phone": "8438635200",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-5408"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 48082,
+        "isCaseOwner": false,
+        "name": "Goose Creek Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139369,
+        "investigatingAgencyIdentityId": 207494
+      },
+      "physicalDescription": {
+        "id": 239583,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Afro",
+        "facialHairDescription": "Beard",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 270909,
+          "identityId": 253373,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-17T15:33:16.067",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 292,
+              "width": 274,
+              "storageKey": "7a7c970ed038483a83769a327fe72d31",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/253373/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 113,
+              "storageKey": "bc64d67a547b4c71969d10788f99c206",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/253373/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/253373/Download"
+        },
+        {
+          "id": 270910,
+          "identityId": 253374,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-17T15:33:17.427",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 295,
+              "width": 310,
+              "storageKey": "76b52d47477e4c179ef14ecacafaacfd",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/253374/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 114,
+              "width": 120,
+              "storageKey": "8da325cea3624b2a9379707923c4882c",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/253374/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/253374/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144040,
+        "defaultImageIdentityId": 253374
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165707/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/South%20Carolina"
+    },
+    {
+      "id": 165711,
+      "idFormatted": "MP165711",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-17T16:11:43.73",
+      "modifiedDateTime": "2026-12-17T18:16:10.93",
+      "subjectIdentification": {
+        "id": 276065,
+        "firstName": "William",
+        "lastName": "Horn",
+        "nicknames": "Dutch Windsor Wizzardds",
+        "currentMinAge": 65,
+        "currentMaxAge": 65,
+        "computedMissingMinAge": 59,
+        "computedMissingMaxAge": 59
+      },
+      "subjectDescription": {
+        "id": 245092,
+        "heightFrom": 71,
+        "heightTo": 76,
+        "weightFrom": 160,
+        "weightTo": 200,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121153
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291348,
+        "circumstancesOfDisappearance": "William was last seen at an unknown exact date or location of disappearance. Horn was reported missing by a family member."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343670,
+        "date": "2021-02-01",
+        "address": {
+          "city": "Pine Bluff",
+          "state": {
+            "id": 7,
+            "name": "Arkansas",
+            "displayName": "AR"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 206,
+            "name": "Jefferson County",
+            "displayName": "Jefferson"
+          },
+          "countyId": 0,
+          "zipCode": "71603"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 34.224908,
+            "lon": -92.0033977
+          },
+          "formattedAddress": "Pine Bluff, AR, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207497,
+          "isCaseOwner": false,
+          "name": "Jefferson County Sheriff's Office",
+          "city": "Pine Bluff",
+          "state": {
+            "id": 7,
+            "name": "Arkansas",
+            "localizedName": "AR"
+          },
+          "stateDisplayName": "AR",
+          "county": {
+            "id": 206,
+            "name": "Jefferson County",
+            "localizedName": "Jefferson"
+          },
+          "countyDisplayName": "Jefferson",
+          "selection": {
+            "id": 242538,
+            "agency": {
+              "id": 48596,
+              "name": "Jefferson County Sheriff's Office",
+              "street1": "101 East Barraque Street # 112, Pine Bluff, AR 71601",
+              "city": "Pine Bluff",
+              "county": {
+                "id": 206,
+                "name": "Jefferson County",
+                "localizedName": "Jefferson"
+              },
+              "zipCode": "71601",
+              "state": {
+                "id": 7,
+                "name": "Arkansas",
+                "localizedName": "AR"
+              },
+              "phone": "8705415351",
+              "email": "info@jeffcoso.org",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.jeffcoso.org/"
+            }
+          },
+          "caseNumber": "26-11454"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 48596,
+        "isCaseOwner": false,
+        "name": "Jefferson County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139373,
+        "investigatingAgencyIdentityId": 207497
+      },
+      "physicalDescription": {
+        "id": 239580,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 270914,
+          "identityId": 253377,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "caption": "Drivers License photo",
+          "isPublic": true,
+          "createdDateTime": "2026-12-17T16:22:22.867",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 225,
+              "width": 192,
+              "storageKey": "cf141717063b4fc799cd3c6928dd1e0e",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/253377/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 102,
+              "storageKey": "ffaea58987784c11a3cd15821351405e",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/253377/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/253377/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144043,
+        "defaultImageIdentityId": 253377
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arkansas"
     }
   ]
 }
