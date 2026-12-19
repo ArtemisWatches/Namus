@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T12:16:54.752582+00:00",
+  "generated_at": "2026-12-19T11:42:46.959826+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7971,
+  "count": 7973,
   "cases": [
     {
       "id": 64325,
@@ -2010657,6 +2010657,445 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165711/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arkansas"
+    },
+    {
+      "id": 165757,
+      "idFormatted": "MP165757",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-18T17:47:54.13",
+      "modifiedDateTime": "2026-12-18T21:19:39.353",
+      "subjectIdentification": {
+        "id": 276097,
+        "firstName": "Ellen",
+        "lastName": "Kamph",
+        "currentMinAge": 73,
+        "currentMaxAge": 73,
+        "computedMissingMinAge": 73,
+        "computedMissingMaxAge": 73
+      },
+      "subjectDescription": {
+        "id": 245116,
+        "heightFrom": 60,
+        "heightTo": 60,
+        "weightFrom": 140,
+        "weightTo": 140,
+        "ethnicities": [
+          {
+            "id": 7,
+            "name": "Other",
+            "localizedName": "Other"
+          },
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Multiple",
+          "localizedName": "Multiple"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291400,
+        "circumstancesOfDisappearance": "Last seen May 24, 2026."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144468,
+          "identityId": 130701,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "LSW WHITE HOSPITAL GOWN"
+        }
+      ],
+      "sighting": {
+        "id": 343742,
+        "date": "2026-05-24",
+        "address": {
+          "city": "Gravesend",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "displayName": "NY"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1913,
+            "name": "Kings County",
+            "displayName": "Kings"
+          },
+          "countyId": 0,
+          "zipCode": "11235"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.5860069,
+            "lon": -73.9418603
+          },
+          "formattedAddress": "Brooklyn, NY 11235, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207519,
+          "isCaseOwner": false,
+          "name": "New York City Police Department - Missing Persons Squad",
+          "city": "New York",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1920,
+            "name": "New York County",
+            "localizedName": "New York"
+          },
+          "countyDisplayName": "New York",
+          "selection": {
+            "id": 242607,
+            "agency": {
+              "id": 43252,
+              "name": "New York City Police Department - Missing Persons Squad",
+              "street1": "2770 Frederick Douglass Boulevard",
+              "city": "New York",
+              "county": {
+                "id": 1920,
+                "name": "New York County",
+                "localizedName": "New York"
+              },
+              "zipCode": "10039",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "2126947781",
+              "email": "MissingPersonsSquad@nypd.org",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "KNMP26-2782"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43252,
+        "isCaseOwner": false,
+        "name": "New York City Police Department - Missing Persons Squad"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139397,
+        "investigatingAgencyIdentityId": 207519
+      },
+      "physicalDescription": {
+        "id": 239601,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165757/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165757/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165757/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165761,
+      "idFormatted": "MP165761",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-18T17:50:09.6",
+      "modifiedDateTime": "2026-12-18T21:20:52.527",
+      "subjectIdentification": {
+        "id": 276101,
+        "firstName": "David",
+        "lastName": "Thomas",
+        "currentMinAge": 54,
+        "currentMaxAge": 54,
+        "computedMissingMinAge": 53,
+        "computedMissingMaxAge": 53
+      },
+      "subjectDescription": {
+        "id": 245120,
+        "heightFrom": 66,
+        "heightTo": 66,
+        "weightFrom": 180,
+        "weightTo": 180,
+        "ethnicities": [
+          {
+            "id": 7,
+            "name": "Other",
+            "localizedName": "Other"
+          },
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Multiple",
+          "localizedName": "Multiple"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291395,
+        "circumstancesOfDisappearance": "Last seen April 28, 2026"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144457,
+          "identityId": 130704,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "LSW UNK CLOTHING DESC"
+        }
+      ],
+      "sighting": {
+        "id": 343736,
+        "date": "2026-04-28",
+        "address": {
+          "city": "Westchester Square",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "displayName": "NY"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1892,
+            "name": "Bronx County",
+            "displayName": "Bronx"
+          },
+          "countyId": 0,
+          "zipCode": "10461"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.839815,
+            "lon": -73.8464802
+          },
+          "formattedAddress": "Westchester Square, Bronx, NY, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207523,
+          "isCaseOwner": false,
+          "name": "New York City Police Department - Missing Persons Squad",
+          "city": "New York",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1920,
+            "name": "New York County",
+            "localizedName": "New York"
+          },
+          "countyDisplayName": "New York",
+          "selection": {
+            "id": 242608,
+            "agency": {
+              "id": 43252,
+              "name": "New York City Police Department - Missing Persons Squad",
+              "street1": "2770 Frederick Douglass Boulevard",
+              "city": "New York",
+              "county": {
+                "id": 1920,
+                "name": "New York County",
+                "localizedName": "New York"
+              },
+              "zipCode": "10039",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "2126947781",
+              "email": "MissingPersonsSquad@nypd.org",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "KNMP26-2849"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43252,
+        "isCaseOwner": false,
+        "name": "New York City Police Department - Missing Persons Squad"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139401,
+        "investigatingAgencyIdentityId": 207523
+      },
+      "physicalDescription": {
+        "id": 239605,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 270950,
+          "identityId": 253408,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "caption": "DAVID THOMAS",
+          "isPublic": true,
+          "createdDateTime": "2026-12-18T17:50:09.837",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 150,
+              "width": 113,
+              "storageKey": "86bb08305172477baed0601b4fba5305",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/253408/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "b671870cb2a14483b45e5a3d313c9160",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/253408/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/253408/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144060,
+        "defaultImageIdentityId": 253408
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
     }
   ]
 }
