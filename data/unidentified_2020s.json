@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T12:40:54.058642+00:00",
+  "generated_at": "2026-12-22T13:44:25.269209+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2694,
+  "count": 2697,
   "cases": [
     {
       "id": 64643,
@@ -800922,6 +800922,608 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165656/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165656/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Texas"
+    },
+    {
+      "id": 165703,
+      "idFormatted": "UP165703",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-17T14:45:20.997",
+      "modifiedDateTime": "2026-12-21T20:27:24.44",
+      "caseIdentification": {
+        "id": 53804,
+        "caseNumber": "Q26-26072"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 74995,
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "estimatedAgeGroup": {
+          "id": 15,
+          "name": "Adult - Pre 90",
+          "localizedName": "Adult - Pre 90"
+        },
+        "estimatedAgeFrom": 75,
+        "estimatedAgeTo": 85,
+        "heightFrom": 58,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "weightFrom": 58,
+        "weightTo": 120,
+        "weightCertainty": {
+          "id": 2,
+          "name": "Estimated",
+          "localizedName": "Estimated"
+        }
+      },
+      "circumstances": {
+        "id": 81101,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-08-28",
+        "address": {
+          "city": "Queens",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "displayName": "NY"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1930,
+            "name": "Queens County",
+            "displayName": "Queens"
+          },
+          "countyId": 0,
+          "zipCode": "11373"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Found deceased in apartment. Tentative name of Martha Yusty, but this name has not been verified and family has not been notified.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.737975,
+            "lon": -73.8801301
+          },
+          "formattedAddress": "Queens, NY 11373, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56628,
+        "conditionOfRemains": {
+          "id": 3,
+          "name": "Not recognizable - Decomposing/putrefaction",
+          "localizedName": "Not recognizable - Decomposing/putrefaction"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48763,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "headHairDescription": "Wavy, dark brown, approximately 12\"",
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 139523,
+          "identityId": 126124,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 22,
+            "name": "OfficeLogo",
+            "localizedName": "Office Logo",
+            "ordinal": 220
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-17T14:49:45.437",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 334,
+              "width": 333,
+              "storageKey": "cfb0c4e8113a4a24913f0943964a0c10",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165703/Images/126124/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 120,
+              "storageKey": "c8c9bdf1676944279af1181d4a989d7b",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165703/Images/126124/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165703/Images/126124/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 27127,
+        "defaultImageIdentityId": 126124
+      },
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53831,
+          "isCaseOwner": false,
+          "name": "Office of Chief Medical Examiner New York City",
+          "city": "New York",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1920,
+            "name": "New York County",
+            "localizedName": "New York"
+          },
+          "countyDisplayName": "New York",
+          "selection": {
+            "id": 65683,
+            "agency": {
+              "id": 40051,
+              "name": "Office of Chief Medical Examiner New York City",
+              "street1": "520 First Avenue",
+              "city": "New York",
+              "county": {
+                "id": 1920,
+                "name": "New York County",
+                "localizedName": "New York"
+              },
+              "zipCode": "10016",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "2124472030",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.nyc.gov/site/ocme/index.page"
+            }
+          },
+          "caseNumber": "Q26-26072"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26913,
+        "investigatingAgencyIdentityId": 53831
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165703/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165703/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165747,
+      "idFormatted": "UP165747",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-18T15:28:06.09",
+      "modifiedDateTime": "2026-12-21T16:38:38.197",
+      "caseIdentification": {
+        "id": 53815,
+        "caseNumber": "2620166"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75023,
+        "sex": {
+          "id": 3,
+          "name": "Unsure",
+          "localizedName": "Unsure"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 1,
+          "name": "Cannot Determine",
+          "localizedName": "Cannot Determine"
+        },
+        "heightFrom": 70,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "possibleFirstName": "Dern",
+        "possibleLastName": "Soeu",
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81121,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-12-09",
+        "address": {
+          "city": "Arlington",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "displayName": "TX"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2809,
+            "name": "Tarrant County",
+            "displayName": "Tarrant"
+          },
+          "countyId": 0,
+          "zipCode": "76012"
+        },
+        "description": "4400 blk West Division Street",
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Skeletal remains found in a wooded area with ID belonging to tentative decedent Dern Soeu",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 32.757305,
+            "lon": -97.14132219999999
+          },
+          "formattedAddress": "Arlington, TX 76012, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56642,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48774,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53841,
+          "isCaseOwner": false,
+          "name": "Tarrant County Medical Examiner's Office",
+          "city": "Fort Worth",
+          "state": {
+            "id": 32,
+            "name": "Texas",
+            "localizedName": "TX"
+          },
+          "stateDisplayName": "TX",
+          "county": {
+            "id": 2809,
+            "name": "Tarrant County",
+            "localizedName": "Tarrant"
+          },
+          "countyDisplayName": "Tarrant",
+          "selection": {
+            "id": 65696,
+            "agency": {
+              "id": 35260,
+              "name": "Tarrant County Medical Examiner's Office",
+              "street1": "200 Feliks Gwozdz Plaza",
+              "city": "Fort Worth",
+              "county": {
+                "id": 2809,
+                "name": "Tarrant County",
+                "localizedName": "Tarrant"
+              },
+              "zipCode": "76104",
+              "state": {
+                "id": 32,
+                "name": "Texas",
+                "localizedName": "TX"
+              },
+              "phone": "8179205700",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "http://access.tarrantcounty.com/en/medical-examiner.html"
+            }
+          },
+          "caseNumber": "2620166",
+          "dateReported": "2026-12-09"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26923,
+        "investigatingAgencyIdentityId": 53841
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165747/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165747/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Texas"
+    },
+    {
+      "id": 165748,
+      "idFormatted": "UP165748",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-18T15:36:19.193",
+      "modifiedDateTime": "2026-12-21T16:10:47.487",
+      "caseIdentification": {
+        "id": 53816,
+        "caseNumber": "07-25-2229"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75013,
+        "sex": {
+          "id": 3,
+          "name": "Unsure",
+          "localizedName": "Unsure"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 1,
+          "name": "Cannot Determine",
+          "localizedName": "Cannot Determine"
+        },
+        "heightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81123,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2025-12-15",
+        "address": {
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "displayName": "NJ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "displayName": "Essex"
+          },
+          "countyId": 0
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Package intercepted by USPS as a suspicious package sent from Puerto Rico and found to contain skeletal remains. Originally received in Trenton NJ and supposed to be delivered to a residence in Ocean Township.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.7315293,
+            "lon": -74.1744671
+          },
+          "formattedAddress": "Newark, NJ, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56644,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48775,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53842,
+          "isCaseOwner": false,
+          "name": "Northern Regional Medical Examiner's Office",
+          "city": "Newark",
+          "state": {
+            "id": 56,
+            "name": "New Jersey",
+            "localizedName": "NJ"
+          },
+          "stateDisplayName": "NJ",
+          "county": {
+            "id": 1842,
+            "name": "Essex County",
+            "localizedName": "Essex"
+          },
+          "countyDisplayName": "Essex",
+          "selection": {
+            "id": 65697,
+            "agency": {
+              "id": 22154,
+              "name": "Northern Regional Medical Examiner's Office",
+              "street1": "325 Norfolk St",
+              "city": "Newark",
+              "county": {
+                "id": 1842,
+                "name": "Essex County",
+                "localizedName": "Essex"
+              },
+              "zipCode": "07103",
+              "state": {
+                "id": 56,
+                "name": "New Jersey",
+                "localizedName": "NJ"
+              },
+              "phone": "9736484500",
+              "jurisdiction": {
+                "id": 2,
+                "name": "State",
+                "localizedName": "State"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://ocsme.nj.gov/NRMEO"
+            }
+          },
+          "caseNumber": "07-25-2229",
+          "dateReported": "2025-12-16"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26924,
+        "investigatingAgencyIdentityId": 53842
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165748/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165748/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20Jersey"
     }
   ]
 }

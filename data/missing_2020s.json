@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T11:42:46.959826+00:00",
+  "generated_at": "2026-12-22T13:44:16.077482+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7973,
+  "count": 7976,
   "cases": [
     {
       "id": 64325,
@@ -2011096,6 +2011096,787 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165761/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165765,
+      "idFormatted": "MP165765",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-18T19:06:57.11",
+      "modifiedDateTime": "2026-12-21T21:20:22.17",
+      "subjectIdentification": {
+        "id": 276108,
+        "firstName": "Serenity",
+        "middleName": "Lynn",
+        "lastName": "Williams",
+        "currentMinAge": 15,
+        "currentMaxAge": 15,
+        "computedMissingMinAge": 15,
+        "computedMissingMaxAge": 15
+      },
+      "subjectDescription": {
+        "id": 245126,
+        "heightFrom": 65,
+        "weightFrom": 170,
+        "weightTo": 180,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121170,
+        "ncmecNumber": "2112560"
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291389,
+        "circumstancesOfDisappearance": "Juvenile left residence without permission failing to return."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144463,
+          "identityId": 130709,
+          "article": {
+            "id": 1,
+            "name": "Accessories",
+            "localizedName": "Accessories",
+            "ordinal": 1
+          },
+          "description": "Brown purse or backpack"
+        },
+        {
+          "id": 144460,
+          "identityId": 130706,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Black or Gray sweatshirt"
+        },
+        {
+          "id": 144461,
+          "identityId": 130707,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Black leggings"
+        },
+        {
+          "id": 144462,
+          "identityId": 130708,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Black/White Sandals or Light color shoes"
+        }
+      ],
+      "sighting": {
+        "id": 343728,
+        "date": "2026-12-15",
+        "address": {
+          "city": "Phoenix",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "displayName": "AZ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 164,
+            "name": "Maricopa County",
+            "displayName": "Maricopa"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 33.4482948,
+            "lon": -112.0725488
+          },
+          "formattedAddress": "Phoenix, AZ, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207526,
+          "isCaseOwner": false,
+          "name": "Phoenix Police Department",
+          "city": "Phoenix",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "localizedName": "AZ"
+          },
+          "stateDisplayName": "AZ",
+          "county": {
+            "id": 164,
+            "name": "Maricopa County",
+            "localizedName": "Maricopa"
+          },
+          "countyDisplayName": "Maricopa",
+          "selection": {
+            "id": 242597,
+            "contact": {
+              "id": 7327,
+              "firstName": "Daniel",
+              "lastName": "Nonnemacher",
+              "jobTitle": "Detective",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 40136,
+              "name": "Phoenix Police Department",
+              "street1": "2120 North Central Avenue",
+              "street2": "Suite 250",
+              "city": "Phoenix",
+              "county": {
+                "id": 164,
+                "name": "Maricopa County",
+                "localizedName": "Maricopa"
+              },
+              "zipCode": "85004",
+              "state": {
+                "id": 34,
+                "name": "Arizona",
+                "localizedName": "AZ"
+              },
+              "phone": "6022626151",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "202601740330",
+          "dateReported": "2026-12-15"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 40136,
+        "isCaseOwner": false,
+        "name": "Phoenix Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139406,
+        "investigatingAgencyIdentityId": 207526
+      },
+      "physicalDescription": {
+        "id": 239608,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 270957,
+          "identityId": 253413,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-18T19:13:17.533",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 429,
+              "width": 251,
+              "storageKey": "46dbab84f7bf4017b2a92f50adc10e3f",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/253413/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 70,
+              "storageKey": "806d7426a1224266b56d68263c9b870e",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/253413/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/253413/Download"
+        },
+        {
+          "id": 270958,
+          "identityId": 253414,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-18T19:13:51.793",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 427,
+              "width": 251,
+              "storageKey": "5f89f209a13b461b9b5f6645f5c801b0",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/253414/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 71,
+              "storageKey": "4cadb89c5fcc48cb9fab8b3d67849381",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/253414/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/253414/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144063,
+        "defaultImageIdentityId": 253413
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165765/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arizona"
+    },
+    {
+      "id": 165770,
+      "idFormatted": "MP165770",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-18T20:03:11.583",
+      "modifiedDateTime": "2026-12-21T19:12:38.793",
+      "subjectIdentification": {
+        "id": 276116,
+        "firstName": "Yuri",
+        "middleName": "Alexander",
+        "lastName": "Reese",
+        "currentMinAge": 57,
+        "currentMaxAge": 57,
+        "computedMissingMinAge": 57,
+        "computedMissingMaxAge": 57
+      },
+      "subjectDescription": {
+        "id": 245129,
+        "heightFrom": 77,
+        "weightFrom": 180,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291425,
+        "circumstancesOfDisappearance": "On 01/13/26 the MP walked out of a hotel room after an argument with his partner and never returned. The MP left behind his wallet and property. The PR made the report the following day at the police station."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144467,
+          "identityId": 130711,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Last seen wearing a baseball hat, black puffer jacket, light gray zip up hoodie, blue jeans, and sneakers."
+        }
+      ],
+      "sighting": {
+        "id": 343739,
+        "date": "2026-01-13",
+        "address": {
+          "city": "Los Angeles",
+          "state": {
+            "id": 3,
+            "name": "California",
+            "displayName": "CA"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 265,
+            "name": "Los Angeles County",
+            "displayName": "Los Angeles"
+          },
+          "countyId": 0,
+          "zipCode": "90038"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 34.0895186,
+            "lon": -118.3315838
+          },
+          "formattedAddress": "West Hollywood, CA 90038, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207529,
+          "isCaseOwner": false,
+          "name": "Los Angeles Police Department- Adult Missing Persons Unit",
+          "city": "Los Angeles",
+          "state": {
+            "id": 3,
+            "name": "California",
+            "localizedName": "CA"
+          },
+          "stateDisplayName": "CA",
+          "county": {
+            "id": 265,
+            "name": "Los Angeles County",
+            "localizedName": "Los Angeles"
+          },
+          "countyDisplayName": "Los Angeles",
+          "selection": {
+            "id": 242605,
+            "agency": {
+              "id": 43678,
+              "name": "Los Angeles Police Department- Adult Missing Persons Unit",
+              "street1": "100 West 1st Street",
+              "street2": "6th Floor",
+              "city": "Los Angeles",
+              "county": {
+                "id": 265,
+                "name": "Los Angeles County",
+                "localizedName": "Los Angeles"
+              },
+              "zipCode": "90012",
+              "state": {
+                "id": 3,
+                "name": "California",
+                "localizedName": "CA"
+              },
+              "phone": "8772755273",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.lapdonline.org/"
+            }
+          },
+          "caseNumber": "26008785"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43678,
+        "isCaseOwner": false,
+        "name": "Los Angeles Police Department- Adult Missing Persons Unit"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139426,
+        "investigatingAgencyIdentityId": 207529
+      },
+      "physicalDescription": {
+        "id": 239611,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "leftEyeColor": {
+          "id": 6,
+          "name": "Hazel",
+          "localizedName": "Hazel"
+        },
+        "rightEyeColor": {
+          "id": 6,
+          "name": "Hazel",
+          "localizedName": "Hazel"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 270961,
+          "identityId": 253417,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-18T20:06:05.523",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 560,
+              "width": 420,
+              "storageKey": "7122f9247d3143d29db715ae7afaee86",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Images/253417/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "0a254d525d524f20973289553a15d2cf",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Images/253417/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Images/253417/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144067,
+        "defaultImageIdentityId": 253417
+      },
+      "documents": [
+        {
+          "id": 45767,
+          "identityId": 40168,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-18T20:06:42.443",
+          "file": {
+            "mimeType": "application/pdf",
+            "fileName": "Flyer.26008785.Reese.Yuri.Alexander",
+            "fileExtension": "pdf",
+            "storageKey": "619c89786ab94e54b99d4afb02648ae0",
+            "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Documents/40168"
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Documents/40168/Download"
+        }
+      ],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165770/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/California"
+    },
+    {
+      "id": 165781,
+      "idFormatted": "MP165781",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-19T01:53:28.797",
+      "modifiedDateTime": "2026-12-21T16:21:29.81",
+      "subjectIdentification": {
+        "id": 276126,
+        "firstName": "Mina",
+        "lastName": "Gober",
+        "currentMinAge": 13,
+        "currentMaxAge": 13,
+        "computedMissingMinAge": 13,
+        "computedMissingMaxAge": 13
+      },
+      "subjectDescription": {
+        "id": 245132,
+        "heightFrom": 62,
+        "weightFrom": 130,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291421,
+        "circumstancesOfDisappearance": "LAST SEEN WEARING MAROON HOODIE WITH FUR AROUND HOOD, BLUE JEAN SHORTS, BLUE CROCS"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144481,
+          "identityId": 130720,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "LAST SEEN WEARING MAROON HOODIE WITH FUR AROUND HOOD, BLUE JEAN SHORTS"
+        },
+        {
+          "id": 144482,
+          "identityId": 130721,
+          "article": {
+            "id": 4,
+            "name": "Footwear",
+            "localizedName": "Footwear",
+            "ordinal": 4
+          },
+          "description": "LAST SEEN WEARING BLUE CROCS"
+        }
+      ],
+      "sighting": {
+        "id": 343774,
+        "date": "2026-12-18",
+        "address": {
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "displayName": "Broward"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.1224386,
+            "lon": -80.13731740000001
+          },
+          "formattedAddress": "Fort Lauderdale, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207533,
+          "isCaseOwner": false,
+          "name": "Fort Lauderdale Police Department",
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "localizedName": "Broward"
+          },
+          "countyDisplayName": "Broward",
+          "selection": {
+            "id": 242615,
+            "contact": {
+              "id": 278780,
+              "firstName": "Akeela",
+              "lastName": "Blyden",
+              "jobTitle": "Operator",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 44147,
+              "name": "Fort Lauderdale Police Department",
+              "street1": "1300 West Broward Boulevard",
+              "city": "Fort Lauderdale",
+              "county": {
+                "id": 386,
+                "name": "Broward County",
+                "localizedName": "Broward"
+              },
+              "zipCode": "33312",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "9547644357",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.flpd.org/home"
+            }
+          },
+          "caseNumber": "34-2612-217227"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 44147,
+        "isCaseOwner": false,
+        "name": "Fort Lauderdale Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139441,
+        "investigatingAgencyIdentityId": 207533
+      },
+      "physicalDescription": {
+        "id": 239615,
+        "hairColor": {
+          "id": 6,
+          "name": "Red/Auburn",
+          "localizedName": "Red/Auburn"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165781/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165781/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165781/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
     }
   ]
 }
