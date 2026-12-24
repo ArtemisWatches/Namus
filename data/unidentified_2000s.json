@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T13:44:25.269209+00:00",
+  "generated_at": "2026-12-24T13:31:36.714345+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2000s",
-  "count": 2810,
+  "count": 2811,
   "cases": [
     {
       "id": 20,
@@ -862586,6 +862586,197 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165799/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165799/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165823,
+      "idFormatted": "UP165823",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-22T21:04:45.393",
+      "modifiedDateTime": "2026-12-23T22:27:26.633",
+      "caseIdentification": {
+        "id": 53831,
+        "caseNumber": "2005-02609"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75039,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "estimatedAgeGroup": {
+          "id": 11,
+          "name": "Adult - Pre 50",
+          "localizedName": "Adult - Pre 50"
+        },
+        "estimatedAgeFrom": 30,
+        "estimatedAgeTo": 45,
+        "heightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        },
+        "possibleFirstName": "Unk",
+        "possibleLastName": "Unk",
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81172,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2005-03-31",
+        "address": {
+          "city": "North Las Vegas",
+          "state": {
+            "id": 18,
+            "name": "Nevada",
+            "displayName": "NV"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1811,
+            "name": "Clark County",
+            "displayName": "Clark"
+          },
+          "countyId": 0,
+          "zipCode": "89165"
+        },
+        "description": "Found in desert area, 7.5 miles West of I-15 and US93.",
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "In desert area, nearby workers located decedent's skull, lying in the desert area and they called 911.  Responding Law Enforcement arrived in area and recovered 44 bones and bone fragments in an approximate one-acre area located close by where the skull was resting. Lower jaw bone not recovered, teeth in upper jaw show dental work (fillings). No clothing or identification was found.\n\n*Also related to CCOCME Case#2005-05069",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 35.98999999999999,
+            "lon": -115.09
+          },
+          "formattedAddress": "Las Vegas, NV 89165, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56662,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48791,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53864,
+          "isCaseOwner": false,
+          "name": "Clark County Office of the Coroner/ Medical Examiner",
+          "city": "Las Vegas",
+          "state": {
+            "id": 18,
+            "name": "Nevada",
+            "localizedName": "NV"
+          },
+          "stateDisplayName": "NV",
+          "county": {
+            "id": 1811,
+            "name": "Clark County",
+            "localizedName": "Clark"
+          },
+          "countyDisplayName": "Clark",
+          "selection": {
+            "id": 65722,
+            "agency": {
+              "id": 45346,
+              "name": "Clark County Office of the Coroner/ Medical Examiner",
+              "street1": "1704 Pinto Lane",
+              "city": "Las Vegas",
+              "county": {
+                "id": 1811,
+                "name": "Clark County",
+                "localizedName": "Clark"
+              },
+              "zipCode": "89106",
+              "state": {
+                "id": 18,
+                "name": "Nevada",
+                "localizedName": "NV"
+              },
+              "phone": "7024553210",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 3,
+                "name": "Coroner",
+                "localizedName": "Coroner"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.clarkcountynv.gov/coroner/Pages/default.aspx"
+            }
+          },
+          "caseNumber": "2005-02609",
+          "dateReported": "2005-03-31"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26949,
+        "investigatingAgencyIdentityId": 53864
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165823/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165823/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Nevada"
     }
   ]
 }

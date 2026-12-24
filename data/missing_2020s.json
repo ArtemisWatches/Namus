@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T13:44:16.077482+00:00",
+  "generated_at": "2026-12-24T13:31:29.231520+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7976,
+  "count": 7982,
   "cases": [
     {
       "id": 64325,
@@ -2011877,6 +2011877,1279 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165781/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165781/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165801,
+      "idFormatted": "MP165801",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-21T21:24:01.603",
+      "modifiedDateTime": "2026-12-23T22:46:46.33",
+      "subjectIdentification": {
+        "id": 276140,
+        "firstName": "Laura",
+        "middleName": "Alice",
+        "lastName": "Nunez",
+        "currentMinAge": 40,
+        "currentMaxAge": 40,
+        "computedMissingMinAge": 37,
+        "computedMissingMaxAge": 37
+      },
+      "subjectDescription": {
+        "id": 245144,
+        "heightFrom": 64,
+        "heightTo": 65,
+        "weightFrom": 170,
+        "weightTo": 180,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121178
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291496,
+        "circumstancesOfDisappearance": "Laura was last seen by her family in 2021 following a visit to Hanford, California. Laura does not have a permanent residence and is known to frequent the Skid Row area."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343787,
+        "date": "2023-09-11",
+        "address": {
+          "city": "Los Angeles",
+          "state": {
+            "id": 3,
+            "name": "California",
+            "displayName": "CA"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 265,
+            "name": "Los Angeles County",
+            "displayName": "Los Angeles"
+          },
+          "countyId": 0,
+          "zipCode": "90012"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 34.0653347,
+            "lon": -118.243891
+          },
+          "formattedAddress": "Los Angeles, CA 90012, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207546,
+          "isCaseOwner": false,
+          "name": "Los Angeles Police Department- Adult Missing Persons Unit",
+          "city": "Los Angeles",
+          "state": {
+            "id": 3,
+            "name": "California",
+            "localizedName": "CA"
+          },
+          "stateDisplayName": "CA",
+          "county": {
+            "id": 265,
+            "name": "Los Angeles County",
+            "localizedName": "Los Angeles"
+          },
+          "countyDisplayName": "Los Angeles",
+          "selection": {
+            "id": 242637,
+            "agency": {
+              "id": 43678,
+              "name": "Los Angeles Police Department- Adult Missing Persons Unit",
+              "street1": "100 West 1st Street",
+              "street2": "6th Floor",
+              "city": "Los Angeles",
+              "county": {
+                "id": 265,
+                "name": "Los Angeles County",
+                "localizedName": "Los Angeles"
+              },
+              "zipCode": "90012",
+              "state": {
+                "id": 3,
+                "name": "California",
+                "localizedName": "CA"
+              },
+              "phone": "8772755273",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.lapdonline.org/"
+            }
+          },
+          "caseNumber": "25216023"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43678,
+        "isCaseOwner": false,
+        "name": "Los Angeles Police Department- Adult Missing Persons Unit"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139457,
+        "investigatingAgencyIdentityId": 207546
+      },
+      "physicalDescription": {
+        "id": 239630,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 270990,
+          "identityId": 253432,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "caption": "DMV Image",
+          "isPublic": true,
+          "createdDateTime": "2026-12-21T21:34:46.237",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 366,
+              "width": 287,
+              "storageKey": "e946c5e5fc914075b9c3c3aaec931191",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165801/Images/253432/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 94,
+              "storageKey": "9d63a7d251c7487a96c7f2eef7565173",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165801/Images/253432/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165801/Images/253432/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144077,
+        "defaultImageIdentityId": 253432
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165801/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165801/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165801/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/California"
+    },
+    {
+      "id": 165812,
+      "idFormatted": "MP165812",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-22T15:41:18.307",
+      "modifiedDateTime": "2026-12-23T21:45:57.97",
+      "subjectIdentification": {
+        "id": 276149,
+        "firstName": "Laetrice",
+        "middleName": "Shavante",
+        "lastName": "Shine",
+        "currentMinAge": 36,
+        "currentMaxAge": 36,
+        "computedMissingMinAge": 36,
+        "computedMissingMaxAge": 36
+      },
+      "subjectDescription": {
+        "id": 245153,
+        "heightFrom": 69,
+        "heightTo": 70,
+        "weightFrom": 190,
+        "weightTo": 200,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121182
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291493,
+        "circumstancesOfDisappearance": "Last observed leaving facility in 6000 block of 86th Ave N on 10-08-2026. Family members have not heard from her since. Her current location is unknown."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343861,
+        "date": "2026-10-08",
+        "address": {
+          "city": "Pinellas Park",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 432,
+            "name": "Pinellas County",
+            "displayName": "Pinellas"
+          },
+          "countyId": 0,
+          "zipCode": "33781"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 27.8435655,
+            "lon": -82.70773539999999
+          },
+          "formattedAddress": "Pinellas Park, FL 33781, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207554,
+          "isCaseOwner": false,
+          "name": "Pinellas Park Police Department",
+          "city": "Pinellas Park",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 432,
+            "name": "Pinellas County",
+            "localizedName": "Pinellas"
+          },
+          "countyDisplayName": "Pinellas",
+          "selection": {
+            "id": 242652,
+            "agency": {
+              "id": 47518,
+              "name": "Pinellas Park Police Department",
+              "street1": "7700 59th Street",
+              "city": "Pinellas Park",
+              "county": {
+                "id": 432,
+                "name": "Pinellas County",
+                "localizedName": "Pinellas"
+              },
+              "zipCode": "33781",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "7273697864",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "PP26-81748"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47518,
+        "isCaseOwner": false,
+        "name": "Pinellas Park Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139465,
+        "investigatingAgencyIdentityId": 207554
+      },
+      "physicalDescription": {
+        "id": 239638,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165812/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165812/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165812/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165788,
+      "idFormatted": "MP165788",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-20T00:19:35.037",
+      "modifiedDateTime": "2026-12-23T21:39:22.467",
+      "subjectIdentification": {
+        "id": 276129,
+        "firstName": "Patrick",
+        "middleName": "William",
+        "lastName": "Washer",
+        "currentMinAge": 48,
+        "currentMaxAge": 48,
+        "computedMissingMinAge": 48,
+        "computedMissingMaxAge": 48
+      },
+      "subjectDescription": {
+        "id": 245135,
+        "heightFrom": 74,
+        "weightFrom": 170,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291491,
+        "circumstancesOfDisappearance": "Moved out of his residence and has not been seen or heard from since."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343754,
+        "date": "2026-11-22",
+        "address": {
+          "city": "Homosassa",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "displayName": "Citrus"
+          },
+          "countyId": 0,
+          "zipCode": "34446"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 28.7813722,
+            "lon": -82.6151001
+          },
+          "formattedAddress": "Homosassa, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207535,
+          "isCaseOwner": false,
+          "name": "Citrus County Sheriff's Office",
+          "city": "Lecanto",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "localizedName": "Citrus"
+          },
+          "countyDisplayName": "Citrus",
+          "selection": {
+            "id": 242617,
+            "agency": {
+              "id": 43636,
+              "name": "Citrus County Sheriff's Office",
+              "street1": "3549 Saunders Way",
+              "city": "Lecanto",
+              "county": {
+                "id": 389,
+                "name": "Citrus County",
+                "localizedName": "Citrus"
+              },
+              "zipCode": "34461",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3527261121",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-13161"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43636,
+        "isCaseOwner": false,
+        "name": "Citrus County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139443,
+        "investigatingAgencyIdentityId": 207535
+      },
+      "physicalDescription": {
+        "id": 239617,
+        "hairColor": {
+          "id": 14,
+          "name": "Bald",
+          "localizedName": "Bald"
+        },
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165788/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165788/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165788/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165824,
+      "idFormatted": "MP165824",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-22T22:47:06.987",
+      "modifiedDateTime": "2026-12-23T22:42:14.157",
+      "subjectIdentification": {
+        "id": 276159,
+        "firstName": "Natausha",
+        "middleName": "Nicole",
+        "lastName": "Olsen",
+        "nicknames": "Knapstad, Natasha N.; Knapstead, Nicole L.; Olsen, Natausha",
+        "currentMinAge": 40,
+        "currentMaxAge": 40,
+        "computedMissingMinAge": 40,
+        "computedMissingMaxAge": 40
+      },
+      "subjectDescription": {
+        "id": 245162,
+        "heightFrom": 62,
+        "heightTo": 63,
+        "weightFrom": 130,
+        "weightTo": 150,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121187
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291495,
+        "circumstancesOfDisappearance": "Natausha left her apartment on foot carrying several grocery bags, her purse, and financial assistance cards. She has a history of leaving without notifying others of her whereabouts or intentions."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343816,
+        "date": "2026-11-03",
+        "address": {
+          "city": "Cheney",
+          "state": {
+            "id": 2,
+            "name": "Washington",
+            "displayName": "WA"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 3052,
+            "name": "Spokane County",
+            "displayName": "Spokane"
+          },
+          "countyId": 0,
+          "zipCode": "99004"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 47.4868989,
+            "lon": -117.5759469
+          },
+          "formattedAddress": "Cheney, WA 99004, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207561,
+          "isCaseOwner": false,
+          "name": "Cheney Police Department",
+          "city": "Cheney",
+          "state": {
+            "id": 2,
+            "name": "Washington",
+            "localizedName": "WA"
+          },
+          "stateDisplayName": "WA",
+          "county": {
+            "id": 3052,
+            "name": "Spokane County",
+            "localizedName": "Spokane"
+          },
+          "countyDisplayName": "Spokane",
+          "selection": {
+            "id": 242665,
+            "agency": {
+              "id": 78951,
+              "name": "Cheney Police Department",
+              "street1": "215 G Street",
+              "city": "Cheney",
+              "county": {
+                "id": 3052,
+                "name": "Spokane County",
+                "localizedName": "Spokane"
+              },
+              "zipCode": "99004",
+              "state": {
+                "id": 2,
+                "name": "Washington",
+                "localizedName": "WA"
+              },
+              "phone": "5095359233",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.cityofcheney.org/198/Police-Department"
+            }
+          },
+          "caseNumber": "2026-81014482"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 78951,
+        "isCaseOwner": false,
+        "name": "Cheney Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139472,
+        "investigatingAgencyIdentityId": 207561
+      },
+      "physicalDescription": {
+        "id": 239645,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "long, straight, full",
+        "bodyHairDescription": "Normal",
+        "facialHairDescription": "None",
+        "leftEyeColor": {
+          "id": 6,
+          "name": "Hazel",
+          "localizedName": "Hazel"
+        },
+        "rightEyeColor": {
+          "id": 6,
+          "name": "Hazel",
+          "localizedName": "Hazel"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 116358,
+          "identityId": 103586,
+          "physicalFeature": {
+            "id": 5,
+            "name": "Piercing",
+            "localizedName": "Piercing",
+            "ordinal": 5
+          },
+          "description": "Left and right ears have at least one piercing each. Subject prefers wearing hoop earrings."
+        },
+        {
+          "id": 116359,
+          "identityId": 103587,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "Tattoo on her right shoulder. Tattoo is roses (flowers)."
+        }
+      ],
+      "images": [
+        {
+          "id": 271004,
+          "identityId": 253445,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "caption": "DOL driver's license photo",
+          "isPublic": true,
+          "createdDateTime": "2026-12-22T23:40:27.367",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 543,
+              "width": 414,
+              "storageKey": "ef0f7517335c41a397a39cc8b9cecf58",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165824/Images/253445/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 91,
+              "storageKey": "d9ad6d370da34c198779f2587f3f6604",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165824/Images/253445/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165824/Images/253445/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144082,
+        "defaultImageIdentityId": 253445
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165824/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165824/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165824/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Washington"
+    },
+    {
+      "id": 165849,
+      "idFormatted": "MP165849",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-23T18:06:33.74",
+      "modifiedDateTime": "2026-12-23T22:59:17.753",
+      "subjectIdentification": {
+        "id": 276172,
+        "firstName": "Samaria",
+        "lastName": "Valdez",
+        "currentMinAge": 16,
+        "currentMaxAge": 16,
+        "computedMissingMinAge": 16,
+        "computedMissingMaxAge": 16
+      },
+      "subjectDescription": {
+        "id": 245176,
+        "heightFrom": 66,
+        "heightTo": 68,
+        "weightFrom": 110,
+        "weightTo": 125,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121192,
+        "ncmecNumber": "2112797"
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291499,
+        "circumstancesOfDisappearance": "On December 16, 2026, at approximately 4:15 p.m., 16-year-old Samaria Valdez left her residence in Avondale, Arizona, without permission following an argument with her mother."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343840,
+        "date": "2026-12-16",
+        "address": {
+          "city": "Avondale",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "displayName": "AZ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 164,
+            "name": "Maricopa County",
+            "displayName": "Maricopa"
+          },
+          "countyId": 0,
+          "zipCode": "85323"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 33.4334649,
+            "lon": -112.3278161
+          },
+          "formattedAddress": "Avondale, AZ 85323, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207570,
+          "isCaseOwner": false,
+          "name": "Avondale Police Department",
+          "city": "Avondale",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "localizedName": "AZ"
+          },
+          "stateDisplayName": "AZ",
+          "county": {
+            "id": 164,
+            "name": "Maricopa County",
+            "localizedName": "Maricopa"
+          },
+          "countyDisplayName": "Maricopa",
+          "selection": {
+            "id": 242674,
+            "agency": {
+              "id": 58180,
+              "name": "Avondale Police Department",
+              "street1": "11485 Civic Center Drive",
+              "city": "Avondale",
+              "county": {
+                "id": 164,
+                "name": "Maricopa County",
+                "localizedName": "Maricopa"
+              },
+              "zipCode": "85323",
+              "state": {
+                "id": 34,
+                "name": "Arizona",
+                "localizedName": "AZ"
+              },
+              "phone": "6233337001",
+              "email": "EmailPoliceDepartment@avondaleaz.gov",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.avondaleaz.gov/government/departments/police"
+            }
+          },
+          "caseNumber": "2672586"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 58180,
+        "isCaseOwner": false,
+        "name": "Avondale Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139481,
+        "investigatingAgencyIdentityId": 207570
+      },
+      "physicalDescription": {
+        "id": 239655,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165849/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165849/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165849/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arizona"
+    },
+    {
+      "id": 165847,
+      "idFormatted": "MP165847",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-23T16:58:28.52",
+      "modifiedDateTime": "2026-12-23T23:27:35.393",
+      "subjectIdentification": {
+        "id": 276171,
+        "firstName": "Daniel",
+        "middleName": "Wayne",
+        "lastName": "Hoover",
+        "nicknames": "Chris Daniels",
+        "currentMinAge": 60,
+        "currentMaxAge": 60,
+        "computedMissingMinAge": 60,
+        "computedMissingMaxAge": 60
+      },
+      "subjectDescription": {
+        "id": 245175,
+        "heightFrom": 71,
+        "heightTo": 72,
+        "weightFrom": 140,
+        "weightTo": 150,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121191
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291498,
+        "circumstancesOfDisappearance": "On 11/07/2026, Daniel's vehicle was parked at Christopher Creek Steakhouse in Gila County. Security footage shows Daniel existing with a backpack and walking north towards the forest. Daniel has not been seen since. Family expressed Daniel was an experienced hiker and camper."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144508,
+          "identityId": 130728,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "grey or green long sleeve shirt, blue jeans, hiking boots, and a dark backpack"
+        }
+      ],
+      "sighting": {
+        "id": 343837,
+        "date": "2026-11-07",
+        "address": {
+          "city": "Payson",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "displayName": "AZ"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 160,
+            "name": "Gila County",
+            "displayName": "Gila"
+          },
+          "countyId": 0,
+          "zipCode": "85541"
+        },
+        "missingFromTribalLand": {
+          "id": 1,
+          "name": "Yes",
+          "localizedName": "Yes"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 34.2308684,
+            "lon": -111.3251355
+          },
+          "formattedAddress": "Payson, AZ 85541, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207569,
+          "isCaseOwner": false,
+          "name": "Gila County Sheriff's Office",
+          "city": "Payson",
+          "state": {
+            "id": 34,
+            "name": "Arizona",
+            "localizedName": "AZ"
+          },
+          "stateDisplayName": "AZ",
+          "county": {
+            "id": 160,
+            "name": "Gila County",
+            "localizedName": "Gila"
+          },
+          "countyDisplayName": "Gila",
+          "selection": {
+            "id": 242673,
+            "agency": {
+              "id": 45779,
+              "name": "Gila County Sheriff's Office",
+              "street1": "108 West Main Street",
+              "city": "Payson",
+              "county": {
+                "id": 160,
+                "name": "Gila County",
+                "localizedName": "Gila"
+              },
+              "zipCode": "85541",
+              "state": {
+                "id": 34,
+                "name": "Arizona",
+                "localizedName": "AZ"
+              },
+              "phone": "9284742208",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "http://www.gilacountyaz.gov/government/sheriff/index.php"
+            }
+          },
+          "caseNumber": "261100798"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 45779,
+        "isCaseOwner": false,
+        "name": "Gila County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139480,
+        "investigatingAgencyIdentityId": 207569
+      },
+      "physicalDescription": {
+        "id": 239654,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 271008,
+          "identityId": 253449,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-23T17:11:51.343",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 561,
+              "width": 484,
+              "storageKey": "8c440f1531d941abbfca44c8b974ce1c",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/253449/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 104,
+              "storageKey": "3d64c05dffde4f5fb2747e33fdcf4bd4",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/253449/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/253449/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144085,
+        "defaultImageIdentityId": 253449
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arizona"
     }
   ]
 }
