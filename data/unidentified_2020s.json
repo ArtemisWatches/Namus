@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T13:31:36.714345+00:00",
+  "generated_at": "2026-12-28T15:57:23.656473+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2020s",
-  "count": 2701,
+  "count": 2702,
   "cases": [
     {
       "id": 64643,
@@ -802444,6 +802444,308 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165838/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165838/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Puerto%20Rico"
+    },
+    {
+      "id": 165852,
+      "idFormatted": "UP165852",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-23T19:27:01.76",
+      "modifiedDateTime": "2026-12-28T12:08:25.823",
+      "caseIdentification": {
+        "id": 53835,
+        "caseNumber": "M26-35956"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75050,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 13,
+          "name": "Adult - Pre 70",
+          "localizedName": "Adult - Pre 70"
+        },
+        "estimatedAgeFrom": 50,
+        "estimatedAgeTo": 70,
+        "heightFrom": 69,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "weightFrom": 207,
+        "weightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        }
+      },
+      "circumstances": {
+        "id": 81182,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2026-11-30",
+        "address": {
+          "city": "Manhattan",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "displayName": "NY"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1920,
+            "name": "New York County",
+            "displayName": "New York"
+          },
+          "countyId": 0,
+          "zipCode": "10037"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Found unresponsive in apartment. Tentative name of Johnny Mercado, but this name has not been verified and family has not been notified.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.8140369,
+            "lon": -73.9374517
+          },
+          "formattedAddress": "New York, NY 10037, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56666,
+        "conditionOfRemains": {
+          "id": 1,
+          "name": "Recognizable face",
+          "localizedName": "Recognizable face"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48797,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Curled hair, approximately 1.5\"",
+        "facialHairDescription": "Moustache present, facial hair on chin present",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 18060,
+          "identityId": 15116,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "Panther on right upper arm; Chinese characters on right chest (see image)"
+        }
+      ],
+      "images": [
+        {
+          "id": 139692,
+          "identityId": 126272,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-23T19:27:25.47",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 400,
+              "width": 263,
+              "storageKey": "69b714b3e1ab4122839ff8e0f3f9305e",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126272/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 79,
+              "storageKey": "c90715c0bc2d45a88885d1c13013ea7f",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126272/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126272/Download"
+        },
+        {
+          "id": 139693,
+          "identityId": 126273,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-23T19:27:26.35",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 295,
+              "width": 451,
+              "storageKey": "a678055c7d8a4258ae1dd34a67262523",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126273/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 78,
+              "width": 120,
+              "storageKey": "96993a411dc741538660d4a857b3ced5",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126273/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126273/Download"
+        },
+        {
+          "id": 139694,
+          "identityId": 126274,
+          "category": {
+            "canBeDefault": false,
+            "canBePublic": true,
+            "id": 9,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 90
+          },
+          "caption": "Image of tattoo on right chest",
+          "isPublic": true,
+          "createdDateTime": "2026-12-23T19:30:58.93",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 332,
+              "width": 539,
+              "storageKey": "0cc4e24fe6704e68a236f74f4f0ae52e",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126274/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 74,
+              "width": 120,
+              "storageKey": "80cfed705c3742d8af6d74f62776e048",
+              "href": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126274/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/126274/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 27152,
+        "defaultImageIdentityId": 126272
+      },
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53874,
+          "isCaseOwner": false,
+          "name": "Office of Chief Medical Examiner New York City",
+          "city": "New York",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1920,
+            "name": "New York County",
+            "localizedName": "New York"
+          },
+          "countyDisplayName": "New York",
+          "selection": {
+            "id": 65733,
+            "agency": {
+              "id": 40051,
+              "name": "Office of Chief Medical Examiner New York City",
+              "street1": "520 First Avenue",
+              "city": "New York",
+              "county": {
+                "id": 1920,
+                "name": "New York County",
+                "localizedName": "New York"
+              },
+              "zipCode": "10016",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "2124472030",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.nyc.gov/site/ocme/index.page"
+            }
+          },
+          "caseNumber": "M26-35956"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26961,
+        "investigatingAgencyIdentityId": 53874
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165852/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
     }
   ]
 }
