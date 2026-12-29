@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T13:31:29.231520+00:00",
+  "generated_at": "2026-12-29T14:46:01.939517+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7982,
+  "count": 7990,
   "cases": [
     {
       "id": 64325,
@@ -2013150,6 +2013150,1747 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165847/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Arizona"
+    },
+    {
+      "id": 165858,
+      "idFormatted": "MP165858",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-24T03:30:57.037",
+      "modifiedDateTime": "2026-12-28T20:08:35.53",
+      "subjectIdentification": {
+        "id": 276186,
+        "firstName": "Roy",
+        "middleName": "Shane",
+        "lastName": "Thompson",
+        "currentMinAge": 52,
+        "currentMaxAge": 52,
+        "computedMissingMinAge": 52,
+        "computedMissingMaxAge": 52
+      },
+      "subjectDescription": {
+        "id": 245193,
+        "heightFrom": 65,
+        "weightFrom": 160,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121196
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291544,
+        "circumstancesOfDisappearance": "52-YEAR-OLD WHITE MALE, 5'05'' HEIGHT, 160 LBS WEIGHT, BLUE EYES & A SHAVED HEAD THAT HAS GRAY HAIR. UNKNOWN LAST CLOTHING DESCRIPTION. TATTOO ON UPPER LEFT ARM OF SUN, TATTOO ON UPPER RIGHT ARM OF STARBURST/TRIBAL SUN."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144525,
+          "identityId": 130748,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "UNKNOWN LAST CLOTHING DESCRIPTION"
+        }
+      ],
+      "sighting": {
+        "id": 343919,
+        "date": "2026-11-05",
+        "address": {
+          "city": "Wilmington",
+          "state": {
+            "id": 6,
+            "name": "North Carolina",
+            "displayName": "NC"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2016,
+            "name": "New Hanover County",
+            "displayName": "New Hanover"
+          },
+          "countyId": 0,
+          "zipCode": "28403"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 34.2253022,
+            "lon": -77.8710285
+          },
+          "formattedAddress": "Wilmington, NC 28403, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207577,
+          "isCaseOwner": false,
+          "name": "Wilmington Police Department",
+          "city": "Wilmington",
+          "state": {
+            "id": 6,
+            "name": "North Carolina",
+            "localizedName": "NC"
+          },
+          "stateDisplayName": "NC",
+          "county": {
+            "id": 2016,
+            "name": "New Hanover County",
+            "localizedName": "New Hanover"
+          },
+          "countyDisplayName": "New Hanover",
+          "selection": {
+            "id": 242688,
+            "agency": {
+              "id": 47572,
+              "name": "Wilmington Police Department",
+              "street1": "615 Bess Street",
+              "city": "Wilmington",
+              "county": {
+                "id": 2016,
+                "name": "New Hanover County",
+                "localizedName": "New Hanover"
+              },
+              "zipCode": "28401",
+              "state": {
+                "id": 6,
+                "name": "North Carolina",
+                "localizedName": "NC"
+              },
+              "phone": "9103433600",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026026475"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47572,
+        "isCaseOwner": false,
+        "name": "Wilmington Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139498,
+        "investigatingAgencyIdentityId": 207577
+      },
+      "physicalDescription": {
+        "id": 239692,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "headHairDescription": "SHAVED HEAD THAT HAS GRAY HAIR",
+        "leftEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        },
+        "rightEyeColor": {
+          "id": 2,
+          "name": "Blue",
+          "localizedName": "Blue"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 116388,
+          "identityId": 103601,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "TATTOO ON UPPER LEFT ARM OF SUN\nTATTOO ON UPPER RIGHT ARM OF STARBURST/TRIBAL SUN"
+        }
+      ],
+      "images": [
+        {
+          "id": 271085,
+          "identityId": 253469,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "caption": "NC DMV PHOTO - IMAGE DATE 08/04/2020",
+          "isPublic": true,
+          "createdDateTime": "2026-12-24T03:35:53.177",
+          "files": {
+            "original": {
+              "mimeType": "image/x-png",
+              "height": 213,
+              "width": 161,
+              "storageKey": "837bb47ae5aa4019b0284e1429e0e963",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165858/Images/253469/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 91,
+              "storageKey": "74d76ec3ac7a444bb94d50844bcf6a25",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165858/Images/253469/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165858/Images/253469/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144097,
+        "defaultImageIdentityId": 253469
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165858/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165858/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165858/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/North%20Carolina"
+    },
+    {
+      "id": 165874,
+      "idFormatted": "MP165874",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-24T20:18:24.207",
+      "modifiedDateTime": "2026-12-28T19:53:44.977",
+      "subjectIdentification": {
+        "id": 276195,
+        "firstName": "Eduardo",
+        "lastName": "Torres-Abreu",
+        "nicknames": "\"Calvita\", \"Middle\"",
+        "currentMinAge": 48,
+        "currentMaxAge": 48,
+        "computedMissingMinAge": 48,
+        "computedMissingMaxAge": 48
+      },
+      "subjectDescription": {
+        "id": 245203,
+        "heightFrom": 68,
+        "weightFrom": 140,
+        "weightTo": 150,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291543,
+        "circumstancesOfDisappearance": "Last seen by family member on Monday, December 7, 2026, at about 7:00 PM leaving his residence in Williams Delight, Frederiksted, on foot."
+      },
+      "notes": [
+        {
+          "id": 142809,
+          "identityId": 128768,
+          "noteType": "Circumstances",
+          "isPublic": true,
+          "description": "PLACES FREQUENTED: Williams Delight Shanty, Carlton, Empire Service Station in Estate Hogensborg, and Frederiksted Town."
+        }
+      ],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343881,
+        "date": "2026-12-07",
+        "address": {
+          "city": "Frederiksted",
+          "state": {
+            "id": 16,
+            "name": "Virgin Islands",
+            "displayName": "VI"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 2887,
+            "name": "All",
+            "displayName": "All"
+          },
+          "countyId": 0,
+          "zipCode": "00840"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 17.7122979,
+            "lon": -64.8818053
+          },
+          "formattedAddress": "Frederiksted, St Croix, USVI"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207583,
+          "isCaseOwner": false,
+          "name": "U.S. Virgin Islands Police Department - St. Croix",
+          "city": "Frederiksted",
+          "state": {
+            "id": 16,
+            "name": "Virgin Islands",
+            "localizedName": "VI"
+          },
+          "stateDisplayName": "VI",
+          "county": {
+            "id": 2887,
+            "name": "All",
+            "localizedName": "All"
+          },
+          "countyDisplayName": "All",
+          "selection": {
+            "id": 242698,
+            "agency": {
+              "id": 80915,
+              "name": "U.S. Virgin Islands Police Department - St. Croix",
+              "street1": "45 Mars Hill Road",
+              "street2": "St. Croix",
+              "city": "Frederiksted",
+              "county": {
+                "id": 2887,
+                "name": "All",
+                "localizedName": "All"
+              },
+              "zipCode": "00840",
+              "state": {
+                "id": 16,
+                "name": "Virgin Islands",
+                "localizedName": "VI"
+              },
+              "phone": "3407782211",
+              "email": "police.commissioner@vipd.vi.gov",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "vipd.gov.vi"
+            }
+          },
+          "caseNumber": "26XP11884"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 80915,
+        "isCaseOwner": false,
+        "name": "U.S. Virgin Islands Police Department - St. Croix"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139504,
+        "investigatingAgencyIdentityId": 207583
+      },
+      "physicalDescription": {
+        "id": 239675,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "headHairDescription": "Medium length brown dread locs.",
+        "facialHairDescription": "Has a beard, mustache and goatee.",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 116384,
+          "identityId": 103599,
+          "physicalFeature": {
+            "id": 4,
+            "name": "Finger and toe nails",
+            "localizedName": "Finger and toe nails",
+            "ordinal": 4
+          },
+          "description": "Left handle middle finger is straight unable to bend."
+        }
+      ],
+      "images": [
+        {
+          "id": 271083,
+          "identityId": 253472,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "caption": "Locs cover with brown stocking cap.",
+          "isPublic": true,
+          "createdDateTime": "2026-12-24T20:28:10.89",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 390,
+              "width": 391,
+              "storageKey": "99558bb0ec674aa7b325facb2e8f2579",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/253472/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 120,
+              "storageKey": "cd026a597c814914a9ad61e862540b99",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/253472/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/253472/Download"
+        },
+        {
+          "id": 271042,
+          "identityId": 253473,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 16,
+            "name": "ActualPhoto",
+            "localizedName": "Actual photo",
+            "ordinal": 160
+          },
+          "caption": "Mustache and beard.",
+          "isPublic": true,
+          "createdDateTime": "2026-12-24T20:29:36.52",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 258,
+              "width": 261,
+              "storageKey": "5542537f45374551bcd0c8a96183a7da",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/253473/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 119,
+              "width": 120,
+              "storageKey": "acd718d3bbe945a19954dca7aaea684c",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/253473/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/253473/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144099,
+        "defaultImageIdentityId": 253472
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165874/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Virgin%20Islands"
+    },
+    {
+      "id": 165873,
+      "idFormatted": "MP165873",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-24T20:13:37.357",
+      "modifiedDateTime": "2026-12-28T18:30:25.547",
+      "subjectIdentification": {
+        "id": 276193,
+        "firstName": "DIEGO",
+        "middleName": "ALEJANDRO",
+        "lastName": "RAMIREZ",
+        "currentMinAge": 17,
+        "currentMaxAge": 17,
+        "computedMissingMinAge": 17,
+        "computedMissingMaxAge": 17
+      },
+      "subjectDescription": {
+        "id": 245201,
+        "heightFrom": 70,
+        "weightFrom": 160,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291533,
+        "circumstancesOfDisappearance": "LAST SEEN WEARING BLACK SHIRT UNKNOWN SHIRT"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144516,
+          "identityId": 130742,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "LAST SEEN WEARING BLACK SHIRT UNKNOWN SHIRT"
+        }
+      ],
+      "sighting": {
+        "id": 343912,
+        "date": "2026-12-23",
+        "address": {
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "displayName": "Broward"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.1224386,
+            "lon": -80.13731740000001
+          },
+          "formattedAddress": "Fort Lauderdale, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207582,
+          "isCaseOwner": false,
+          "name": "Fort Lauderdale Police Department",
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "localizedName": "Broward"
+          },
+          "countyDisplayName": "Broward",
+          "selection": {
+            "id": 242697,
+            "contact": {
+              "id": 278780,
+              "firstName": "Akeela",
+              "lastName": "Blyden",
+              "jobTitle": "Operator",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 44147,
+              "name": "Fort Lauderdale Police Department",
+              "street1": "1300 West Broward Boulevard",
+              "city": "Fort Lauderdale",
+              "county": {
+                "id": 386,
+                "name": "Broward County",
+                "localizedName": "Broward"
+              },
+              "zipCode": "33312",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "9547644357",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.flpd.org/home"
+            }
+          },
+          "caseNumber": "34-2612-220519",
+          "dateReported": "2026-12-24"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 44147,
+        "isCaseOwner": false,
+        "name": "Fort Lauderdale Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139503,
+        "investigatingAgencyIdentityId": 207582
+      },
+      "physicalDescription": {
+        "id": 239673,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165873/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165873/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165873/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165883,
+      "idFormatted": "MP165883",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-26T21:21:01.667",
+      "modifiedDateTime": "2026-12-28T18:36:12.217",
+      "subjectIdentification": {
+        "id": 276201,
+        "firstName": "MILAYA",
+        "middleName": "MONET",
+        "lastName": "BROWN",
+        "currentMinAge": 14,
+        "currentMaxAge": 14,
+        "computedMissingMinAge": 14,
+        "computedMissingMaxAge": 14
+      },
+      "subjectDescription": {
+        "id": 245209,
+        "heightFrom": 62,
+        "weightFrom": 120,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121201
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291535,
+        "circumstancesOfDisappearance": "Unknown location"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343891,
+        "date": "2026-12-25",
+        "address": {
+          "city": "Inverness",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "displayName": "Citrus"
+          },
+          "countyId": 0,
+          "zipCode": "34453"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 28.8354507,
+            "lon": -82.3313955
+          },
+          "formattedAddress": "Inverness, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207588,
+          "isCaseOwner": false,
+          "name": "Citrus County Sheriff's Office",
+          "city": "Lecanto",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 389,
+            "name": "Citrus County",
+            "localizedName": "Citrus"
+          },
+          "countyDisplayName": "Citrus",
+          "selection": {
+            "id": 242704,
+            "agency": {
+              "id": 43636,
+              "name": "Citrus County Sheriff's Office",
+              "street1": "3549 Saunders Way",
+              "city": "Lecanto",
+              "county": {
+                "id": 389,
+                "name": "Citrus County",
+                "localizedName": "Citrus"
+              },
+              "zipCode": "34461",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3527261121",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-13368"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43636,
+        "isCaseOwner": false,
+        "name": "Citrus County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139509,
+        "investigatingAgencyIdentityId": 207588
+      },
+      "physicalDescription": {
+        "id": 239681,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165883/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165883/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165883/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165860,
+      "idFormatted": "MP165860",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-24T05:09:02.63",
+      "modifiedDateTime": "2026-12-28T19:32:39.047",
+      "subjectIdentification": {
+        "id": 276189,
+        "firstName": "Gabriella",
+        "middleName": "Elizabeth",
+        "lastName": "Vincze",
+        "nicknames": "Maria",
+        "currentMinAge": 59,
+        "currentMaxAge": 59,
+        "computedMissingMinAge": 59,
+        "computedMissingMaxAge": 59
+      },
+      "subjectDescription": {
+        "id": 245195,
+        "heightFrom": 64,
+        "weightFrom": 120,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "caseIdentification": {
+        "id": 121197
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291540,
+        "circumstancesOfDisappearance": "Gabriella left her residence enroute to an Apple Store and did not return."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144524,
+          "identityId": 130737,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Unknown colored shirt and white linen pants"
+        }
+      ],
+      "sighting": {
+        "id": 343872,
+        "date": "2026-12-19",
+        "address": {
+          "city": "North Miami Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 423,
+            "name": "Miami-Dade County",
+            "displayName": "Miami-Dade"
+          },
+          "countyId": 0,
+          "zipCode": "33162"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 25.9260794,
+            "lon": -80.1819268
+          },
+          "formattedAddress": "Miami, FL 33162, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207579,
+          "isCaseOwner": false,
+          "name": "North Miami Beach Police Department",
+          "city": "North Miami Beach",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 423,
+            "name": "Miami-Dade County",
+            "localizedName": "Miami-Dade"
+          },
+          "countyDisplayName": "Miami-Dade",
+          "selection": {
+            "id": 242691,
+            "contact": {
+              "id": 284441,
+              "firstName": "John",
+              "lastName": "Gonzalez",
+              "jobTitle": "Detective",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 46073,
+              "name": "North Miami Beach Police Department",
+              "street1": "16901 North East 19th Avenue",
+              "city": "North Miami Beach",
+              "county": {
+                "id": 423,
+                "name": "Miami-Dade County",
+                "localizedName": "Miami-Dade"
+              },
+              "zipCode": "33162",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3059495500",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.citynmb.com/150/Police"
+            }
+          },
+          "caseNumber": "2026-1223-19"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 46073,
+        "isCaseOwner": false,
+        "name": "North Miami Beach Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139500,
+        "investigatingAgencyIdentityId": 207579
+      },
+      "physicalDescription": {
+        "id": 239669,
+        "hairColor": {
+          "id": 5,
+          "name": "Gray or Partially Gray",
+          "localizedName": "Gray or Partially Gray"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 116383,
+          "identityId": 103598,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "has a scar on the bicep unknown which arm"
+        }
+      ],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165860/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165860/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165860/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165886,
+      "idFormatted": "MP165886",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-27T03:24:35.45",
+      "modifiedDateTime": "2026-12-28T18:27:53.707",
+      "subjectIdentification": {
+        "id": 276202,
+        "firstName": "KAYDEN",
+        "lastName": "DANIELS",
+        "currentMinAge": 16,
+        "currentMaxAge": 16,
+        "computedMissingMinAge": 16,
+        "computedMissingMaxAge": 16
+      },
+      "subjectDescription": {
+        "id": 245210,
+        "heightFrom": 63,
+        "weightFrom": 140,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291516,
+        "circumstancesOfDisappearance": "LAST SEEN WEARING GRAY ESSENTIALS HOODIE, BLACK NIKE SWEATPANTS, TAN COLORED SLIDES"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144514,
+          "identityId": 130740,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "GRAY ESSENTIALS HOODIE, BLACK NIKE SWEATPANTS"
+        },
+        {
+          "id": 144515,
+          "identityId": 130741,
+          "article": {
+            "id": 4,
+            "name": "Footwear",
+            "localizedName": "Footwear",
+            "ordinal": 4
+          },
+          "description": "TAN COLORED SLIDES"
+        }
+      ],
+      "sighting": {
+        "id": 343911,
+        "date": "2026-12-26",
+        "address": {
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "displayName": "Broward"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.1224386,
+            "lon": -80.13731740000001
+          },
+          "formattedAddress": "Fort Lauderdale, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207589,
+          "isCaseOwner": false,
+          "name": "Fort Lauderdale Police Department",
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "localizedName": "Broward"
+          },
+          "countyDisplayName": "Broward",
+          "selection": {
+            "id": 242706,
+            "contact": {
+              "id": 278780,
+              "firstName": "Akeela",
+              "lastName": "Blyden",
+              "jobTitle": "Operator",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 44147,
+              "name": "Fort Lauderdale Police Department",
+              "street1": "1300 West Broward Boulevard",
+              "city": "Fort Lauderdale",
+              "county": {
+                "id": 386,
+                "name": "Broward County",
+                "localizedName": "Broward"
+              },
+              "zipCode": "33312",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "9547644357",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.flpd.org/home"
+            }
+          },
+          "caseNumber": "34-2612-221565"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 44147,
+        "isCaseOwner": false,
+        "name": "Fort Lauderdale Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139510,
+        "investigatingAgencyIdentityId": 207589
+      },
+      "physicalDescription": {
+        "id": 239682,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165886/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165886/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165886/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165880,
+      "idFormatted": "MP165880",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-26T18:37:49.733",
+      "modifiedDateTime": "2026-12-28T18:32:41.877",
+      "subjectIdentification": {
+        "id": 276200,
+        "firstName": "ROBERT",
+        "middleName": "THOMAS",
+        "lastName": "BECKNEL",
+        "currentMinAge": 34,
+        "currentMaxAge": 34,
+        "computedMissingMinAge": 34,
+        "computedMissingMaxAge": 34
+      },
+      "subjectDescription": {
+        "id": 245208,
+        "heightFrom": 70,
+        "weightFrom": 180,
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291514,
+        "circumstancesOfDisappearance": "LAST SEEN WEARING UNKNOWN"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 144517,
+          "identityId": 130743,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "LAST SEEN WEARING UNKNOWN"
+        }
+      ],
+      "sighting": {
+        "id": 343913,
+        "date": "2026-10-15",
+        "address": {
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "displayName": "Broward"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 3,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 26.1224386,
+            "lon": -80.13731740000001
+          },
+          "formattedAddress": "Fort Lauderdale, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207587,
+          "isCaseOwner": false,
+          "name": "Fort Lauderdale Police Department",
+          "city": "Fort Lauderdale",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 386,
+            "name": "Broward County",
+            "localizedName": "Broward"
+          },
+          "countyDisplayName": "Broward",
+          "selection": {
+            "id": 242703,
+            "contact": {
+              "id": 278780,
+              "firstName": "Akeela",
+              "lastName": "Blyden",
+              "jobTitle": "Operator",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "isPublicPhone1": false,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 44147,
+              "name": "Fort Lauderdale Police Department",
+              "street1": "1300 West Broward Boulevard",
+              "city": "Fort Lauderdale",
+              "county": {
+                "id": 386,
+                "name": "Broward County",
+                "localizedName": "Broward"
+              },
+              "zipCode": "33312",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "9547644357",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.flpd.org/home"
+            }
+          },
+          "caseNumber": "34-2612-221434",
+          "dateReported": "2026-12-26"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 44147,
+        "isCaseOwner": false,
+        "name": "Fort Lauderdale Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139508,
+        "investigatingAgencyIdentityId": 207587
+      },
+      "physicalDescription": {
+        "id": 239680,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165880/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165880/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165880/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165891,
+      "idFormatted": "MP165891",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-28T12:12:17.443",
+      "modifiedDateTime": "2026-12-29T01:40:19.117",
+      "subjectIdentification": {
+        "id": 276204,
+        "firstName": "FAITH",
+        "middleName": "NICOLE",
+        "lastName": "SHAW",
+        "currentMinAge": 20,
+        "currentMaxAge": 20,
+        "computedMissingMinAge": 20,
+        "computedMissingMaxAge": 20
+      },
+      "subjectDescription": {
+        "id": 245212,
+        "heightFrom": 60,
+        "weightFrom": 160,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291537,
+        "circumstancesOfDisappearance": "Unknown location"
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343915,
+        "date": "2026-12-28",
+        "address": {
+          "city": "Alachua",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 381,
+            "name": "Alachua County",
+            "displayName": "Alachua"
+          },
+          "countyId": 0,
+          "zipCode": "32601"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 29.64225159999999,
+            "lon": -82.3289111
+          },
+          "formattedAddress": "Gainesville, FL 32601, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207592,
+          "isCaseOwner": false,
+          "name": "Gainesville Police Department",
+          "city": "Gainesville",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 381,
+            "name": "Alachua County",
+            "localizedName": "Alachua"
+          },
+          "countyDisplayName": "Alachua",
+          "selection": {
+            "id": 242709,
+            "agency": {
+              "id": 47795,
+              "name": "Gainesville Police Department",
+              "street1": "545 North West 8th Avenue",
+              "city": "Gainesville",
+              "county": {
+                "id": 381,
+                "name": "Alachua County",
+                "localizedName": "Alachua"
+              },
+              "zipCode": "32601",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3523937710",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://police.gainesvillefl.gov/Home"
+            }
+          },
+          "caseNumber": "26-20757"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 47795,
+        "isCaseOwner": false,
+        "name": "Gainesville Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139512,
+        "investigatingAgencyIdentityId": 207592
+      },
+      "physicalDescription": {
+        "id": 239684,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165891/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165891/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165891/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
     }
   ]
 }
