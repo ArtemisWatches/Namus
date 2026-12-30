@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T13:31:36.714345+00:00",
+  "generated_at": "2026-12-30T13:54:11.606431+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "1980s",
-  "count": 2622,
+  "count": 2624,
   "cases": [
     {
       "id": 85,
@@ -761042,6 +761042,584 @@
       "viewPermission": "public",
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165815/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165815/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165901,
+      "idFormatted": "UP165901",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-28T17:51:16.81",
+      "modifiedDateTime": "2026-12-30T12:13:01.843",
+      "caseIdentification": {
+        "id": 53844,
+        "caseNumber": "1987-3870"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75061,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "estimatedAgeGroup": {
+          "id": 10,
+          "name": "Adult - Pre 40",
+          "localizedName": "Adult - Pre 40"
+        },
+        "heightFrom": 67,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "weightFrom": 162,
+        "weightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        }
+      },
+      "circumstances": {
+        "id": 81206,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "1987-11-29",
+        "address": {
+          "city": "Shirley",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "displayName": "NY"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1941,
+            "name": "Suffolk County",
+            "displayName": "Suffolk"
+          },
+          "countyId": 0
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Pedestrian struck by automobile, transported to hospital, died 2 days later.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.8014876,
+            "lon": -72.8676033
+          },
+          "formattedAddress": "Shirley, NY, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56680,
+        "allPartsRecovered": true,
+        "conditionOfRemains": {
+          "id": 1,
+          "name": "Recognizable face",
+          "localizedName": "Recognizable face"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59886,
+          "identityId": 50221,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Pants, Blue jeans\nVest, blue\nJacket, blue\nShirt, white",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48807,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Moderate length",
+        "facialHairDescription": "Full beard, black and mustache",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 18066,
+          "identityId": 15122,
+          "physicalFeature": {
+            "id": 5,
+            "name": "Piercing",
+            "localizedName": "Piercing",
+            "ordinal": 5
+          },
+          "description": "Left lobe pierced"
+        },
+        {
+          "id": 18069,
+          "identityId": 15125,
+          "physicalFeature": {
+            "id": 6,
+            "name": "Scar/mark",
+            "localizedName": "Scar/mark",
+            "ordinal": 6
+          },
+          "description": "Four (4) 2-inch-long linear scars anterior chest"
+        },
+        {
+          "id": 18067,
+          "identityId": 15123,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "#1. Left deltoid.  Blue, crude \"CLAR\",\n#2. Right forearm: Blue, woman's face with cap"
+        }
+      ],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53889,
+          "isCaseOwner": false,
+          "name": "Suffolk County Police Department",
+          "city": "Yaphank",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1941,
+            "name": "Suffolk County",
+            "localizedName": "Suffolk"
+          },
+          "countyDisplayName": "Suffolk",
+          "selection": {
+            "id": 65749,
+            "agency": {
+              "id": 43956,
+              "name": "Suffolk County Police Department",
+              "street1": "30 Yaphank Ave",
+              "city": "Yaphank",
+              "county": {
+                "id": 1941,
+                "name": "Suffolk County",
+                "localizedName": "Suffolk"
+              },
+              "zipCode": "11980",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "6318526110",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://suffolkpd.org/"
+            }
+          },
+          "caseNumber": "87-570135",
+          "dateReported": "1987-11-29"
+        },
+        {
+          "id": 53893,
+          "isCaseOwner": false,
+          "name": "Suffolk County Medical Examiner's Office",
+          "city": "Hauppauge",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1941,
+            "name": "Suffolk County",
+            "localizedName": "Suffolk"
+          },
+          "countyDisplayName": "Suffolk",
+          "selection": {
+            "id": 65758,
+            "agency": {
+              "id": 43955,
+              "name": "Suffolk County Medical Examiner's Office",
+              "street1": "725 Veterans Memorial Highway, Bldg. #487",
+              "city": "Hauppauge",
+              "county": {
+                "id": 1941,
+                "name": "Suffolk County",
+                "localizedName": "Suffolk"
+              },
+              "zipCode": "11788",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "6318535555",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.suffolkcountyny.gov/Departments/Medical-Examiner"
+            }
+          },
+          "caseNumber": "1987-3870"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26979,
+        "investigatingAgencyIdentityId": 53893
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165901/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165901/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
+    },
+    {
+      "id": 165919,
+      "idFormatted": "UP165919",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-29T16:26:05.937",
+      "modifiedDateTime": "2026-12-30T12:02:24.8",
+      "caseIdentification": {
+        "id": 53846,
+        "caseNumber": "1983-2508"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75065,
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "ethnicities": [
+          {
+            "id": 1,
+            "name": "White / Caucasian",
+            "localizedName": "White / Caucasian"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "White / Caucasian",
+          "localizedName": "White / Caucasian"
+        },
+        "estimatedAgeGroup": {
+          "id": 6,
+          "name": "Late Teen/Young Adult",
+          "localizedName": "Late Teen/Young Adult"
+        },
+        "heightFrom": 68,
+        "heightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        },
+        "weightFrom": 192,
+        "weightCertainty": {
+          "id": 3,
+          "name": "Measured",
+          "localizedName": "Measured"
+        }
+      },
+      "circumstances": {
+        "id": 81209,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "1983-07-20",
+        "address": {
+          "city": "East Farmingdale",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "displayName": "NY"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1941,
+            "name": "Suffolk County",
+            "displayName": "Suffolk"
+          },
+          "countyId": 0
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Decedent entered roadway and was subsequently struck by Vehicle #1 and then ran over by Vehicle #2. Pronounced dead at scene.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 40.738544,
+            "lon": -73.4230783
+          },
+          "formattedAddress": "East Farmingdale, NY, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56681,
+        "conditionOfRemains": {
+          "id": 1,
+          "name": "Recognizable face",
+          "localizedName": "Recognizable face"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [
+        {
+          "id": 59892,
+          "identityId": 50223,
+          "article": {
+            "id": 1,
+            "name": "Accessories",
+            "localizedName": "Accessories",
+            "ordinal": 1
+          },
+          "description": "Comb; red",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        },
+        {
+          "id": 59891,
+          "identityId": 50222,
+          "article": {
+            "id": 2,
+            "name": "Clothing",
+            "localizedName": "Clothing",
+            "ordinal": 2
+          },
+          "description": "Shirt: white, green    size18\nPants: blue jeans\nUnderpants: white\nSneakers: blue",
+          "location": {
+            "id": 1,
+            "name": "On the Body",
+            "localizedName": "On the Body"
+          }
+        }
+      ],
+      "physicalDescription": {
+        "id": 48811,
+        "hairColor": {
+          "id": 1,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "facialHairDescription": "Mustache, long, brown",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [
+        {
+          "id": 18071,
+          "identityId": 15126,
+          "physicalFeature": {
+            "id": 7,
+            "name": "Tattoo",
+            "localizedName": "Tattoo",
+            "ordinal": 7
+          },
+          "description": "Left Forearm: \"BS (arrowhead) 1964\"\nLeft hand, dorsal: Anchor shape"
+        }
+      ],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53892,
+          "isCaseOwner": false,
+          "name": "Suffolk County Police Department",
+          "city": "Yaphank",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1941,
+            "name": "Suffolk County",
+            "localizedName": "Suffolk"
+          },
+          "countyDisplayName": "Suffolk",
+          "selection": {
+            "id": 65756,
+            "agency": {
+              "id": 43956,
+              "name": "Suffolk County Police Department",
+              "street1": "30 Yaphank Ave",
+              "city": "Yaphank",
+              "county": {
+                "id": 1941,
+                "name": "Suffolk County",
+                "localizedName": "Suffolk"
+              },
+              "zipCode": "11980",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "6318526110",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://suffolkpd.org/"
+            }
+          },
+          "caseNumber": "83-27057",
+          "dateReported": "1983-07-20"
+        },
+        {
+          "id": 53895,
+          "isCaseOwner": false,
+          "name": "Suffolk County Medical Examiner's Office",
+          "city": "Hauppauge",
+          "state": {
+            "id": 55,
+            "name": "New York",
+            "localizedName": "NY"
+          },
+          "stateDisplayName": "NY",
+          "county": {
+            "id": 1941,
+            "name": "Suffolk County",
+            "localizedName": "Suffolk"
+          },
+          "countyDisplayName": "Suffolk",
+          "selection": {
+            "id": 65760,
+            "agency": {
+              "id": 43955,
+              "name": "Suffolk County Medical Examiner's Office",
+              "street1": "725 Veterans Memorial Highway, Bldg. #487",
+              "city": "Hauppauge",
+              "county": {
+                "id": 1941,
+                "name": "Suffolk County",
+                "localizedName": "Suffolk"
+              },
+              "zipCode": "11788",
+              "state": {
+                "id": 55,
+                "name": "New York",
+                "localizedName": "NY"
+              },
+              "phone": "6318535555",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.suffolkcountyny.gov/Departments/Medical-Examiner"
+            }
+          },
+          "caseNumber": "1983-2508"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26981,
+        "investigatingAgencyIdentityId": 53895
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165919/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165919/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/New%20York"
     }
   ]
