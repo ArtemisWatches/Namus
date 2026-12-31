@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-25T16:58:51.374853+00:00",
+  "generated_at": "2026-12-31T14:07:17.520898+00:00",
   "case_type": "UnidentifiedPersons",
   "decade": "2010s",
-  "count": 2943,
+  "count": 2944,
   "cases": [
     {
       "id": 6563,
@@ -881135,6 +881135,254 @@
       "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/164307/Images/Default/Thumbnail",
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/164307/Images/Default/Poster",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Oregon"
+    },
+    {
+      "id": 165948,
+      "idFormatted": "UP165948",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-30T15:49:36.497",
+      "modifiedDateTime": "2026-12-31T13:29:39.657",
+      "caseIdentification": {
+        "id": 53848,
+        "caseNumber": "2026-00615"
+      },
+      "caseIsResolved": false,
+      "subjectDescription": {
+        "id": 75068,
+        "sex": {
+          "id": 3,
+          "name": "Unsure",
+          "localizedName": "Unsure"
+        },
+        "ethnicities": [
+          {
+            "id": 8,
+            "name": "Uncertain",
+            "localizedName": "Uncertain"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Uncertain",
+          "localizedName": "Uncertain"
+        },
+        "estimatedAgeGroup": {
+          "id": 7,
+          "name": "Adult",
+          "localizedName": "Adult"
+        },
+        "heightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        },
+        "weightCertainty": {
+          "id": 1,
+          "name": "Cannot Estimate",
+          "localizedName": "Cannot Estimate"
+        }
+      },
+      "circumstances": {
+        "id": 81212,
+        "status": {
+          "id": 1,
+          "name": "Unidentified Deceased",
+          "localizedName": "Unidentified Deceased"
+        },
+        "dateFound": "2018-04-15",
+        "address": {
+          "city": "Anthony",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 421,
+            "name": "Marion County",
+            "displayName": "Marion"
+          },
+          "countyId": 0,
+          "zipCode": "32617"
+        },
+        "foundOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "circumstancesOfRecovery": "Property owners observed their dog chewing on a bone that was later determined to be  the proximal end of a human femur.",
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 29.2894703,
+            "lon": -82.11166450000002
+          },
+          "formattedAddress": "Anthony, FL, USA"
+        }
+      },
+      "detailsOfRecovery": {
+        "id": 56683,
+        "conditionOfRemains": {
+          "id": 8,
+          "name": "Not recognizable - Partial skeletal parts only",
+          "localizedName": "Not recognizable - Partial skeletal parts only"
+        }
+      },
+      "notes": [],
+      "permissionToPublish": false,
+      "grantPermissionToPublish": true,
+      "clothingAndAccessoriesArticles": [],
+      "physicalDescription": {
+        "id": 48813,
+        "hairColor": {
+          "id": 13,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "leftEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        },
+        "rightEyeColor": {
+          "id": 9,
+          "name": "Unknown",
+          "localizedName": "Unknown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "investigatingAgencies": [
+        {
+          "id": 53896,
+          "isCaseOwner": false,
+          "name": "Marion County Sheriff's Office",
+          "city": "Ocala",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 421,
+            "name": "Marion County",
+            "localizedName": "Marion"
+          },
+          "countyDisplayName": "Marion",
+          "selection": {
+            "id": 65761,
+            "contact": {
+              "id": 279614,
+              "firstName": "Ryan",
+              "lastName": "Stith",
+              "jobTitle": "Detective",
+              "roleId": 1,
+              "role": "Law Enforcement",
+              "isPublicEmail": false,
+              "phone1": "3523696805",
+              "isPublicPhone1": true,
+              "isPublicPhone2": false
+            },
+            "agency": {
+              "id": 43760,
+              "name": "Marion County Sheriff's Office",
+              "street1": "692 North West  30th Avenue",
+              "city": "Ocala",
+              "county": {
+                "id": 421,
+                "name": "Marion County",
+                "localizedName": "Marion"
+              },
+              "zipCode": "34475",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3527328181",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "18009987",
+          "dateReported": "2018-04-15"
+        },
+        {
+          "id": 53902,
+          "isCaseOwner": false,
+          "name": "District 5 & 24 Medical Examiner's Office",
+          "city": "Leesburg",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 414,
+            "name": "Lake County",
+            "localizedName": "Lake"
+          },
+          "countyDisplayName": "Lake",
+          "selection": {
+            "id": 65771,
+            "agency": {
+              "id": 5881,
+              "name": "District 5 & 24 Medical Examiner's Office",
+              "street1": "809 Pine Street",
+              "city": "Leesburg",
+              "county": {
+                "id": 414,
+                "name": "Lake County",
+                "localizedName": "Lake"
+              },
+              "zipCode": "34748",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "3523265961",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 2,
+                "name": "Medical Examiner",
+                "localizedName": "Medical Examiner"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-00615"
+        }
+      ],
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 26985,
+        "investigatingAgencyIdentityId": 53902
+      },
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165948/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/UnidentifiedPersons/Cases/165948/Images/Default/Poster",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
     }
   ]
 }

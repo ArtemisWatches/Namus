@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T14:46:01.939517+00:00",
+  "generated_at": "2026-12-31T14:07:09.647934+00:00",
   "case_type": "MissingPersons",
   "decade": "2020s",
-  "count": 7990,
+  "count": 7993,
   "cases": [
     {
       "id": 64325,
@@ -2014891,6 +2014891,602 @@
       "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165891/Images/Default/Poster",
       "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165891/Images/QRCode",
       "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165947,
+      "idFormatted": "MP165947",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-30T15:45:06.307",
+      "modifiedDateTime": "2026-12-31T00:25:12.01",
+      "subjectIdentification": {
+        "id": 276260,
+        "firstName": "Morris",
+        "middleName": "Phillip",
+        "lastName": "Ronald",
+        "currentMinAge": 47,
+        "currentMaxAge": 47,
+        "computedMissingMinAge": 47,
+        "computedMissingMaxAge": 47
+      },
+      "subjectDescription": {
+        "id": 245248,
+        "heightFrom": 66,
+        "weightFrom": 125,
+        "weightTo": 135,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291587,
+        "circumstancesOfDisappearance": "Last known to have left the area on foot in an unknown direction of travel."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 344000,
+        "date": "2026-12-27",
+        "address": {
+          "city": "Winter Haven",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "displayName": "FL"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 433,
+            "name": "Polk County",
+            "displayName": "Polk"
+          },
+          "countyId": 0,
+          "zipCode": "33884"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 28.0263794,
+            "lon": -81.73065869999999
+          },
+          "formattedAddress": "Winter Haven, FL, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207620,
+          "isCaseOwner": false,
+          "name": "Winter Haven Police Department",
+          "city": "Winter Haven",
+          "state": {
+            "id": 52,
+            "name": "Florida",
+            "localizedName": "FL"
+          },
+          "stateDisplayName": "FL",
+          "county": {
+            "id": 433,
+            "name": "Polk County",
+            "localizedName": "Polk"
+          },
+          "countyDisplayName": "Polk",
+          "selection": {
+            "id": 242761,
+            "agency": {
+              "id": 45799,
+              "name": "Winter Haven Police Department",
+              "street1": "125 North Lake Silver Drive, Northwest",
+              "city": "Winter Haven",
+              "county": {
+                "id": 433,
+                "name": "Polk County",
+                "localizedName": "Polk"
+              },
+              "zipCode": "33881",
+              "state": {
+                "id": 52,
+                "name": "Florida",
+                "localizedName": "FL"
+              },
+              "phone": "8634012226",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true
+            }
+          },
+          "caseNumber": "2026-7995"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 45799,
+        "isCaseOwner": false,
+        "name": "Winter Haven Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139540,
+        "investigatingAgencyIdentityId": 207620
+      },
+      "physicalDescription": {
+        "id": 239716,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "headHairDescription": "Low-cut",
+        "facialHairDescription": "none",
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165947/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165947/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165947/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Florida"
+    },
+    {
+      "id": 165949,
+      "idFormatted": "MP165949",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-30T15:58:29.377",
+      "modifiedDateTime": "2026-12-31T00:18:06.983",
+      "subjectIdentification": {
+        "id": 276261,
+        "firstName": "AZARIAH",
+        "middleName": "PRESHYA",
+        "lastName": "SMITH",
+        "currentMinAge": 16,
+        "currentMaxAge": 16,
+        "computedMissingMinAge": 16,
+        "computedMissingMaxAge": 16
+      },
+      "subjectDescription": {
+        "id": 245249,
+        "heightFrom": 64,
+        "heightTo": 65,
+        "weightFrom": 140,
+        "weightTo": 150,
+        "ethnicities": [
+          {
+            "id": 2,
+            "name": "Black / African American",
+            "localizedName": "Black / African American"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Black / African American",
+          "localizedName": "Black / African American"
+        },
+        "sex": {
+          "id": 2,
+          "name": "Female",
+          "localizedName": "Female"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291614,
+        "circumstancesOfDisappearance": "Walked out of the residence and got into a UBER."
+      },
+      "notes": [
+        {
+          "id": 142872,
+          "identityId": 128813,
+          "noteType": "Transportation",
+          "isPublic": true,
+          "description": "Walked out of the residence and got into a UBER."
+        }
+      ],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343999,
+        "date": "2026-12-13",
+        "address": {
+          "city": "Douglasville",
+          "state": {
+            "id": 22,
+            "name": "Georgia",
+            "displayName": "GA"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 495,
+            "name": "Douglas County",
+            "displayName": "Douglas"
+          },
+          "countyId": 0,
+          "zipCode": "30135"
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 33.6630087,
+            "lon": -84.75244819999999
+          },
+          "formattedAddress": "Douglasville, GA 30135, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207621,
+          "isCaseOwner": false,
+          "name": "Douglas County Sheriff's Office",
+          "city": "Douglasville",
+          "state": {
+            "id": 22,
+            "name": "Georgia",
+            "localizedName": "GA"
+          },
+          "stateDisplayName": "GA",
+          "county": {
+            "id": 495,
+            "name": "Douglas County",
+            "localizedName": "Douglas"
+          },
+          "countyDisplayName": "Douglas",
+          "selection": {
+            "id": 242762,
+            "agency": {
+              "id": 48471,
+              "name": "Douglas County Sheriff's Office",
+              "street1": "8470 Earl D. Lee Boulevard",
+              "city": "Douglasville",
+              "county": {
+                "id": 495,
+                "name": "Douglas County",
+                "localizedName": "Douglas"
+              },
+              "zipCode": "30134",
+              "state": {
+                "id": 22,
+                "name": "Georgia",
+                "localizedName": "GA"
+              },
+              "phone": "7709422121",
+              "jurisdiction": {
+                "id": 3,
+                "name": "County",
+                "localizedName": "County"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://sheriff.douglas.ga.us"
+            }
+          },
+          "caseNumber": "R2617282"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 48471,
+        "isCaseOwner": false,
+        "name": "Douglas County Sheriff's Office"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139541,
+        "investigatingAgencyIdentityId": 207621
+      },
+      "physicalDescription": {
+        "id": 239717,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [
+        {
+          "id": 271147,
+          "identityId": 253568,
+          "category": {
+            "canBeDefault": true,
+            "canBePublic": true,
+            "id": 1,
+            "name": "FacialCaseId",
+            "localizedName": "Facial/case ID",
+            "ordinal": 10
+          },
+          "isPublic": true,
+          "createdDateTime": "2026-12-31T00:17:26.84",
+          "files": {
+            "original": {
+              "mimeType": "image/pjpeg",
+              "height": 672,
+              "width": 503,
+              "storageKey": "725bbcf87c624b8794c02988b2417cf4",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165949/Images/253568/Original"
+            },
+            "thumbnail": {
+              "mimeType": "image/jpg",
+              "height": 120,
+              "width": 90,
+              "storageKey": "61a8a579f2784b5aad85c2500b92f48b",
+              "href": "/api/CaseSets/NamUs/MissingPersons/Cases/165949/Images/253568/Thumbnail"
+            }
+          },
+          "hrefDownload": "/api/CaseSets/NamUs/MissingPersons/Cases/165949/Images/253568/Download"
+        }
+      ],
+      "defaultImage": {
+        "id": 144131,
+        "defaultImageIdentityId": 253568
+      },
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165949/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165949/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165949/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/Georgia"
+    },
+    {
+      "id": 165965,
+      "idFormatted": "MP165965",
+      "publicationStatus": {
+        "id": 1,
+        "name": "Published",
+        "localizedName": "Published"
+      },
+      "createdDateTime": "2026-12-30T19:24:53.027",
+      "modifiedDateTime": "2026-12-31T00:10:39.35",
+      "subjectIdentification": {
+        "id": 276273,
+        "firstName": "Luis",
+        "lastName": "Herrera",
+        "currentMinAge": 48,
+        "currentMaxAge": 48,
+        "computedMissingMinAge": 48,
+        "computedMissingMaxAge": 48
+      },
+      "subjectDescription": {
+        "id": 245260,
+        "heightFrom": 60,
+        "weightFrom": 150,
+        "weightTo": 180,
+        "ethnicities": [
+          {
+            "id": 3,
+            "name": "Hispanic / Latino",
+            "localizedName": "Hispanic / Latino"
+          }
+        ],
+        "primaryEthnicity": {
+          "id": 0,
+          "name": "Hispanic / Latino",
+          "localizedName": "Hispanic / Latino"
+        },
+        "sex": {
+          "id": 1,
+          "name": "Male",
+          "localizedName": "Male"
+        },
+        "tribeAssociations": []
+      },
+      "grantPermissionToPublish": true,
+      "caseIsResolved": false,
+      "hasPendingByNcmec": false,
+      "hasNcmecContributors": false,
+      "circumstances": {
+        "id": 291613,
+        "circumstancesOfDisappearance": "Luis Herrera is currently unhoused. Family has since advised they have seen and spoken to him since the initial report; however, law enforcement have yet to make contact."
+      },
+      "notes": [],
+      "clothingAndAccessoriesArticles": [],
+      "sighting": {
+        "id": 343987,
+        "date": "2026-11-04",
+        "address": {
+          "city": "High Point",
+          "state": {
+            "id": 6,
+            "name": "North Carolina",
+            "displayName": "NC"
+          },
+          "stateId": 0,
+          "county": {
+            "id": 1980,
+            "name": "Davidson County",
+            "displayName": "Davidson"
+          },
+          "countyId": 0
+        },
+        "missingFromTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "primaryResidenceOnTribalLand": {
+          "id": 2,
+          "name": "No",
+          "localizedName": "No"
+        },
+        "publicGeolocation": {
+          "coordinates": {
+            "lat": 35.9556923,
+            "lon": -80.0053176
+          },
+          "formattedAddress": "High Point, NC, USA"
+        }
+      },
+      "vehicles": [],
+      "investigatingAgencies": [
+        {
+          "id": 207630,
+          "isCaseOwner": false,
+          "name": "Greensboro Police Department",
+          "city": "Greensboro",
+          "state": {
+            "id": 6,
+            "name": "North Carolina",
+            "localizedName": "NC"
+          },
+          "stateDisplayName": "NC",
+          "county": {
+            "id": 1992,
+            "name": "Guilford County",
+            "localizedName": "Guilford"
+          },
+          "countyDisplayName": "Guilford",
+          "selection": {
+            "id": 242776,
+            "agency": {
+              "id": 43968,
+              "name": "Greensboro Police Department",
+              "street1": "1106 Maple Street",
+              "city": "Greensboro",
+              "county": {
+                "id": 1992,
+                "name": "Guilford County",
+                "localizedName": "Guilford"
+              },
+              "zipCode": "27405",
+              "state": {
+                "id": 6,
+                "name": "North Carolina",
+                "localizedName": "NC"
+              },
+              "phone": "3363732222",
+              "jurisdiction": {
+                "id": 4,
+                "name": "Local",
+                "localizedName": "Local"
+              },
+              "agencyType": {
+                "id": 1,
+                "name": "Law Enforcement",
+                "localizedName": "Law Enforcement"
+              },
+              "approved": true,
+              "websiteUrl": "https://www.greensboro-nc.gov/departments/police"
+            }
+          },
+          "caseNumber": "20260829136"
+        }
+      ],
+      "primaryInvestigatingAgency": {
+        "id": 43968,
+        "isCaseOwner": false,
+        "name": "Greensboro Police Department"
+      },
+      "caseContributors": [],
+      "caseOwner": {
+        "id": 139548,
+        "investigatingAgencyIdentityId": 207630
+      },
+      "physicalDescription": {
+        "id": 239725,
+        "hairColor": {
+          "id": 2,
+          "name": "Black",
+          "localizedName": "Black"
+        },
+        "leftEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        },
+        "rightEyeColor": {
+          "id": 3,
+          "name": "Brown",
+          "localizedName": "Brown"
+        }
+      },
+      "physicalFeatureDescriptions": [],
+      "images": [],
+      "documents": [],
+      "permissionToPublish": false,
+      "viewPermission": "public",
+      "hrefDefaultImageThumbnail": "/api/CaseSets/NamUs/MissingPersons/Cases/165965/Images/Default/Thumbnail",
+      "hrefDefaultImagePoster": "/api/CaseSets/NamUs/MissingPersons/Cases/165965/Images/Default/Poster",
+      "hrefQRCode": "/api/CaseSets/NamUs/MissingPersons/Cases/165965/Images/QRCode",
+      "hrefGetRsaInformation": "/api/CaseSets/NamUs/Users/Rsa/North%20Carolina"
     }
   ]
 }
